@@ -89,6 +89,10 @@ backorder
 backseat driver
 backsplash
 bag of milk
+baggage allowance
+baggage carousel
+baggage claim
+baggage tag
 bagging area
 bail on
 bakery section
@@ -149,6 +153,10 @@ blown fuse
 blue run
 board
 board game
+boarding gate
+boarding group
+boarding pass
+boarding time
 body aches
 body wash
 boil over
@@ -227,6 +235,7 @@ card reader
 cardholder
 cardio
 carpool lane
+carry-on bag
 carsick
 cart corral
 carton
@@ -249,6 +258,8 @@ chairlift
 change room
 chargeback
 check out
+check-in counter
+checked baggage
 checkout
 checkout divider
 checkout lane
@@ -318,6 +329,7 @@ conference
 confirmation number
 conflict of interest
 connecting bus
+connecting flight
 connection issue
 consent form
 construction notice
@@ -585,6 +597,7 @@ fever
 fever reducer
 field trip
 fill up
+final boarding call
 final exam
 final sale
 findings
@@ -654,6 +667,7 @@ garbage collection
 garbage disposal
 garnish
 gas mileage
+gate change
 gauze
 general admission
 generic
@@ -887,6 +901,7 @@ low stock
 low-floor bus
 loyalty card
 loyalty points
+luggage cart
 lukewarm
 lunch break
 machine washable
@@ -1044,7 +1059,9 @@ overdraft protection
 overdue
 overdue fine
 overdue rent
+overhead bin
 overtime
+overweight baggage
 P-trap
 PA day
 package room
@@ -1100,6 +1117,7 @@ performance review
 permanent position
 permission form
 personal day
+personal item
 personal loan
 personal trainer
 pest control
@@ -1219,6 +1237,7 @@ quiet hours
 radiator
 rain check
 rain date
+random screening
 rash
 raw meat
 razor
@@ -1387,6 +1406,7 @@ sear
 search term
 season
 season pass
+seat assignment
 seat available
 seat number
 seat selection
@@ -1394,10 +1414,14 @@ seat yourself
 second interview
 secondary school
 secondary source
+security checkpoint
 security deposit
 security question
+security screening
+security tray
 seedless
 self-checkout
+self-service kiosk
 sell-by date
 seminar
 send back
@@ -1777,6 +1801,7 @@ wide leg
 wilted
 wind chill
 window screen
+window seat
 window sill
 windproof
 windshield washer fluid
