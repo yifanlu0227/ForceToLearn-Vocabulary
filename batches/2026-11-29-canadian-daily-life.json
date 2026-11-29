@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-11-29-canadian-daily-life",
+  "title": "加拿大日常生活：机场值机、安检、登机与行李领取",
+  "publishedOn": "2026-11-29",
+  "entries": [
+    {
+      "id": "airport-check-in-counter",
+      "term": "check-in counter",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "值机柜台；办理登机手续的柜台",
+      "explanationZh": "机场内由航空公司工作人员办理身份核验、选座、托运行李和发放登机牌的服务柜台。",
+      "examples": [{"en": "The check-in counter closes one hour before departure.", "zh": "值机柜台在起飞前一小时关闭。", "scenarioZh": "提前确认国际航班的值机截止时间"}],
+      "usageNotesZh": ["go to the check-in counter 表示前往值机柜台。", "即使已经在线值机，需要托运行李时仍可能要去柜台或行李托运点。"],
+      "tags": ["airport", "check-in", "travel", "flights"],
+      "wordAnalysis": {"textZh": "check in 是办理登记手续；作定语修饰 counter 时通常写成带连字符的 check-in。"}
+    },
+    {
+      "id": "airport-self-service-kiosk",
+      "term": "self-service kiosk",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "自助服务机；自助值机机",
+      "explanationZh": "旅客自行办理值机、选择座位、打印登机牌或行李标签的触屏设备。",
+      "examples": [{"en": "I printed my baggage tag at the self-service kiosk.", "zh": "我在自助服务机上打印了行李标签。", "scenarioZh": "到达机场后自行办理行李托运准备"}],
+      "usageNotesZh": ["use the self-service kiosk 表示使用自助服务机。", "证件无法读取、行程有特殊要求或系统报错时，应转到人工柜台。"],
+      "tags": ["airport", "check-in", "technology", "travel"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-boarding-pass",
+      "term": "boarding pass",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "登机牌",
+      "explanationZh": "显示旅客姓名、航班、登机口、座位和登机信息的凭证，可以是纸质或手机电子版本。",
+      "examples": [{"en": "Please have your boarding pass ready before entering security.", "zh": "进入安检前请准备好登机牌。", "scenarioZh": "在安检入口排队等待查验"}],
+      "usageNotesZh": ["show or scan a boarding pass 表示出示或扫描登机牌。", "登机口和时间可能临时变化，不能只看提前保存的登机牌。"],
+      "tags": ["airport", "boarding", "documents", "flights"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-carry-on-bag",
+      "term": "carry-on bag",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "随身登机行李",
+      "explanationZh": "由旅客带进客舱、通常放入头顶行李舱的行李，尺寸和重量须符合航空公司的规定。",
+      "examples": [{"en": "My carry-on bag fits within the airline's size limit.", "zh": "我的随身登机行李符合航空公司的尺寸限制。", "scenarioZh": "出发前测量行李箱尺寸"}],
+      "usageNotesZh": ["one carry-on bag 表示一件随身登机行李。", "carry-on bag 与 personal item 往往分别计算，具体件数和尺寸以票价规则为准。"],
+      "tags": ["airport", "baggage", "cabin", "travel"],
+      "wordAnalysis": {"textZh": "carry on 作动词通常不连字符；carry-on 作名词或定语时带连字符。"}
+    },
+    {
+      "id": "airport-checked-baggage",
+      "term": "checked baggage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "托运行李",
+      "explanationZh": "值机时交给航空公司运输、旅客不能在飞行途中取用，并在目的地行李领取区取回的行李。",
+      "examples": [{"en": "One piece of checked baggage is included with my ticket.", "zh": "我的机票包含一件托运行李。", "scenarioZh": "查看机票包含的行李权益"}],
+      "usageNotesZh": ["check a bag 表示办理一件行李托运。", "证件、药品、贵重物品和备用电池通常不应放入托运行李。"],
+      "tags": ["airport", "baggage", "check-in", "travel"],
+      "wordAnalysis": {"textZh": "check a bag 在机场表示办理托运；checked 是过去分词作定语，不是单纯指“检查过的”。"}
+    },
+    {
+      "id": "airport-baggage-allowance",
+      "term": "baggage allowance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行李额度；免费行李限额",
+      "explanationZh": "机票或会员权益允许携带或托运的行李件数、尺寸和重量范围。",
+      "examples": [{"en": "Please check your baggage allowance before packing for the trip.", "zh": "出行打包前请先查看你的行李额度。", "scenarioZh": "确认经济舱机票是否包含托运行李"}],
+      "usageNotesZh": ["included baggage allowance 表示票价中包含的行李额度。", "同一航空公司的不同航线和票价也可能有不同规定。"],
+      "tags": ["airport", "baggage", "tickets", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-overweight-baggage",
+      "term": "overweight baggage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "超重行李",
+      "explanationZh": "单件重量超过航空公司规定上限或免费额度的行李，通常需要重新整理或支付额外费用。",
+      "examples": [{"en": "The agent said my suitcase counted as overweight baggage.", "zh": "工作人员说我的行李箱属于超重行李。", "scenarioZh": "在值机柜台称量托运行李"}],
+      "usageNotesZh": ["pay an overweight baggage fee 表示支付超重行李费。", "把物品分到另一件行李中不一定可行，还要同时满足件数和尺寸限制。"],
+      "tags": ["airport", "baggage", "weight", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-baggage-tag",
+      "term": "baggage tag",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行李标签；托运行李条",
+      "explanationZh": "贴在托运行李上、标有航班目的地和追踪号码的标签，用于分拣和查询行李。",
+      "examples": [{"en": "Make sure the baggage tag shows the correct destination airport.", "zh": "请确认行李标签上显示的是正确的目的地机场。", "scenarioZh": "把行李交给工作人员前核对标签"}],
+      "usageNotesZh": ["attach a baggage tag 表示贴上行李标签。", "保留配套的行李收据，直到在目的地取回行李。"],
+      "tags": ["airport", "baggage", "tracking", "check-in"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-luggage-cart",
+      "term": "luggage cart",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行李推车",
+      "explanationZh": "机场内供旅客搬运行李箱和包裹的小推车，部分机场需要付费、刷卡或押金使用。",
+      "examples": [{"en": "We used a luggage cart to move our suitcases to the check-in area.", "zh": "我们用行李推车把行李箱运到值机区域。", "scenarioZh": "携带多件行李抵达航站楼"}],
+      "usageNotesZh": ["get or return a luggage cart 表示取用或归还行李推车。", "在加拿大也常听到 baggage cart，两种说法都很自然。"],
+      "tags": ["airport", "baggage", "equipment", "travel"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-security-screening",
+      "term": "security screening",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "安全检查；机场安检",
+      "explanationZh": "旅客进入候机区前接受证件核对、随身物品扫描和必要的人身检查的过程。",
+      "examples": [{"en": "Security screening may take longer during the holiday weekend.", "zh": "假日周末的安检可能需要更长时间。", "scenarioZh": "估算出发当天应提前多久到机场"}],
+      "usageNotesZh": ["go through security screening 表示通过安全检查。", "液体、电子设备和医疗用品的检查要求应以机场与主管机构的最新规定为准。"],
+      "tags": ["airport", "security", "screening", "travel"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-security-checkpoint",
+      "term": "security checkpoint",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "安检口；安全检查站",
+      "explanationZh": "机场内旅客排队并完成安全检查的具体入口和区域。",
+      "examples": [{"en": "The security checkpoint near our gate has a shorter line.", "zh": "我们登机口附近的安检口队伍更短。", "scenarioZh": "在航站楼寻找合适的安检入口"}],
+      "usageNotesZh": ["the line at the security checkpoint 表示安检口的队伍。", "进入后能否前往其他航站区取决于机场布局，不能假设所有登机口都相通。"],
+      "tags": ["airport", "security", "navigation", "queues"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-security-tray",
+      "term": "security tray",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "安检托盘",
+      "explanationZh": "通过安检扫描设备时用来放置外套、随身物品或按要求取出的电子设备的塑料托盘。",
+      "examples": [{"en": "Put your jacket and laptop in a security tray.", "zh": "请把外套和笔记本电脑放进安检托盘。", "scenarioZh": "准备让随身物品通过扫描设备"}],
+      "usageNotesZh": ["place something in a security tray 表示把某物放入安检托盘。", "离开前检查托盘和传送带，避免遗漏手机、证件或钥匙。"],
+      "tags": ["airport", "security", "screening", "belongings"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-random-screening",
+      "term": "random screening",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "随机抽查；随机安检",
+      "explanationZh": "在常规安检之外随机选取旅客或物品进行的额外检查，并不必然表示旅客存在问题。",
+      "examples": [{"en": "I was selected for random screening after walking through the scanner.", "zh": "通过扫描设备后，我被抽中接受随机安检。", "scenarioZh": "常规安检后配合额外检查"}],
+      "usageNotesZh": ["be selected for random screening 表示被抽中接受随机检查。", "按照工作人员指示配合；需要说明医疗器械或身体情况时可以主动提出。"],
+      "tags": ["airport", "security", "screening", "procedures"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-personal-item",
+      "term": "personal item",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "可放在前排座椅下的随身小件",
+      "explanationZh": "通常指小背包、手提包或电脑包等能放进前方座椅下方空间的小件随身行李。",
+      "examples": [{"en": "My laptop bag counts as my personal item.", "zh": "我的电脑包算作一件随身小件。", "scenarioZh": "确认基础票价允许携带的行李"}],
+      "usageNotesZh": ["one personal item 表示一件随身小件。", "它通常比 carry-on bag 的尺寸限制更小，是否免费也取决于票价和航空公司。"],
+      "tags": ["airport", "baggage", "cabin", "tickets"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-boarding-gate",
+      "term": "boarding gate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "登机口",
+      "explanationZh": "旅客等待、查验登机牌并进入飞机或接驳通道的指定区域。",
+      "examples": [{"en": "Our boarding gate is at the far end of the terminal.", "zh": "我们的登机口在航站楼最远端。", "scenarioZh": "通过安检后寻找登机区域"}],
+      "usageNotesZh": ["go to the boarding gate 表示前往登机口。", "gate 单独使用也很常见，例如 Which gate are we at?（我们在哪个登机口？）"],
+      "tags": ["airport", "boarding", "navigation", "flights"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-gate-change",
+      "term": "gate change",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "登机口变更",
+      "explanationZh": "航班原定登机口改到另一个位置的情况，可能通过广播、屏幕或手机通知发布。",
+      "examples": [{"en": "We received a gate change notification while having breakfast.", "zh": "我们吃早餐时收到了登机口变更通知。", "scenarioZh": "候机期间查看航空公司手机提醒"}],
+      "usageNotesZh": ["There has been a gate change. 表示登机口已经变更。", "看到变更后应核对航班号和新登机口，不要只跟着其他旅客走。"],
+      "tags": ["airport", "boarding", "notifications", "flights"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-boarding-time",
+      "term": "boarding time",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "登机时间",
+      "explanationZh": "航空公司计划开始让旅客登机的时间，通常早于航班的起飞时间。",
+      "examples": [{"en": "The boarding time is 7:20, not the departure time shown above it.", "zh": "登机时间是 7 点 20 分，不是上面显示的起飞时间。", "scenarioZh": "阅读电子登机牌上的时间信息"}],
+      "usageNotesZh": ["boarding starts at 7:20 表示 7 点 20 分开始登机。", "不要把 boarding time 与 departure time 混淆，并应在登机结束前抵达登机口。"],
+      "tags": ["airport", "boarding", "schedules", "flights"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-final-boarding-call",
+      "term": "final boarding call",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "最后登机广播；末次登机通知",
+      "explanationZh": "登机即将结束时，航空公司催促尚未到场旅客立即前往登机口的最后通知。",
+      "examples": [{"en": "We heard the final boarding call as we reached the gate.", "zh": "我们到达登机口时听到了最后登机广播。", "scenarioZh": "从较远的安检口赶往登机口"}],
+      "usageNotesZh": ["This is the final boarding call for Flight 123. 是常见广播句型。", "听到最后通知并不保证仍能登机，应立刻向登机口工作人员报到。"],
+      "tags": ["airport", "boarding", "announcements", "flights"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-boarding-group",
+      "term": "boarding group",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "登机分组；登机批次",
+      "explanationZh": "航空公司按座位、票价或旅客资格划分的登机顺序组别，通常印在登机牌上。",
+      "examples": [{"en": "Please wait until your boarding group is called.", "zh": "请等到广播叫到你的登机组别再排队。", "scenarioZh": "登机口按顺序组织旅客上机"}],
+      "usageNotesZh": ["Group 3 is now boarding. 表示现在轮到第 3 组登机。", "组别数字的先后规则因航空公司而异，应以现场广播和屏幕为准。"],
+      "tags": ["airport", "boarding", "queues", "procedures"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-window-seat",
+      "term": "window seat",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "靠窗座位",
+      "explanationZh": "飞机客舱中紧邻窗户的座位，适合看窗外，但进出时通常需要经过同排旅客。",
+      "examples": [{"en": "I chose a window seat so I could sleep without being disturbed.", "zh": "我选了靠窗座位，这样睡觉时不容易被打扰。", "scenarioZh": "在线值机时选择长途航班座位"}],
+      "usageNotesZh": ["request or choose a window seat 表示请求或选择靠窗座位。", "座位图上的靠窗位置不一定真的有完整窗户，机型变更也可能导致座位调整。"],
+      "tags": ["airport", "seats", "cabin", "flights"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-seat-assignment",
+      "term": "seat assignment",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "座位分配；指定座位",
+      "explanationZh": "航空公司为旅客确定具体座位的安排，可能在订票、值机或登机口才完成。",
+      "examples": [{"en": "My seat assignment appeared after I checked in online.", "zh": "我在线值机后才看到分配到的座位。", "scenarioZh": "基础票价乘客查看座位信息"}],
+      "usageNotesZh": ["receive a seat assignment 表示获分配座位。", "付费选座与保证某个座位并非完全相同，航班运营需要可能导致临时调座。"],
+      "tags": ["airport", "seats", "check-in", "tickets"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-overhead-bin",
+      "term": "overhead bin",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "头顶行李舱",
+      "explanationZh": "飞机座位上方用于存放合规随身行李的封闭储物空间，容量通常先到先得。",
+      "examples": [{"en": "There was no room left in the overhead bin near my seat.", "zh": "我座位附近的头顶行李舱已经没有空间了。", "scenarioZh": "较晚登机后寻找随身箱存放位置"}],
+      "usageNotesZh": ["put a bag in the overhead bin 表示把包放进头顶行李舱。", "较重物品要稳妥放置，打开舱门时注意可能滑落的行李。"],
+      "tags": ["airport", "cabin", "baggage", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-connecting-flight",
+      "term": "connecting flight",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "转机航班；衔接航班",
+      "explanationZh": "旅客完成一段飞行后需要换乘、继续前往最终目的地的下一班航班。",
+      "examples": [{"en": "We have ninety minutes to catch our connecting flight in Vancouver.", "zh": "我们在温哥华有九十分钟换乘下一班航班。", "scenarioZh": "查看从多伦多经温哥华出境的行程"}],
+      "usageNotesZh": ["catch a connecting flight 表示赶上转机航班。", "是否需要重新过安检、入境或领取行李取决于机场、航线和联程安排。"],
+      "tags": ["airport", "connections", "flights", "travel"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-baggage-claim",
+      "term": "baggage claim",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行李领取区",
+      "explanationZh": "抵达机场后，旅客等待并取回托运行李的区域，通常设有多个行李转盘。",
+      "examples": [{"en": "Follow the signs downstairs to baggage claim.", "zh": "请跟着指示牌下楼前往行李领取区。", "scenarioZh": "落地后从登机口前往取行李"}],
+      "usageNotesZh": ["go to baggage claim 表示前往行李领取区。", "这里的 claim 指领取，不是指提出赔偿；行李异常通常另到服务柜台报告。"],
+      "tags": ["airport", "baggage", "arrivals", "navigation"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "airport-baggage-carousel",
+      "term": "baggage carousel",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行李转盘",
+      "explanationZh": "抵达大厅中循环运送托运行李、供旅客认领的传送设备，屏幕通常会标明对应航班。",
+      "examples": [{"en": "Our bags will arrive on baggage carousel six.", "zh": "我们的行李会从 6 号行李转盘出来。", "scenarioZh": "查看抵达航班对应的取行李位置"}],
+      "usageNotesZh": ["wait by the baggage carousel 表示在行李转盘旁等待。", "取走外观相似的行李箱前，应核对姓名标签或其他识别信息。"],
+      "tags": ["airport", "baggage", "arrivals", "equipment"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
