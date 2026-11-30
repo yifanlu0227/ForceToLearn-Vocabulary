@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-11-30-canadian-daily-life",
+  "title": "加拿大日常生活：牙科预约、检查、治疗与保险结算",
+  "publishedOn": "2026-11-30",
+  "entries": [
+    {
+      "id": "dental-appointment",
+      "term": "dental appointment",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科预约；看牙预约",
+      "explanationZh": "与牙科诊所约定的就诊时间，可以用于常规检查、洗牙、治疗或紧急问题评估。",
+      "examples": [{"en": "I need to book a dental appointment for a tooth that has been hurting since yesterday.", "zh": "我需要预约看牙，因为有颗牙从昨天开始一直疼。", "scenarioZh": "打电话向牙科诊所说明就诊原因"}],
+      "usageNotesZh": ["book or schedule a dental appointment 表示预约看牙。", "预约时应说明是常规检查还是正在疼痛，以便诊所安排合适时段。"],
+      "tags": ["dental-care", "appointments", "health", "daily-life"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-clinic",
+      "term": "dental clinic",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科诊所",
+      "explanationZh": "提供牙齿检查、清洁和治疗等服务的医疗场所，可能有牙医、牙科卫生师和前台人员。",
+      "examples": [{"en": "The dental clinic is accepting new patients this month.", "zh": "这家牙科诊所本月正在接收新患者。", "scenarioZh": "寻找离家较近并接收新患者的诊所"}],
+      "usageNotesZh": ["accepting new patients 表示正在接收新患者。", "首次预约前可询问营业时间、保险直接结算和取消政策。"],
+      "tags": ["dental-care", "clinics", "healthcare", "community"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-dentist",
+      "term": "dentist",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙医；牙科医生",
+      "explanationZh": "负责诊断牙齿和口腔问题、制定治疗方案并进行补牙、拔牙等操作的专业人员。",
+      "examples": [{"en": "The dentist checked the tooth and explained why it was sensitive.", "zh": "牙医检查了那颗牙，并解释了它为什么敏感。", "scenarioZh": "因喝冷水时牙齿不适而就诊"}],
+      "usageNotesZh": ["see a dentist 表示去看牙医。", "询问治疗时可以说 What are my options?（我有哪些治疗选择？）"],
+      "tags": ["dental-care", "professionals", "healthcare", "treatment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-hygienist",
+      "term": "dental hygienist",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科卫生师；洁牙师",
+      "explanationZh": "主要进行牙齿清洁、牙龈评估和口腔卫生指导的专业人员，常在牙医检查前提供服务。",
+      "examples": [{"en": "The dental hygienist showed me how to clean around the back teeth.", "zh": "牙科卫生师向我示范了怎样清洁后面的牙齿。", "scenarioZh": "洗牙后接受日常清洁指导"}],
+      "usageNotesZh": ["在加拿大诊所中，清洁通常由 dental hygienist 完成，诊断和治疗则由 dentist 负责。", "具体执业范围和诊所流程会因省份与机构而异。"],
+      "tags": ["dental-care", "professionals", "cleaning", "prevention"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-exam",
+      "term": "dental exam",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科检查；口腔检查",
+      "explanationZh": "牙医检查牙齿、牙龈、咬合和口腔组织，并判断是否需要影像或进一步治疗的过程。",
+      "examples": [{"en": "The dental exam found a small cavity between two teeth.", "zh": "牙科检查发现两颗牙之间有一个小蛀洞。", "scenarioZh": "定期检查时发现尚未明显疼痛的问题"}],
+      "usageNotesZh": ["routine dental exam 表示常规牙科检查。", "检查与洗牙可能分开计费，预约和查看保险额度时应分别确认。"],
+      "tags": ["dental-care", "exams", "prevention", "healthcare"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-teeth-cleaning",
+      "term": "teeth cleaning",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "洗牙；牙齿清洁",
+      "explanationZh": "由牙科专业人员清除牙菌斑和牙结石，并按需要抛光牙面的预防性护理。",
+      "examples": [{"en": "My teeth cleaning took about forty-five minutes.", "zh": "我的洗牙大约花了四十五分钟。", "scenarioZh": "完成定期牙齿清洁后安排下次预约"}],
+      "usageNotesZh": ["book a cleaning 是口语中常见的预约洗牙说法。", "清洁时间和费用取决于牙结石情况、所需单位数以及保险计划。"],
+      "tags": ["dental-care", "cleaning", "prevention", "appointments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-filling",
+      "term": "dental filling",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "补牙材料；补牙处理",
+      "explanationZh": "清除受损或蛀坏部分后，用材料填补牙齿缺损、恢复形状和功能的治疗及其填充物。",
+      "examples": [{"en": "The dentist recommended a dental filling before the cavity became larger.", "zh": "牙医建议趁蛀洞变大前进行补牙。", "scenarioZh": "听取早期蛀牙的治疗建议"}],
+      "usageNotesZh": ["get or have a filling 表示接受补牙治疗。", "材料选择、耐用程度和自付金额应在治疗前向诊所确认。"],
+      "tags": ["dental-care", "fillings", "treatment", "teeth"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-cavity",
+      "term": "cavity",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "蛀洞；龋洞",
+      "explanationZh": "牙齿因龋坏形成的受损区域或小洞，早期可能没有疼痛，通常需要由牙医判断如何处理。",
+      "examples": [{"en": "The X-ray showed a cavity that was not visible during the exam.", "zh": "X 光片显示了一个检查时肉眼看不到的蛀洞。", "scenarioZh": "牙医讲解牙科影像结果"}],
+      "usageNotesZh": ["have a cavity 表示有蛀洞；fill a cavity 表示把蛀洞补起来。", "cavity 指形成的洞，tooth decay 更强调造成损害的龋坏过程。"],
+      "tags": ["dental-care", "tooth-decay", "diagnosis", "teeth"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-tooth-decay",
+      "term": "tooth decay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "龋齿；蛀牙；牙齿龋坏",
+      "explanationZh": "牙齿硬组织逐渐受损的过程，可能形成蛀洞，并在加重后出现敏感或疼痛。",
+      "examples": [{"en": "The dentist said the tooth decay was still at an early stage.", "zh": "牙医说这颗牙的龋坏还处于早期。", "scenarioZh": "讨论检查中发现的早期蛀牙"}],
+      "usageNotesZh": ["prevent tooth decay 表示预防蛀牙。", "decay 在这里通常作不可数名词，描述龋坏过程而不是单个洞。"],
+      "tags": ["dental-care", "tooth-decay", "prevention", "teeth"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-toothache",
+      "term": "toothache",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙痛",
+      "explanationZh": "牙齿内部或周围区域的疼痛，可以是持续痛、咬合痛或受到冷热刺激后的疼痛。",
+      "examples": [{"en": "The toothache kept me awake, so I called the clinic when it opened.", "zh": "牙痛让我睡不着，所以诊所一开门我就打了电话。", "scenarioZh": "夜间牙痛后预约尽快就诊"}],
+      "usageNotesZh": ["have a toothache 表示牙痛。", "向诊所说明持续时间、疼痛位置、肿胀或发热等情况，有助于判断预约紧急程度。"],
+      "tags": ["dental-care", "pain", "symptoms", "appointments"],
+      "wordAnalysis": {"textZh": "-ache 表示持续性疼痛，也见于 headache（头痛）和 stomachache（胃痛）。"}
+    },
+    {
+      "id": "dental-tooth-sensitivity",
+      "term": "tooth sensitivity",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙齿敏感",
+      "explanationZh": "牙齿接触冷、热、甜或酸的食物时出现短暂刺痛或不适的情况，原因需要结合检查判断。",
+      "examples": [{"en": "I have tooth sensitivity whenever I drink cold water.", "zh": "我每次喝冷水都会牙齿敏感。", "scenarioZh": "向牙医描述冷热刺激引起的不适"}],
+      "usageNotesZh": ["sensitivity to cold 表示对冷刺激敏感。", "记录是哪颗牙、刺激消失后疼多久，比只说 My teeth hurt 更具体。"],
+      "tags": ["dental-care", "sensitivity", "symptoms", "teeth"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-chipped-tooth",
+      "term": "chipped tooth",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "崩了一小块的牙；缺角牙",
+      "explanationZh": "牙齿边缘或表面有一小块脱落的情况，可能只影响外观，也可能伴随锋利边缘或敏感。",
+      "examples": [{"en": "I chipped a tooth while biting something hard.", "zh": "我咬硬东西时崩了一小块牙。", "scenarioZh": "意外损伤后联系牙科诊所"}],
+      "usageNotesZh": ["chip a tooth 表示把牙崩掉一小块。", "如果找到脱落碎片可以妥善保存，并向诊所说明是否疼痛或出血。"],
+      "tags": ["dental-care", "injuries", "teeth", "urgent-care"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-cracked-tooth",
+      "term": "cracked tooth",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "有裂纹的牙；裂牙",
+      "explanationZh": "牙齿出现裂纹或裂缝，可能在咬东西、松口或受冷热刺激时疼痛，外观上不一定明显。",
+      "examples": [{"en": "The dentist suspected a cracked tooth because it hurt when I chewed.", "zh": "因为我咀嚼时疼，牙医怀疑牙齿有裂纹。", "scenarioZh": "检查难以定位的咬合疼痛"}],
+      "usageNotesZh": ["suspect a cracked tooth 表示怀疑存在裂牙。", "cracked tooth 通常比 chipped tooth 更强调裂纹，而不是边缘缺掉一块。"],
+      "tags": ["dental-care", "injuries", "pain", "teeth"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-wisdom-tooth",
+      "term": "wisdom tooth",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "智齿",
+      "explanationZh": "位于牙列最后方、通常在较晚年龄萌出的第三磨牙，可能正常长出，也可能因空间不足而出现问题。",
+      "examples": [{"en": "One wisdom tooth is partly covered by the gum.", "zh": "有一颗智齿部分被牙龈覆盖。", "scenarioZh": "向牙医说明后牙区域反复不适"}],
+      "usageNotesZh": ["复数为 wisdom teeth。", "是否需要拔除要结合症状、位置和影像由牙科专业人员评估。"],
+      "tags": ["dental-care", "wisdom-teeth", "exams", "treatment"],
+      "wordAnalysis": {"textZh": "tooth 的不规则复数是 teeth，因此多颗智齿写 wisdom teeth。"}
+    },
+    {
+      "id": "dental-bleeding-gums",
+      "term": "bleeding gums",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙龈出血",
+      "explanationZh": "刷牙、使用牙线或受到刺激时牙龈出血的情况，应结合持续时间、肿胀和口腔检查判断原因。",
+      "examples": [{"en": "I have noticed bleeding gums when I brush my teeth.", "zh": "我刷牙时注意到牙龈会出血。", "scenarioZh": "洗牙前向牙科卫生师说明症状"}],
+      "usageNotesZh": ["my gums bleed 表示我的牙龈会出血。", "告诉诊所症状持续多久以及是否正在服用影响出血的药物。"],
+      "tags": ["dental-care", "gums", "symptoms", "prevention"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-x-ray",
+      "term": "dental X-ray",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科 X 光片；牙科放射检查",
+      "explanationZh": "用于查看牙齿内部、牙根和骨组织等肉眼难以直接观察区域的影像检查。",
+      "examples": [{"en": "The dentist ordered a dental X-ray before deciding on treatment.", "zh": "牙医在决定治疗方案前安排了牙科 X 光检查。", "scenarioZh": "评估疼痛牙齿的牙根和周围组织"}],
+      "usageNotesZh": ["take dental X-rays 表示拍牙科 X 光片。", "怀孕或可能怀孕时，应在检查前主动告知诊所。"],
+      "tags": ["dental-care", "imaging", "diagnosis", "exams"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-local-anesthetic",
+      "term": "local anesthetic",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "局部麻醉药",
+      "explanationZh": "牙科操作前用于让特定口腔区域暂时失去痛觉的药物，患者通常保持清醒。",
+      "examples": [{"en": "The dentist used a local anesthetic before starting the filling.", "zh": "开始补牙前，牙医使用了局部麻醉药。", "scenarioZh": "接受补牙治疗前进行局部麻醉"}],
+      "usageNotesZh": ["the area is still numb 表示该区域仍然麻木。", "麻醉未消退时应按诊所指示避免咬伤嘴唇、脸颊或舌头。"],
+      "tags": ["dental-care", "anesthesia", "treatment", "pain-control"],
+      "wordAnalysis": {"textZh": "anesthetic 可指麻醉药；anesthesia 通常指麻醉状态或麻醉过程。"}
+    },
+    {
+      "id": "dental-root-canal",
+      "term": "root canal",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "根管治疗；牙根管",
+      "explanationZh": "日常就诊语境中常指清除牙齿内部受感染或受损组织、清洁并封闭根管的治疗。",
+      "examples": [{"en": "The dentist said the tooth might need a root canal instead of another filling.", "zh": "牙医说这颗牙可能需要做根管治疗，而不是再补一次。", "scenarioZh": "讨论深度龋坏牙齿的治疗选择"}],
+      "usageNotesZh": ["need or have a root canal 表示需要或接受根管治疗。", "root canal 也可以指牙齿内部的根管结构，具体含义要看上下文。"],
+      "tags": ["dental-care", "root-canal", "treatment", "teeth"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-crown",
+      "term": "dental crown",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙冠；牙套",
+      "explanationZh": "覆盖在受损牙齿外部、用于恢复形状、强度和咬合功能的定制修复体。",
+      "examples": [{"en": "The tooth will need a dental crown after the root canal.", "zh": "这颗牙做完根管治疗后需要安装牙冠。", "scenarioZh": "了解根管治疗后的修复步骤"}],
+      "usageNotesZh": ["get a crown 表示安装牙冠。", "治疗可能先使用 temporary crown 临时牙冠，再安装 permanent crown 永久牙冠。"],
+      "tags": ["dental-care", "crowns", "restoration", "treatment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-tooth-extraction",
+      "term": "tooth extraction",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "拔牙；牙齿拔除术",
+      "explanationZh": "由牙科专业人员将无法保留、引起问题或因治疗计划需要移除的牙齿拔出的操作。",
+      "examples": [{"en": "The dentist reviewed the aftercare instructions before the tooth extraction.", "zh": "拔牙前，牙医讲解了术后护理说明。", "scenarioZh": "接受拔牙治疗前确认注意事项"}],
+      "usageNotesZh": ["extract a tooth 表示拔除一颗牙；have a tooth extracted 表示接受拔牙。", "术后应遵循诊所提供的止血、饮食和复诊说明。"],
+      "tags": ["dental-care", "extraction", "treatment", "aftercare"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-insurance",
+      "term": "dental insurance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科保险",
+      "explanationZh": "按照保险计划条款报销部分合资格牙科费用的保障，常见于雇主福利或个人保险计划。",
+      "examples": [{"en": "Does this clinic accept my dental insurance plan?", "zh": "这家诊所接受我的牙科保险计划吗？", "scenarioZh": "首次预约前询问诊所结算方式"}],
+      "usageNotesZh": ["dental coverage 表示牙科保障范围。", "诊所接受保险不代表所有项目全额报销，仍应确认比例、额度和不保项目。"],
+      "tags": ["dental-care", "insurance", "benefits", "costs"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-annual-maximum",
+      "term": "annual maximum",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "年度最高报销额",
+      "explanationZh": "牙科保险在一个保障年度内最多支付的总金额，达到上限后的合资格费用通常需自行承担。",
+      "examples": [{"en": "I checked my annual maximum before scheduling the crown.", "zh": "安排牙冠治疗前，我查看了年度最高报销额。", "scenarioZh": "规划金额较高的牙科治疗"}],
+      "usageNotesZh": ["remaining annual maximum 表示本保障年度剩余的最高可报金额。", "保障年度不一定与自然年一致，应查看计划的具体起止日期。"],
+      "tags": ["dental-care", "insurance", "benefits", "costs"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-pre-authorization",
+      "term": "pre-authorization",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "治疗前预先审批；预授权",
+      "explanationZh": "在进行金额较高或复杂治疗前，把治疗计划和费用提交给保险方，预先了解可能报销金额的流程。",
+      "examples": [{"en": "The clinic submitted a pre-authorization for the proposed treatment.", "zh": "诊所为拟议的治疗提交了预授权申请。", "scenarioZh": "牙冠治疗前确认保险预计支付金额"}],
+      "usageNotesZh": ["submit a pre-authorization 表示提交预授权申请。", "预授权通常是基于当时资料的估算，不一定保证最终付款金额。"],
+      "tags": ["dental-care", "insurance", "approval", "treatment-planning"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-treatment-plan",
+      "term": "treatment plan",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "治疗计划",
+      "explanationZh": "列出建议进行的牙科项目、优先顺序、时间安排和预估费用的方案。",
+      "examples": [{"en": "Can I have a written copy of the treatment plan and cost estimate?", "zh": "我可以要一份书面的治疗计划和费用估算吗？", "scenarioZh": "决定是否接受多项牙科治疗前索取资料"}],
+      "usageNotesZh": ["review a treatment plan 表示审阅治疗计划。", "可询问哪些项目较紧急、有哪些替代方案，以及费用是否已包括检查和影像。"],
+      "tags": ["dental-care", "treatment-planning", "costs", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "dental-direct-billing",
+      "term": "direct billing",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "向保险公司直接结算",
+      "explanationZh": "诊所把牙科费用申请直接提交给保险方，并让患者现场支付未获保险承担部分的结算方式。",
+      "examples": [{"en": "The clinic offers direct billing, but I still have to pay the uncovered portion.", "zh": "诊所可以向保险公司直接结算，但我仍需支付未获保障的部分。", "scenarioZh": "看牙前确认付款和报销流程"}],
+      "usageNotesZh": ["offer direct billing 表示提供保险直接结算服务。", "直接结算不等于零自付；患者仍有责任确认保险范围和最终欠款。"],
+      "tags": ["dental-care", "insurance", "billing", "payments"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
