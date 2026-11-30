@@ -46,6 +46,7 @@ aluminum foil
 amenity
 amortization period
 annual fee
+annual maximum
 anonymize
 antibiotics
 antihistamine
@@ -141,6 +142,7 @@ black diamond
 black ice
 blanch
 bleach
+bleeding gums
 blind spot
 blinds
 blinker
@@ -251,6 +253,7 @@ catch the bus
 catch up
 catchment area
 caulk
+cavity
 ceiling fan
 certified cheque
 certified copy
@@ -269,6 +272,7 @@ childproof cap
 chills
 chip and PIN
 chip in
+chipped tooth
 cilantro
 circle back
 circuit breaker
@@ -363,6 +367,7 @@ cover charge
 cover letter
 coworker
 crack an egg
+cracked tooth
 crash
 cream
 credit
@@ -442,6 +447,15 @@ delivery estimate
 delivery fee
 delivery instructions
 delivery window
+dental appointment
+dental clinic
+dental crown
+dental exam
+dental filling
+dental hygienist
+dental insurance
+dental X-ray
+dentist
 deodorant
 department
 departure board
@@ -455,6 +469,7 @@ dietary restriction
 dig out
 dimmer switch
 dine-in
+direct billing
 direct deposit
 direct deposit alert
 discount code
@@ -888,6 +903,7 @@ loan agreement
 loan payment
 loan period
 loan term
+local anesthetic
 local bus
 local charity
 locker
@@ -1172,6 +1188,7 @@ pour-over
 power bar
 power outage
 pre-approved
+pre-authorization
 pre-authorized debit
 pre-authorized payment
 pre-order
@@ -1352,6 +1369,7 @@ rolling pin
 room for cream
 room temperature
 roommate
+root canal
 rotisserie chicken
 round
 roundabout
@@ -1645,6 +1663,7 @@ tarp
 task owner
 tea towel
 teaching assistant
+teeth cleaning
 temporary position
 temporary stop
 tenancy
@@ -1681,6 +1700,10 @@ toilet paper
 toll
 tongs
 toonie
+tooth decay
+tooth extraction
+tooth sensitivity
+toothache
 toothbrush
 toothpaste
 top up
@@ -1713,6 +1736,7 @@ transit number
 transit operator
 transit pass
 treadmill
+treatment plan
 triage
 trial class
 trip planner
@@ -1813,6 +1837,7 @@ wipe
 wipe down
 wiper blades
 wire transfer
+wisdom tooth
 withdraw
 withdraw from a course
 withdrawal alert
