@@ -125,7 +125,10 @@ beginner class
 beginner slope
 behind schedule
 bell pepper
+beneficiary
 benefits
+benefits enrollment
+bereavement leave
 best before date
 best-before date
 bibliography
@@ -366,6 +369,7 @@ cover a shift
 cover charge
 cover letter
 coworker
+CPP contribution
 crack an egg
 cracked tooth
 crash
@@ -539,6 +543,7 @@ eastbound
 eavestrough
 eggplant
 eh
+EI premium
 elective
 electrical outlet
 elementary school
@@ -551,6 +556,7 @@ elliptical
 emergency kit
 emergency repair
 emergency shelter
+employee assistance program
 employee badge
 employment contract
 en-suite laundry
@@ -726,6 +732,7 @@ gridlock
 grocery pickup
 grocery store
 groomed trail
+gross pay
 ground beef
 group project
 grout
@@ -757,6 +764,7 @@ head
 headache
 headliner
 heads-up
+health benefits
 health card
 heartburn
 heating
@@ -779,6 +787,7 @@ homeroom
 honk
 host
 hot water
+hourly rate
 hourly wage
 house wine
 household hazardous waste
@@ -872,6 +881,8 @@ learning management system
 lease
 lease assignment
 lease renewal
+leave of absence
+leave request
 lecture
 leftovers
 leisure swim
@@ -944,6 +955,7 @@ meal program
 measuring cup
 meat counter
 median
+medical leave
 medication label
 medium rare
 meeting invite
@@ -996,6 +1008,7 @@ nasal congestion
 nasal spray
 neat
 neighbourhood association
+net pay
 newcomer services
 next stop
 nightcap
@@ -1077,6 +1090,7 @@ overdue fine
 overdue rent
 overhead bin
 overtime
+overtime hours
 overweight baggage
 P-trap
 PA day
@@ -1096,6 +1110,7 @@ paraphrase
 parcel locker
 parchment paper
 parent-teacher interview
+parental leave
 paring knife
 park and ride
 parka
@@ -1117,11 +1132,14 @@ passenger
 pat dry
 patio
 patio seating
+pay date
+pay period
 pay rent
 pay stub
 payee
 payment due date
 payroll
+payroll deduction
 peak hours
 peak period
 peeler
@@ -1291,6 +1309,7 @@ registration fee
 registration opens
 regular
 regular fit
+regular hours
 regular mail
 regular price
 reheat
@@ -1647,6 +1666,7 @@ swollen
 syllabus
 symptom relief
 system map
+T4 slip
 table for two
 tailgate
 take a number
@@ -1661,6 +1681,7 @@ tap water
 tapered leg
 tarp
 task owner
+taxable benefit
 tea towel
 teaching assistant
 teeth cleaning
@@ -1759,6 +1780,7 @@ unfurnished
 unit price
 unmute
 unopened
+unpaid leave
 up in the air
 urgent care
 usher
@@ -1768,6 +1790,8 @@ utility account
 utility knife
 V-neck
 vacate
+vacation balance
+vacation pay
 vacation request
 vacuum
 valance
@@ -1852,6 +1876,7 @@ workload
 workout
 wrap up
 yard waste
+year-to-date earnings
 yield
 you bet
 zest
