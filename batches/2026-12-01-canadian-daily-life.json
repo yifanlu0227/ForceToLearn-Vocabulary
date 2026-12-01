@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-01-canadian-daily-life",
+  "title": "加拿大日常生活：工资单、休假申请与员工福利",
+  "publishedOn": "2026-12-01",
+  "entries": [
+    {
+      "id": "work-pay-period",
+      "term": "pay period",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "工资计算周期；计薪期",
+      "explanationZh": "雇主计算某次工资所涵盖的工作日期范围，例如每周、每两周或每月一个周期。",
+      "examples": [{"en": "This pay period covers the last two weeks of November.", "zh": "这个计薪期涵盖十一月最后两周。", "scenarioZh": "核对工资单上的起止日期"}],
+      "usageNotesZh": ["biweekly pay period 表示每两周一次的计薪周期。", "pay period 是计算范围，pay date 是实际发薪日期，两者可能不同。"],
+      "tags": ["work", "payroll", "salary", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-pay-date",
+      "term": "pay date",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "发薪日；工资支付日期",
+      "explanationZh": "雇主计划发放工资、并在工资单上标明的日期，到账时间还可能受银行处理影响。",
+      "examples": [{"en": "The pay date is Friday, but the deposit sometimes appears Thursday evening.", "zh": "发薪日是周五，但存款有时周四晚上就会显示。", "scenarioZh": "确认工资何时存入银行账户"}],
+      "usageNotesZh": ["next pay date 表示下一个发薪日。", "如果发薪日遇到假期，应查看雇主公布的提前或顺延安排。"],
+      "tags": ["work", "payroll", "payments", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-gross-pay",
+      "term": "gross pay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "税前工资；扣款前总收入",
+      "explanationZh": "在扣除所得税、养老金、就业保险和其他项目之前，本次工资所包含的总金额。",
+      "examples": [{"en": "My gross pay includes regular hours, overtime, and a bonus.", "zh": "我的税前工资包括正常工时、加班费和奖金。", "scenarioZh": "查看本期工资由哪些收入项目组成"}],
+      "usageNotesZh": ["gross pay 与 net pay 相对，后者是扣款后的实发金额。", "比较年薪和单次工资时，应先确认金额是税前还是税后。"],
+      "tags": ["work", "payroll", "income", "taxes"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-net-pay",
+      "term": "net pay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "税后实发工资；净工资",
+      "explanationZh": "从税前工资中减去税款、法定缴费和其他扣款后，员工实际获得的金额。",
+      "examples": [{"en": "The net pay on my pay statement matches the amount deposited into my account.", "zh": "工资单上的税后实发金额与存入我账户的金额一致。", "scenarioZh": "把工资单与银行入账记录进行核对"}],
+      "usageNotesZh": ["take-home pay 是 net pay 的常见口语说法。", "实发工资比平时少时，应逐项比较本期与上期扣款。"],
+      "tags": ["work", "payroll", "income", "payments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-regular-hours",
+      "term": "regular hours",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "正常工时；常规工作时数",
+      "explanationZh": "按正常工资标准计算的工作小时数，与加班、假期或其他特殊类别的工时分开列示。",
+      "examples": [{"en": "The pay statement lists eighty regular hours for this pay period.", "zh": "工资单列出这个计薪期有八十个正常工时。", "scenarioZh": "核对按小时计薪员工的工时记录"}],
+      "usageNotesZh": ["regular rate 表示正常工资率。", "正常工时和加班工时的划分应以适用劳动规则及雇佣安排为准。"],
+      "tags": ["work", "hours", "payroll", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-overtime-hours",
+      "term": "overtime hours",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "加班工时",
+      "explanationZh": "超过适用正常工时标准、并可能按加班工资率计算的工作小时数。",
+      "examples": [{"en": "Two overtime hours are missing from this pay statement.", "zh": "这份工资单少算了两个加班工时。", "scenarioZh": "发现工资单与提交的工时记录不符"}],
+      "usageNotesZh": ["work overtime 表示加班；claim overtime hours 表示申报加班工时。", "并非所有岗位或额外工作时间都自动符合加班费条件。"],
+      "tags": ["work", "overtime", "hours", "payroll"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-hourly-rate",
+      "term": "hourly rate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "小时工资率；时薪",
+      "explanationZh": "每工作一小时对应的基本工资金额，可用于计算正常工时收入和部分加班收入。",
+      "examples": [{"en": "My new hourly rate takes effect at the beginning of the next pay period.", "zh": "我的新时薪从下一个计薪期开始生效。", "scenarioZh": "确认加薪何时反映在工资中"}],
+      "usageNotesZh": ["an hourly rate of $30 表示每小时 30 加元。", "核对时要区分 basic hourly rate 和 overtime rate。"],
+      "tags": ["work", "wages", "payroll", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-payroll-deduction",
+      "term": "payroll deduction",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "工资扣款；薪资代扣项目",
+      "explanationZh": "雇主在发放工资前从税前金额中扣除的项目，可包括法定扣款、福利保费或员工授权的其他款项。",
+      "examples": [{"en": "I asked payroll to explain an unfamiliar deduction on my pay statement.", "zh": "我请薪资部门解释工资单上一项不熟悉的扣款。", "scenarioZh": "发现本期实发工资低于预期"}],
+      "usageNotesZh": ["mandatory deduction 表示强制扣款；voluntary deduction 表示自愿授权扣款。", "不认识的扣款应向薪资或人力资源部门核实，不要只按名称猜测。"],
+      "tags": ["work", "payroll", "deductions", "income"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-cpp-contribution",
+      "term": "CPP contribution",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "加拿大退休金计划缴费",
+      "explanationZh": "符合条件的就业收入中由员工和雇主按规定缴纳到加拿大退休金计划的金额，通常显示在工资单扣款栏。",
+      "examples": [{"en": "The CPP contribution is listed separately from income tax on my pay statement.", "zh": "工资单上的加拿大退休金计划缴费与所得税分开列示。", "scenarioZh": "阅读工资单中的法定扣款项目"}],
+      "usageNotesZh": ["contribution 在这里指缴费金额。", "具体费率、免缴额和年度上限可能变化，应以加拿大政府当年规则为准。"],
+      "tags": ["work", "payroll", "cpp", "deductions"],
+      "wordAnalysis": {"textZh": "CPP 是 Canada Pension Plan（加拿大退休金计划）的缩写。"}
+    },
+    {
+      "id": "work-ei-premium",
+      "term": "EI premium",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "就业保险保费",
+      "explanationZh": "员工从符合条件的就业收入中缴纳的就业保险费用，雇主也按规定承担相应部分。",
+      "examples": [{"en": "My EI premium appears under statutory deductions.", "zh": "我的就业保险保费列在法定扣款项目下。", "scenarioZh": "区分工资单上的税款和保险缴费"}],
+      "usageNotesZh": ["insurance premium 表示保险保费，不是保险赔付金额。", "缴费达到年度上限后的处理以当年规则和工资系统记录为准。"],
+      "tags": ["work", "payroll", "employment-insurance", "deductions"],
+      "wordAnalysis": {"textZh": "EI 是 Employment Insurance（就业保险）的缩写。"}
+    },
+    {
+      "id": "work-vacation-pay",
+      "term": "vacation pay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "休假工资；带薪年假对应工资",
+      "explanationZh": "员工在休年假时获得或按规定累计、支付的工资金额，计算和发放方式取决于适用规则与雇佣安排。",
+      "examples": [{"en": "My vacation pay is shown as a separate line on the pay statement.", "zh": "我的休假工资在工资单上单独列了一行。", "scenarioZh": "查看假期相关收入如何发放"}],
+      "usageNotesZh": ["vacation pay 指金额，vacation time 指可休假的时间，两者不要混淆。", "有些安排随每次工资发放，有些在休假时支付。"],
+      "tags": ["work", "vacation", "payroll", "leave"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-taxable-benefit",
+      "term": "taxable benefit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "应税福利",
+      "explanationZh": "雇主提供、但按照税务规则需要计入员工收入并可能产生税款的福利或非现金待遇。",
+      "examples": [{"en": "The employer-paid parking appears as a taxable benefit on my pay statement.", "zh": "雇主支付的停车费作为应税福利显示在我的工资单上。", "scenarioZh": "发现工资单收入高于实际现金工资"}],
+      "usageNotesZh": ["report a taxable benefit 表示申报应税福利。", "福利是否应税取决于具体性质和税务规则，不能仅凭是否由雇主支付判断。"],
+      "tags": ["work", "benefits", "taxes", "payroll"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-year-to-date-earnings",
+      "term": "year-to-date earnings",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "本年截至目前累计收入",
+      "explanationZh": "从本年度开始到当前工资单日期为止，工资系统累计记录的就业收入金额。",
+      "examples": [{"en": "I checked my year-to-date earnings before estimating my annual income.", "zh": "估算全年收入前，我查看了本年截至目前的累计收入。", "scenarioZh": "根据最新工资单预估年度总收入"}],
+      "usageNotesZh": ["工资单上常缩写为 YTD earnings。", "它不是全年最终收入，年内后续工资、奖金和调整还会改变总额。"],
+      "tags": ["work", "payroll", "income", "records"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-t4-slip",
+      "term": "T4 slip",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "T4 工资收入税表",
+      "explanationZh": "加拿大雇主向员工提供的年度税务表格，汇总就业收入、所得税代扣和部分法定缴费等信息。",
+      "examples": [{"en": "I downloaded my T4 slip from the employee portal for my tax return.", "zh": "我从员工门户下载了 T4 税表，用于报税。", "scenarioZh": "准备加拿大个人所得税申报材料"}],
+      "usageNotesZh": ["receive or download a T4 slip 表示收到或下载 T4 税表。", "一年内有多个雇主时，通常需要核对每个雇主分别提供的表格。"],
+      "tags": ["work", "taxes", "documents", "income"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-unpaid-leave",
+      "term": "unpaid leave",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "无薪假；无薪休假",
+      "explanationZh": "员工获准暂时不工作、但休假期间不领取正常工资的安排，是否保留福利需看政策。",
+      "examples": [{"en": "I requested three days of unpaid leave for a family matter.", "zh": "我因家庭事务申请了三天无薪假。", "scenarioZh": "带薪假余额不足时提交休假申请"}],
+      "usageNotesZh": ["take unpaid leave 表示休无薪假。", "申请前应确认对工资、福利、年资和假期累计的影响。"],
+      "tags": ["work", "leave", "time-off", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-leave-request",
+      "term": "leave request",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "休假申请；请假申请",
+      "explanationZh": "员工通过系统、表格或邮件向主管申请某段时间不工作的正式请求。",
+      "examples": [{"en": "My manager approved the leave request for next Friday.", "zh": "经理批准了我下周五的休假申请。", "scenarioZh": "在员工系统中查看请假审批状态"}],
+      "usageNotesZh": ["submit, approve 或 reject a leave request 分别表示提交、批准或拒绝休假申请。", "申请已提交不等于获批，订票前应查看正式状态。"],
+      "tags": ["work", "leave", "approval", "management"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-bereavement-leave",
+      "term": "bereavement leave",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "丧亲假；丧假",
+      "explanationZh": "员工因亲友去世而获准离岗处理事务、参加葬礼或哀悼的假期。",
+      "examples": [{"en": "HR explained the bereavement leave policy and the documents they needed.", "zh": "人力资源部门说明了丧假政策以及所需文件。", "scenarioZh": "因家人去世向公司了解请假安排"}],
+      "usageNotesZh": ["take bereavement leave 表示休丧假。", "可休天数、是否带薪和适用亲属范围取决于法律及公司政策。"],
+      "tags": ["work", "leave", "family", "hr"],
+      "wordAnalysis": {"textZh": "bereavement 与 bereaved 同词族；bereaved 描述失去亲友的人，bereavement 指丧亲状态或哀悼期。"}
+    },
+    {
+      "id": "work-parental-leave",
+      "term": "parental leave",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "育儿假；父母假",
+      "explanationZh": "新生儿或新收养儿童的父母为照护孩子而离岗一段时间的工作休假。",
+      "examples": [{"en": "He plans to start parental leave after his partner returns to work.", "zh": "他计划在伴侣复工后开始休育儿假。", "scenarioZh": "家庭安排父母双方的照护时间"}],
+      "usageNotesZh": ["go on parental leave 表示开始休育儿假。", "工作保护、就业保险福利和雇主补贴是不同概念，应分别核对资格与申请流程。"],
+      "tags": ["work", "leave", "parenting", "benefits"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-medical-leave",
+      "term": "medical leave",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "医疗休假；病假期",
+      "explanationZh": "因疾病、受伤、治疗或康复需要而暂时离岗的休假安排，可能需要符合相应政策或文件要求。",
+      "examples": [{"en": "She is on medical leave while recovering from surgery.", "zh": "她正在休医疗假，以便从手术中康复。", "scenarioZh": "向团队说明同事暂时离岗的安排"}],
+      "usageNotesZh": ["be on medical leave 表示正在休医疗假。", "无需向普通同事透露诊断细节，向人力资源部门提供材料时应遵循正式流程。"],
+      "tags": ["work", "leave", "health", "hr"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-leave-of-absence",
+      "term": "leave of absence",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "较长期正式离岗；休职",
+      "explanationZh": "员工经批准在一段较长时间内离开工作岗位、之后计划返回的正式安排，可以有薪或无薪。",
+      "examples": [{"en": "I spoke with HR about taking a leave of absence for my studies.", "zh": "我和人力资源部门讨论了因学习而申请一段时间离岗。", "scenarioZh": "规划较长期的教育休假"}],
+      "usageNotesZh": ["take a leave of absence 表示正式休职一段时间。", "它比普通短期 time off 更正式，通常需要书面批准并确认返岗安排。"],
+      "tags": ["work", "leave", "hr", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-vacation-balance",
+      "term": "vacation balance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "剩余年假余额；可用休假天数",
+      "explanationZh": "员工当前已经累计、尚未使用的年假小时数或天数。",
+      "examples": [{"en": "I checked my vacation balance before requesting a week off in December.", "zh": "申请十二月休一周前，我查看了剩余年假余额。", "scenarioZh": "在员工门户规划年底休假"}],
+      "usageNotesZh": ["remaining vacation balance 表示剩余年假余额。", "系统余额可能尚未计入待审批申请或未来累计，应结合公司政策确认。"],
+      "tags": ["work", "vacation", "leave", "hr-systems"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-benefits-enrollment",
+      "term": "benefits enrollment",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "员工福利登记；福利加入手续",
+      "explanationZh": "员工选择并登记加入雇主提供的医疗、牙科、保险或退休等福利计划的过程。",
+      "examples": [{"en": "I completed my benefits enrollment during my first week at the company.", "zh": "入职第一周，我完成了员工福利登记。", "scenarioZh": "新员工在门户中选择福利计划"}],
+      "usageNotesZh": ["complete benefits enrollment 表示完成福利登记。", "应在截止日期前核对家属、受益人、保障档位和员工自付金额。"],
+      "tags": ["work", "benefits", "onboarding", "hr"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-health-benefits",
+      "term": "health benefits",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "员工医疗福利；健康保险福利",
+      "explanationZh": "雇主福利计划中用于承担部分处方药、辅助医疗或其他合资格健康费用的保障。",
+      "examples": [{"en": "My health benefits begin after the waiting period ends.", "zh": "等待期结束后，我的医疗福利开始生效。", "scenarioZh": "确认新员工福利的生效日期"}],
+      "usageNotesZh": ["extended health benefits 常指省级公共医疗之外的补充保障。", "具体项目、报销比例和年度额度应查看计划手册或保险平台。"],
+      "tags": ["work", "benefits", "healthcare", "insurance"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-employee-assistance-program",
+      "term": "employee assistance program",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "员工援助计划",
+      "explanationZh": "由雇主提供或资助、为员工及有时包括其家属提供保密咨询和生活支持资源的项目。",
+      "examples": [{"en": "The employee assistance program offers confidential counselling sessions.", "zh": "员工援助计划提供保密的咨询服务。", "scenarioZh": "寻找工作压力和个人问题支持资源"}],
+      "usageNotesZh": ["常缩写为 EAP。", "服务范围、次数和家属资格因计划而异，紧急情况不能用普通预约代替紧急求助。"],
+      "tags": ["work", "benefits", "wellbeing", "support"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-beneficiary",
+      "term": "beneficiary",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险或福利受益人",
+      "explanationZh": "由员工指定、在适用保险或福利事件发生时有权获得相关款项或权益的人或机构。",
+      "examples": [{"en": "I updated the beneficiary on my workplace life insurance policy.", "zh": "我更新了公司人寿保险保单上的受益人。", "scenarioZh": "在员工福利平台维护家庭信息"}],
+      "usageNotesZh": ["name or designate a beneficiary 表示指定受益人。", "婚姻或家庭情况改变后应检查受益人设置，并遵循计划要求完成正式更新。"],
+      "tags": ["work", "benefits", "insurance", "family"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
