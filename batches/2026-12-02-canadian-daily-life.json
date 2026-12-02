@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-02-canadian-daily-life",
+  "title": "加拿大日常生活：酒店预订、入住与客房服务",
+  "publishedOn": "2026-12-02",
+  "entries": [
+    {
+      "id": "hotel-booking-confirmation",
+      "term": "booking confirmation",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "预订确认；订房确认信息",
+      "explanationZh": "酒店接受预订后发出的确认邮件、页面或文件，通常列有住宿日期、房型、价格和确认编号。",
+      "examples": [{"en": "I showed the booking confirmation on my phone at the front desk.", "zh": "我在前台出示了手机上的预订确认信息。", "scenarioZh": "办理酒店入住时核对预订"}],
+      "usageNotesZh": ["常见搭配：email a booking confirmation、receive a booking confirmation。", "入住前应核对姓名、日期、房型以及取消条件。"],
+      "tags": ["travel", "hotel", "booking", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-front-desk",
+      "term": "front desk",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "酒店前台；接待处",
+      "explanationZh": "酒店里办理入住、退房、领取房卡和处理住客问题的服务台，也可指负责这些事务的前台人员。",
+      "examples": [{"en": "Please leave your luggage with the front desk until your room is ready.", "zh": "房间准备好之前，请把行李寄存在前台。", "scenarioZh": "提前到达酒店但暂时不能入住"}],
+      "usageNotesZh": ["call the front desk 表示打电话联系酒店前台。", "在加拿大酒店里，front desk 比 reception 更常用于指具体服务台。"],
+      "tags": ["travel", "hotel", "service", "check-in"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-check-in-time",
+      "term": "check-in time",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "入住办理时间",
+      "explanationZh": "酒店规定住客通常可以开始领取房卡、进入客房的时间，并不保证提前到达就能立即入住。",
+      "examples": [{"en": "What is the check-in time for this hotel?", "zh": "这家酒店几点可以办理入住？", "scenarioZh": "订房前确认抵达时间是否合适"}],
+      "usageNotesZh": ["check-in 作名词或放在名词前时通常加连字符；动词写作 check in。", "常见问法：Can I check in before 3 p.m.?"],
+      "tags": ["travel", "hotel", "check-in", "schedule"],
+      "wordAnalysis": {"textZh": "check in 是动词“办理入住”；作名词或修饰 time 时写成带连字符的 check-in。"}
+    },
+    {
+      "id": "hotel-early-check-in",
+      "term": "early check-in",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "提前入住；提早办理入住",
+      "explanationZh": "在酒店正常入住时间之前进入客房的安排，通常取决于房间是否已清洁完毕，也可能收费。",
+      "examples": [{"en": "I requested early check-in because my flight arrives in the morning.", "zh": "因为我的航班早上抵达，所以我申请了提前入住。", "scenarioZh": "协调航班抵达时间与酒店入住安排"}],
+      "usageNotesZh": ["request early check-in 表示申请提前入住，不代表酒店已经确认。", "若无法提前入住，可以询问酒店能否先寄存行李。"],
+      "tags": ["travel", "hotel", "check-in", "requests"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-check-out-time",
+      "term": "check-out time",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "退房时间",
+      "explanationZh": "酒店要求住客在离店当天腾出客房并完成退房的最晚时间。",
+      "examples": [{"en": "Check-out time is 11 a.m., so we should pack tonight.", "zh": "退房时间是上午十一点，所以我们今晚应该收拾行李。", "scenarioZh": "安排离店当天的行程"}],
+      "usageNotesZh": ["check-out 作名词或放在名词前时通常加连字符；动词写作 check out。", "超过规定时间可能产生额外费用。"],
+      "tags": ["travel", "hotel", "check-out", "schedule"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-late-check-out",
+      "term": "late check-out",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "延迟退房；晚退房",
+      "explanationZh": "经酒店同意，在正常退房时间之后继续使用客房的安排，可能免费，也可能按小时或半天收费。",
+      "examples": [{"en": "Could I arrange a late check-out until 1 p.m.?", "zh": "我可以安排延迟到下午一点退房吗？", "scenarioZh": "返程航班较晚时向前台询问"}],
+      "usageNotesZh": ["ask for 或 request a late check-out 都表示申请延迟退房。", "应确认新的退房时间以及是否收费。"],
+      "tags": ["travel", "hotel", "check-out", "requests"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-key-card",
+      "term": "key card",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "房卡；电子门卡",
+      "explanationZh": "用于开启酒店客房门，有时也用于乘电梯或给房间供电的塑料卡片。",
+      "examples": [{"en": "My key card stopped working, so I asked the front desk to reset it.", "zh": "我的房卡失效了，所以我请前台重新设置。", "scenarioZh": "房卡无法打开客房门"}],
+      "usageNotesZh": ["常见搭配：issue、activate、reset 或 replace a key card。", "申请补发时，前台可能要求核对姓名和身份证件。"],
+      "tags": ["travel", "hotel", "room", "access"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-room-number",
+      "term": "room number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "房间号；客房号码",
+      "explanationZh": "酒店用来识别具体客房的号码，联系前台、签房账或请人送物品时常会被问到。",
+      "examples": [{"en": "Please write your room number on the breakfast voucher.", "zh": "请在早餐券上填写您的房间号。", "scenarioZh": "进入酒店早餐区时登记信息"}],
+      "usageNotesZh": ["为了安全，不要在公共区域大声说出房间号。", "前台口中的 room 常可直接指房间号，例如 What room are you in?"],
+      "tags": ["travel", "hotel", "room", "information"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-room-rate",
+      "term": "room rate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "房价；客房价格",
+      "explanationZh": "酒店对客房收取的价格，可能按晚计算，也可能因日期、房型和预订条件不同而变化。",
+      "examples": [{"en": "Does the room rate include breakfast and parking?", "zh": "这个房价包含早餐和停车费吗？", "scenarioZh": "比较不同酒店的实际住宿成本"}],
+      "usageNotesZh": ["nightly room rate 表示每晚房价。", "应确认报价是否另加税费、停车费或其他费用。"],
+      "tags": ["travel", "hotel", "booking", "costs"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-single-room",
+      "term": "single room",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "单人房；供一人入住的客房",
+      "explanationZh": "按一名住客安排的酒店房间；床型和可容纳人数仍应以酒店说明为准。",
+      "examples": [{"en": "I booked a single room for one night near the train station.", "zh": "我在火车站附近订了一晚单人房。", "scenarioZh": "独自出行时预订住宿"}],
+      "usageNotesZh": ["single room 描述入住安排，不一定等于房内只有一张特定尺寸的床。", "预订时同时核对 occupancy 和 bed type。"],
+      "tags": ["travel", "hotel", "room-type", "booking"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-double-room",
+      "term": "double room",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "双人房；供两人入住的客房",
+      "explanationZh": "通常按两名住客安排的酒店房间，但可能配一张大床，也可能配两张床，需要查看具体房型。",
+      "examples": [{"en": "We need a double room with two separate beds.", "zh": "我们需要一间有两张独立床的双人房。", "scenarioZh": "两位同行者希望分床住宿"}],
+      "usageNotesZh": ["不要只凭 double room 判断床数；可明确询问 one bed or two beds。", "two double beds 指两张双人床，与 double room 不是同一概念。"],
+      "tags": ["travel", "hotel", "room-type", "booking"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-connecting-room",
+      "term": "connecting room",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "连通房；有内部相通门的客房",
+      "explanationZh": "两间相邻客房之间设有内部房门，住客不用经过走廊就能互相通行，家庭出行时很实用。",
+      "examples": [{"en": "We requested connecting rooms so the children could stay next door.", "zh": "我们申请了连通房，让孩子们住在隔壁。", "scenarioZh": "家庭出行预订两间相邻客房"}],
+      "usageNotesZh": ["实际预订时常用复数 connecting rooms。", "connecting rooms 有内部相通门；adjoining rooms 只保证相邻，不一定内部连通。"],
+      "tags": ["travel", "hotel", "room-type", "family"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-accessible-room",
+      "term": "accessible room",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "无障碍客房",
+      "explanationZh": "为行动、听力、视力或其他无障碍需求提供相应设施的酒店客房，具体配置因酒店而异。",
+      "examples": [{"en": "I need an accessible room with a roll-in shower.", "zh": "我需要一间带无门槛淋浴的无障碍客房。", "scenarioZh": "预订时说明具体无障碍设施需求"}],
+      "usageNotesZh": ["不要只说 accessible；应明确需要的设施，例如 grab bars 或 roll-in shower。", "预订后可直接联系酒店确认房间配置。"],
+      "tags": ["travel", "hotel", "accessibility", "room-type"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-non-smoking-room",
+      "term": "non-smoking room",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "无烟客房；禁烟房",
+      "explanationZh": "规定不能在房内吸烟的酒店客房；违反规定可能产生额外清洁费。",
+      "examples": [{"en": "Could you confirm that my reservation is for a non-smoking room?", "zh": "您能确认我的预订是无烟客房吗？", "scenarioZh": "入住前确认房间的吸烟规定"}],
+      "usageNotesZh": ["non-smoking 作定语时通常带连字符。", "如果对烟味敏感，可进一步说明 allergy or sensitivity，而不是只重复房型名称。"],
+      "tags": ["travel", "hotel", "room-type", "health"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-housekeeping",
+      "term": "housekeeping",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "客房清洁服务；客房部",
+      "explanationZh": "酒店负责整理房间、更换床品毛巾和补充用品的服务，也可指提供这些服务的部门或人员。",
+      "examples": [{"en": "I asked housekeeping to bring two clean towels.", "zh": "我请客房服务人员送来两条干净毛巾。", "scenarioZh": "客房内需要补充干净用品"}],
+      "usageNotesZh": ["request housekeeping 表示要求清洁客房；decline housekeeping 表示不需要当天清洁。", "housekeeping 与 room service 不同，后者通常指送餐到房。"],
+      "tags": ["travel", "hotel", "cleaning", "service"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-room-service",
+      "term": "room service",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "客房送餐服务",
+      "explanationZh": "酒店把餐食或饮品送到住客房间的服务，通常有指定供应时段，并可能收取服务费。",
+      "examples": [{"en": "We ordered breakfast through room service.", "zh": "我们通过客房送餐服务点了早餐。", "scenarioZh": "不想离开房间时订餐"}],
+      "usageNotesZh": ["order room service 表示叫客房送餐。", "点餐前应查看菜单价格、送餐费、小费以及营业时间。"],
+      "tags": ["travel", "hotel", "food", "service"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-wake-up-call",
+      "term": "wake-up call",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "叫醒电话；电话叫早服务",
+      "explanationZh": "酒店在住客指定时间打到客房电话、提醒住客起床的服务。",
+      "examples": [{"en": "Could I schedule a wake-up call for 5:30 tomorrow morning?", "zh": "可以帮我安排明早五点半的叫醒电话吗？", "scenarioZh": "需要早起赶航班时联系前台"}],
+      "usageNotesZh": ["schedule 或 request a wake-up call 都表示安排叫醒电话。", "确认时间时最好说明 a.m. 或 p.m.，并自行设置备用闹钟。"],
+      "tags": ["travel", "hotel", "service", "schedule"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-luggage-storage",
+      "term": "luggage storage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行李寄存服务；行李存放处",
+      "explanationZh": "酒店在入住前或退房后暂时保管住客行李的服务，可能免费，也可能有时间或物品限制。",
+      "examples": [{"en": "Is luggage storage available after check-out?", "zh": "退房后可以寄存行李吗？", "scenarioZh": "离开酒店前还想继续在市区活动"}],
+      "usageNotesZh": ["leave luggage in storage 表示把行李寄存起来。", "寄存时应保留领取凭证，并确认贵重物品规定和最晚领取时间。"],
+      "tags": ["travel", "hotel", "luggage", "service"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-complimentary-breakfast",
+      "term": "complimentary breakfast",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "免费早餐；住宿附送早餐",
+      "explanationZh": "酒店不另外收费、作为住宿服务附送的早餐，但供应时间、地点和可用人数可能有限制。",
+      "examples": [{"en": "The room includes complimentary breakfast for two guests.", "zh": "这个房间包含两位住客的免费早餐。", "scenarioZh": "核对房价包含哪些餐饮服务"}],
+      "usageNotesZh": ["complimentary 在酒店语境中通常表示免费提供。", "应确认早餐形式、供应时间，以及儿童或额外住客是否包含。"],
+      "tags": ["travel", "hotel", "breakfast", "amenities"],
+      "wordAnalysis": {"textZh": "complimentary 表示“免费赠送的”；complementary 表示“互补的”，两者拼写和含义不同。"}
+    },
+    {
+      "id": "hotel-in-room-safe",
+      "term": "in-room safe",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "客房内保险箱",
+      "explanationZh": "设置在酒店客房内、由住客自行设定密码或按说明操作的小型保险箱。",
+      "examples": [{"en": "I stored my passport in the in-room safe.", "zh": "我把护照存放在客房内的保险箱里。", "scenarioZh": "外出游览前保管旅行证件"}],
+      "usageNotesZh": ["store something in the safe 表示把某物存进保险箱。", "离店前应清空保险箱并让柜门保持开启。"],
+      "tags": ["travel", "hotel", "security", "amenities"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-extra-blanket",
+      "term": "extra blanket",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "额外毛毯；加一条毯子",
+      "explanationZh": "客房原有寝具之外，住客因保暖或其他需要向酒店索取的附加毛毯。",
+      "examples": [{"en": "Could housekeeping bring an extra blanket to room 508?", "zh": "客房部可以给 508 房送一条额外毛毯吗？", "scenarioZh": "晚上觉得房间较冷时联系酒店"}],
+      "usageNotesZh": ["ask for 或 request an extra blanket 都可以表示索取额外毛毯。", "联系酒店时提供房间号，但不要在公共区域透露不必要的住客信息。"],
+      "tags": ["travel", "hotel", "room", "comfort"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-toiletries",
+      "term": "toiletries",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "洗漱用品；个人清洁用品",
+      "explanationZh": "用于洗漱和个人护理的物品，例如肥皂、洗发水、牙刷和牙膏；酒店实际提供的种类各不相同。",
+      "examples": [{"en": "I forgot my toothbrush, so I asked the front desk whether they had basic toiletries.", "zh": "我忘带牙刷了，所以询问前台是否有基本洗漱用品。", "scenarioZh": "入住后发现遗漏个人用品"}],
+      "usageNotesZh": ["toiletries 通常以复数形式泛指一组洗漱用品。", "complimentary toiletries 表示免费提供的洗漱用品。"],
+      "tags": ["travel", "hotel", "hygiene", "amenities"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-fully-booked",
+      "term": "fully booked",
+      "partsOfSpeech": ["adjective"],
+      "definitionZh": "已订满；没有空房",
+      "explanationZh": "酒店在某个日期或时段的可售客房已经全部被预订，暂时无法再接受新预订。",
+      "examples": [{"en": "The hotel is fully booked for the long weekend.", "zh": "这家酒店在长周末期间已经订满了。", "scenarioZh": "临近假期致电询问是否还有空房"}],
+      "usageNotesZh": ["be fully booked 是常见结构，例如 We are fully booked tonight。", "有人取消后仍可能出现空房，但不能把候补当作已确认预订。"],
+      "tags": ["travel", "hotel", "booking", "availability"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-credit-card-hold",
+      "term": "credit card hold",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "信用卡预授权冻结；信用卡暂扣额度",
+      "explanationZh": "酒店在入住时临时占用信用卡的一部分可用额度，用于担保房费或可能产生的额外消费；它不一定是最终扣款。",
+      "examples": [{"en": "The hotel placed a credit card hold for incidentals at check-in.", "zh": "酒店在入住时为可能产生的额外消费做了信用卡预授权冻结。", "scenarioZh": "发现信用卡可用额度暂时减少"}],
+      "usageNotesZh": ["place a hold on a credit card 表示对信用卡做预授权冻结。", "解除后恢复额度的时间取决于酒店和发卡机构，最终账单应与实际消费核对。"],
+      "tags": ["travel", "hotel", "credit-card", "payments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "hotel-incidental-charge",
+      "term": "incidental charge",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "住宿期间的额外费用；杂费",
+      "explanationZh": "房费之外因使用酒店服务或设施产生的费用，例如客房送餐、迷你吧消费或收费项目。",
+      "examples": [{"en": "Please explain this incidental charge on my final bill.", "zh": "请解释一下最终账单上的这笔额外费用。", "scenarioZh": "退房时发现不认识的收费项目"}],
+      "usageNotesZh": ["incidentals 常以复数泛指入住期间可能产生的各种杂费。", "对不认识的费用应在退房前要求酒店逐项说明。"],
+      "tags": ["travel", "hotel", "billing", "payments"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
