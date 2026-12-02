@@ -15,6 +15,7 @@ acceptance letter
 access notice
 accessibility ramp
 accessibility services
+accessible room
 account holder
 account number
 account statement
@@ -168,6 +169,7 @@ boil over
 boil water advisory
 bok choy
 book drop
+booking confirmation
 booking fee
 bookstore
 booster shot
@@ -265,6 +267,8 @@ change room
 chargeback
 check out
 check-in counter
+check-in time
+check-out time
 checked baggage
 checkout
 checkout divider
@@ -327,6 +331,7 @@ community mailbox
 commute
 commuter train
 comp
+complimentary breakfast
 compost bin
 compromised card
 concession stand
@@ -337,6 +342,7 @@ confirmation number
 conflict of interest
 connecting bus
 connecting flight
+connecting room
 connection issue
 consent form
 construction notice
@@ -377,6 +383,7 @@ cream
 credit
 credit application
 credit card
+credit card hold
 credit card statement
 credit check
 credit limit
@@ -495,6 +502,7 @@ door crasher
 doors open
 doorstop
 dosage
+double room
 double-bag
 double-blind review
 double-double
@@ -537,6 +545,7 @@ Dutch oven
 duvet
 e-ticket
 e-transfer
+early check-in
 early dismissal
 earmuffs
 eastbound
@@ -594,6 +603,7 @@ extended warranty
 extension
 extension cord
 exterminator
+extra blanket
 extreme cold warning
 eye drops
 fabric softener
@@ -673,12 +683,14 @@ freeze a card
 freezing rain
 frequency
 fresh powder
+front desk
 front row
 frostbite
 frozen pipe
 full text
 full-time
 full-time position
+fully booked
 funding
 furnace
 furnished
@@ -791,6 +803,7 @@ hourly rate
 hourly wage
 house wine
 household hazardous waste
+housekeeping
 humidifier
 hybrid course
 hybrid work
@@ -815,8 +828,10 @@ in stock
 in the same boat
 in-network
 in-person class
+in-room safe
 in-store pickup
 in-text citation
+incidental charge
 ingredient list
 inhaler
 inseam
@@ -854,6 +869,7 @@ jumper cables
 junk drawer
 keener
 keep someone in the loop
+key card
 key deposit
 key fob
 keyword
@@ -867,6 +883,7 @@ lane swim
 last call
 last month's rent
 last train
+late check-out
 late fee
 late payment
 late slip
@@ -929,6 +946,7 @@ low-floor bus
 loyalty card
 loyalty points
 luggage cart
+luggage storage
 lukewarm
 lunch break
 machine washable
@@ -1020,6 +1038,7 @@ no-show
 no-show fee
 noise complaint
 non-perishables
+non-smoking room
 non-stick
 nonprofit organization
 northbound
@@ -1386,6 +1405,9 @@ road salt
 roadside assistance
 rolling pin
 room for cream
+room number
+room rate
+room service
 room temperature
 roommate
 root canal
@@ -1516,6 +1538,7 @@ signature required
 simmer
 SIN
 single fare
+single room
 size chart
 size down
 size up
@@ -1718,6 +1741,7 @@ to-go box
 toilet brush
 toilet cleaner
 toilet paper
+toiletries
 toll
 tongs
 toonie
@@ -1813,6 +1837,7 @@ waist size
 waitlist
 waitlisted
 waive
+wake-up call
 walk-in
 walk-in clinic
 wall anchor
