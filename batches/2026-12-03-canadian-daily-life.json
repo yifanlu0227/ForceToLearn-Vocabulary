@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-03-canadian-daily-life",
+  "title": "加拿大日常生活：手机套餐、移动数据与通信故障",
+  "publishedOn": "2026-12-03",
+  "entries": [
+    {
+      "id": "mobile-phone-plan",
+      "term": "mobile plan",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "手机通信套餐；移动电话套餐",
+      "explanationZh": "移动通信运营商提供的通话、短信和流量组合方案，通常按月收费，也可能采用预付方式。",
+      "examples": [{"en": "I am looking for a mobile plan with enough data for video calls.", "zh": "我想找一个流量足够视频通话使用的手机套餐。", "scenarioZh": "比较不同运营商的套餐内容"}],
+      "usageNotesZh": ["compare mobile plans 表示比较手机套餐。", "选择前应核对月费、流量、覆盖范围、漫游条件和附加费用。"],
+      "tags": ["phone", "mobile", "services", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-prepaid-plan",
+      "term": "prepaid plan",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "预付费手机套餐",
+      "explanationZh": "先充值或先支付套餐费用、再使用通话和流量的手机服务，通常不会在月底收到超出预算的账单。",
+      "examples": [{"en": "I chose a prepaid plan because I only need the phone for three months.", "zh": "因为我只需要使用三个月手机服务，所以选择了预付费套餐。", "scenarioZh": "短期居住时办理加拿大手机号"}],
+      "usageNotesZh": ["top up a prepaid plan 表示给预付费套餐充值。", "应确认余额或套餐到期规则，以及号码长期不充值是否会失效。"],
+      "tags": ["phone", "mobile", "prepaid", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-postpaid-plan",
+      "term": "postpaid plan",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "后付费手机套餐；月结套餐",
+      "explanationZh": "先使用服务、再按账单周期支付费用的手机套餐，常需要建立账户并通过信用审核或其他身份核验。",
+      "examples": [{"en": "My postpaid plan renews automatically and is billed every month.", "zh": "我的后付费套餐会自动续用，并按月出账单。", "scenarioZh": "了解手机账户的收费方式"}],
+      "usageNotesZh": ["postpaid plan 与 prepaid plan 的主要区别是使用与付款的先后顺序。", "办理由运营商决定是否需要信用检查、押金或自动付款。"],
+      "tags": ["phone", "mobile", "postpaid", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-unlimited-data",
+      "term": "unlimited data",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "不限总量的移动数据；无限流量",
+      "explanationZh": "套餐允许持续使用移动数据，但达到一定用量后可能降速，因此不一定代表全程都保持最高速度。",
+      "examples": [{"en": "The plan includes unlimited data, but the speed slows after 50 gigabytes.", "zh": "这个套餐包含无限流量，但使用五十 GB 后速度会降低。", "scenarioZh": "阅读手机套餐的流量细则"}],
+      "usageNotesZh": ["unlimited high-speed data 才明确强调高速流量不限量。", "应查看 full-speed data allowance 和 reduced speed 的具体说明。"],
+      "tags": ["phone", "mobile-data", "internet", "plans"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-data-limit",
+      "term": "data limit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "流量上限；移动数据限额",
+      "explanationZh": "一个账单周期内套餐允许使用的移动数据量；达到上限后可能暂停、降速或产生额外费用。",
+      "examples": [{"en": "I received a warning that I was close to my monthly data limit.", "zh": "我收到提醒，说我快达到每月流量上限了。", "scenarioZh": "手机提示本月流量即将用完"}],
+      "usageNotesZh": ["reach 或 exceed the data limit 分别表示达到或超过流量上限。", "在手机设置与运营商账户中显示的用量可能有时间差。"],
+      "tags": ["phone", "mobile-data", "limits", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-overage-charge",
+      "term": "overage charge",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "超额使用费；超量费用",
+      "explanationZh": "使用量超过套餐所含额度后产生的额外收费，常见于移动数据、通话或漫游服务。",
+      "examples": [{"en": "I contacted the carrier about an unexpected data overage charge.", "zh": "我联系运营商询问一笔意外的数据超额使用费。", "scenarioZh": "手机账单金额高于平时"}],
+      "usageNotesZh": ["data overage charge 表示流量超额费。", "可询问运营商能否设置 usage alert、data block 或 spending limit。"],
+      "tags": ["phone", "mobile-data", "fees", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-international-roaming",
+      "term": "international roaming",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "国际漫游",
+      "explanationZh": "在加拿大以外使用本国手机号码连接当地网络进行通话、短信或上网的服务，费用可能很高。",
+      "examples": [{"en": "I turned off international roaming before landing overseas.", "zh": "我在抵达国外前关闭了国际漫游。", "scenarioZh": "出国旅行时避免意外产生漫游费"}],
+      "usageNotesZh": ["enable 或 disable international roaming 表示开启或关闭国际漫游。", "仅关闭数据漫游不一定阻止通话或短信费用，应核对运营商规则。"],
+      "tags": ["phone", "roaming", "travel", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-long-distance-call",
+      "term": "long-distance call",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "长途电话",
+      "explanationZh": "拨打套餐本地区域之外号码的电话，是否额外收费取决于目的地和套餐所含通话范围。",
+      "examples": [{"en": "Does my plan include long-distance calls within Canada?", "zh": "我的套餐包含加拿大境内长途电话吗？", "scenarioZh": "办理套餐时确认跨省通话费用"}],
+      "usageNotesZh": ["make a long-distance call 表示打长途电话。", "Canada-wide calling 通常指加拿大境内通话，但仍应查看例外和适用区域。"],
+      "tags": ["phone", "calling", "long-distance", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-area-code",
+      "term": "area code",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "电话区号",
+      "explanationZh": "电话号码中用于标识某个地理编号区域的三位数字；同一城市可能同时使用多个区号。",
+      "examples": [{"en": "The 416 area code is associated with Toronto, but the city also has other area codes.", "zh": "416 区号与多伦多相关，但这座城市也使用其他区号。", "scenarioZh": "识别来电号码的大致注册地区"}],
+      "usageNotesZh": ["加拿大拨打本地号码时通常也需要输入区号。", "区号只反映号码分配信息，携号转网后不一定代表来电者当前所在位置。"],
+      "tags": ["phone", "calling", "numbers", "canada"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-voicemail",
+      "term": "voicemail",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "语音信箱；语音留言",
+      "explanationZh": "无人接听电话时，让来电者录下语音信息、供收话人之后收听的功能或留言本身。",
+      "examples": [{"en": "I left a voicemail asking the clinic to call me back.", "zh": "我留了一条语音留言，请诊所给我回电话。", "scenarioZh": "致电诊所但无人接听"}],
+      "usageNotesZh": ["leave a voicemail 表示留下语音留言；check voicemail 表示查看语音信箱。", "留言时说明姓名、来电原因和回电号码，避免留下不必要的敏感信息。"],
+      "tags": ["phone", "calling", "messages", "communication"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-caller-id",
+      "term": "caller ID",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "来电显示",
+      "explanationZh": "电话响起时显示来电号码、名称或其他识别信息的功能；显示内容可能被隐藏或伪造。",
+      "examples": [{"en": "The caller ID showed a local number, but the call was fraudulent.", "zh": "来电显示的是本地号码，但那通电话是诈骗电话。", "scenarioZh": "收到冒充本地机构的可疑来电"}],
+      "usageNotesZh": ["caller ID can be spoofed 表示来电显示可能被伪造。", "不要仅凭显示名称或本地区号判断来电真实身份。"],
+      "tags": ["phone", "calling", "identity", "security"],
+      "wordAnalysis": {"textZh": "ID 是 identification（识别信息）的常用缩写。"}
+    },
+    {
+      "id": "mobile-spam-call",
+      "term": "spam call",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "骚扰电话；垃圾电话",
+      "explanationZh": "未经请求、批量拨打或具有推销、欺诈性质的来电，常需要拦截或举报。",
+      "examples": [{"en": "My phone marked the number as a suspected spam call.", "zh": "我的手机把这个号码标记为疑似骚扰电话。", "scenarioZh": "手机自动识别可疑陌生来电"}],
+      "usageNotesZh": ["block 或 report a spam call 表示拦截或举报骚扰电话。", "不要向可疑来电提供验证码、银行卡信息或账户密码。"],
+      "tags": ["phone", "calling", "spam", "security"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-dropped-call",
+      "term": "dropped call",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "意外中断的通话；掉线电话",
+      "explanationZh": "通话在双方主动挂断前因信号、网络切换或技术问题突然结束的情况。",
+      "examples": [{"en": "I had three dropped calls while travelling through an area with poor coverage.", "zh": "经过信号覆盖较差的地区时，我有三次通话突然掉线。", "scenarioZh": "乘车途中手机通话反复中断"}],
+      "usageNotesZh": ["the call dropped 是描述通话突然中断的常见说法。", "反复掉线时可记录时间、地点和网络类型，便于向运营商报障。"],
+      "tags": ["phone", "calling", "network", "problems"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-weak-signal",
+      "term": "weak signal",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "弱信号；信号差",
+      "explanationZh": "手机与移动网络连接强度较低，可能导致网速慢、语音断续或无法稳定通话。",
+      "examples": [{"en": "The basement has a weak signal, so messages sometimes arrive late.", "zh": "地下室的信号很弱，所以消息有时会延迟收到。", "scenarioZh": "在建筑物内部发现手机连接不稳定"}],
+      "usageNotesZh": ["get 或 have a weak signal 都可表示信号弱。", "信号格数是近似提示，实际数据速度还受网络拥堵等因素影响。"],
+      "tags": ["phone", "signal", "network", "problems"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-no-service",
+      "term": "no service",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "无移动网络服务；没有手机信号",
+      "explanationZh": "手机当前无法连接运营商网络，通常不能进行普通蜂窝通话、短信或移动数据通信。",
+      "examples": [{"en": "My phone showed no service throughout the subway tunnel.", "zh": "在地铁隧道里，我的手机一直显示无服务。", "scenarioZh": "查看手机状态栏时发现没有网络"}],
+      "usageNotesZh": ["My phone says no service 是很自然的故障描述。", "紧急呼叫能力可能因可用网络和设备状态而异，不能假定无服务时一定能接通。"],
+      "tags": ["phone", "signal", "network", "problems"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-network-coverage",
+      "term": "network coverage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "网络覆盖；移动通信覆盖范围",
+      "explanationZh": "运营商网络能够提供信号和服务的区域及质量，城市、乡村、地下空间和室内环境可能差异很大。",
+      "examples": [{"en": "I checked the network coverage map before travelling to northern Ontario.", "zh": "前往安大略省北部之前，我查看了网络覆盖地图。", "scenarioZh": "去偏远地区前确认手机是否可用"}],
+      "usageNotesZh": ["good、poor 或 spotty network coverage 分别表示覆盖良好、较差或断断续续。", "覆盖地图通常是估算，不能保证每个室内位置都有相同信号。"],
+      "tags": ["phone", "network", "coverage", "travel"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-sim-card",
+      "term": "SIM card",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "手机 SIM 卡；用户识别卡",
+      "explanationZh": "插入手机或其他设备、用于识别移动通信账户并连接运营商网络的实体卡片。",
+      "examples": [{"en": "I inserted the new SIM card and restarted the phone.", "zh": "我插入新的 SIM 卡并重启了手机。", "scenarioZh": "更换运营商后启用新的手机服务"}],
+      "usageNotesZh": ["insert、remove 或 replace a SIM card 分别表示插入、取出或更换 SIM 卡。", "更换前应确认手机兼容、没有运营商锁，并妥善保管旧卡。"],
+      "tags": ["phone", "sim", "activation", "devices"],
+      "wordAnalysis": {"textZh": "SIM 是 Subscriber Identity Module（用户身份识别模块）的缩写。"}
+    },
+    {
+      "id": "mobile-esim",
+      "term": "eSIM",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "嵌入式电子 SIM；eSIM",
+      "explanationZh": "无需插入实体卡、通过设备中的嵌入式 SIM 功能下载运营商配置来启用手机服务的方式。",
+      "examples": [{"en": "The carrier emailed me a QR code to activate the eSIM.", "zh": "运营商给我发了一个用于激活 eSIM 的二维码。", "scenarioZh": "在线开通新的手机号码"}],
+      "usageNotesZh": ["activate、install 或 transfer an eSIM 表示激活、安装或转移 eSIM。", "换手机或删除配置前，应先确认运营商的重新激活和转移流程。"],
+      "tags": ["phone", "esim", "activation", "devices"],
+      "wordAnalysis": {"textZh": "eSIM 中的 e 表示 embedded（嵌入式），SIM 是 Subscriber Identity Module 的缩写。"}
+    },
+    {
+      "id": "mobile-activation-fee",
+      "term": "activation fee",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "开通费；激活服务费",
+      "explanationZh": "运营商在新开账户、增加线路或启用某些服务时一次性收取的费用。",
+      "examples": [{"en": "The activation fee appeared on my first phone bill.", "zh": "开通费出现在我的第一张手机账单上。", "scenarioZh": "核对新办手机套餐的首次账单"}],
+      "usageNotesZh": ["waive the activation fee 表示免除开通费。", "促销免除费用时应确认是立即不收，还是之后以账单抵扣返还。"],
+      "tags": ["phone", "activation", "fees", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-device-financing",
+      "term": "device financing",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "手机设备分期付款",
+      "explanationZh": "通过运营商或零售商把手机价格分摊到多个月支付的安排，可能与套餐、期限和信用审核绑定。",
+      "examples": [{"en": "The phone is paid through device financing over twenty-four months.", "zh": "这部手机通过二十四个月的设备分期付款购买。", "scenarioZh": "比较一次性买手机和分期购买"}],
+      "usageNotesZh": ["device balance 表示设备尚未付清的余额。", "取消服务或提前换运营商时，剩余设备款可能需要立即付清。"],
+      "tags": ["phone", "devices", "financing", "payments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-contract-term",
+      "term": "contract term",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "合同期限；合约期",
+      "explanationZh": "服务或设备协议持续有效的约定时间，例如一个月或二十四个月。",
+      "examples": [{"en": "Please confirm the contract term before I sign the agreement.", "zh": "请在我签协议前确认合同期限。", "scenarioZh": "办理手机套餐时阅读合约"}],
+      "usageNotesZh": ["a 24-month contract term 表示二十四个月的合同期限。", "套餐服务与设备分期可能有不同期限，应分别核对。"],
+      "tags": ["phone", "contracts", "plans", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-early-cancellation-fee",
+      "term": "early cancellation fee",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "提前解约费；提前取消费用",
+      "explanationZh": "在约定期限结束前取消服务或协议时可能被收取的费用，与未付设备余额并不一定相同。",
+      "examples": [{"en": "I asked whether there was an early cancellation fee before switching carriers.", "zh": "更换运营商前，我询问是否有提前解约费。", "scenarioZh": "计划在合约期内转到其他运营商"}],
+      "usageNotesZh": ["charge 或 pay an early cancellation fee 表示收取或支付提前解约费。", "取消前应同时询问最终账单、设备余额和号码转移影响。"],
+      "tags": ["phone", "contracts", "cancellation", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-port-a-number",
+      "term": "port a number",
+      "partsOfSpeech": ["verb"],
+      "definitionZh": "携号转网；把原号码转到新运营商",
+      "explanationZh": "更换运营商时保留现有电话号码，并由新运营商完成号码转移。",
+      "examples": [{"en": "I want to port my number to the new carrier without losing service.", "zh": "我想把号码转到新运营商，同时避免服务中断。", "scenarioZh": "换手机运营商但希望保留原号码"}],
+      "usageNotesZh": ["port a number from one carrier to another 是完整常见结构。", "通常不要先自行取消旧账户，否则可能影响号码转移；应按新运营商指引操作。"],
+      "tags": ["phone", "numbers", "carriers", "transfer"],
+      "wordAnalysis": {"textZh": "这里的 port 是动词，专指把电话号码从一个运营商转移到另一个运营商。"}
+    },
+    {
+      "id": "mobile-paperless-billing",
+      "term": "paperless billing",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "无纸化账单；电子账单",
+      "explanationZh": "不邮寄纸质账单，改为通过电子邮件、网站或手机应用接收和查看账单的安排。",
+      "examples": [{"en": "I signed up for paperless billing and now receive an email when the bill is ready.", "zh": "我开通了无纸化账单，现在账单生成时会收到电子邮件。", "scenarioZh": "更改手机账户的账单接收方式"}],
+      "usageNotesZh": ["sign up for 或 switch to paperless billing 都表示改用电子账单。", "无纸化账单不等于自动付款，仍需按时查看并支付。"],
+      "tags": ["phone", "billing", "online-account", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "mobile-service-outage",
+      "term": "service outage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "服务中断；通信网络故障",
+      "explanationZh": "运营商网络或系统在某段时间、某个区域无法正常提供通话、短信或数据服务的情况。",
+      "examples": [{"en": "The carrier confirmed a service outage in our neighbourhood.", "zh": "运营商确认我们社区出现了服务中断。", "scenarioZh": "附近多人的手机同时无法连接网络"}],
+      "usageNotesZh": ["report、confirm 或 resolve a service outage 分别表示报告、确认或解决服务中断。", "报障前可查看运营商状态页面，并记录受影响的服务、地点和开始时间。"],
+      "tags": ["phone", "network", "outage", "support"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
