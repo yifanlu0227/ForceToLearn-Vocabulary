@@ -22,6 +22,7 @@ account statement
 acknowledgement
 action item
 activate a card
+activation fee
 add a course
 admission
 Advil
@@ -62,6 +63,7 @@ apply for a job
 appointment
 aquafit
 arch support
+area code
 area rug
 as needed
 assigned seating
@@ -226,6 +228,7 @@ calendar invite
 call in sick
 call it a day
 call number
+caller ID
 camera-ready
 campus
 campus card
@@ -349,6 +352,7 @@ construction notice
 contactless payment
 contaminated
 contract position
+contract term
 conveyor belt
 cool down
 cooling centre
@@ -422,6 +426,7 @@ damaged
 damaged item
 data analysis
 data collection
+data limit
 dataset
 day lodge
 day pass
@@ -475,6 +480,7 @@ deposit
 designated driver
 desk rejection
 detour
+device financing
 dice
 dietary restriction
 dig out
@@ -527,6 +533,7 @@ drop-in
 drop-in centre
 drop-in fee
 drop-in program
+dropped call
 drowsy
 drug interaction
 dry air
@@ -545,6 +552,7 @@ Dutch oven
 duvet
 e-ticket
 e-transfer
+early cancellation fee
 early check-in
 early dismissal
 earmuffs
@@ -582,6 +590,7 @@ equipment included
 equipment rental
 ER
 escalator
+eSIM
 estimated delivery
 ethics approval
 eviction
@@ -848,6 +857,7 @@ interlibrary loan
 intermediate class
 intermission
 internal temperature
+international roaming
 interview
 interview panel
 introductory rate
@@ -938,6 +948,7 @@ locker
 locker room
 long shot
 long story short
+long-distance call
 loonie
 lost and found
 low balance alert
@@ -1000,6 +1011,7 @@ mittens
 mixing bowl
 mobile banking
 mobile deposit
+mobile plan
 mobile wallet
 mocktail
 money order
@@ -1027,12 +1039,14 @@ nasal spray
 neat
 neighbourhood association
 net pay
+network coverage
 newcomer services
 next stop
 nightcap
 nightstand
 no biggie
 no heat
+no service
 no-brainer
 no-show
 no-show fee
@@ -1101,6 +1115,7 @@ oven mitt
 over easy
 over-the-counter
 over-the-counter medication
+overage charge
 overdraft
 overdraft fee
 overdraft protection
@@ -1123,6 +1138,7 @@ pain reliever
 painter's tape
 pantry staples
 paper towel
+paperless billing
 paperless statement
 parallel park
 paraphrase
@@ -1212,12 +1228,14 @@ PO box
 poach
 point person
 pop
+port a number
 portfolio
 post-credit scene
 postage
 postal code
 posted transaction
 poster
+postpaid plan
 pot lights
 pothole
 potluck
@@ -1235,6 +1253,7 @@ preliminary results
 premiere
 premium
 prepaid label
+prepaid plan
 preprint
 prerequisite
 prescription medication
@@ -1492,6 +1511,7 @@ service alert
 service charge
 service disruption
 service fee
+service outage
 service request
 service suspended
 session fee
@@ -1535,6 +1555,7 @@ sidewalk clearing
 sift
 sign up
 signature required
+SIM card
 simmer
 SIN
 single fare
@@ -1591,6 +1612,7 @@ southbound
 souvenir
 space heater
 spackle
+spam call
 spare tire
 sparkling water
 spatula
@@ -1802,6 +1824,7 @@ under the weather
 undergraduate
 unfurnished
 unit price
+unlimited data
 unmute
 unopened
 unpaid leave
@@ -1829,6 +1852,7 @@ verification code
 video call
 visitor parking
 visitor pass
+voicemail
 void cheque
 volunteer
 volunteer orientation
@@ -1856,6 +1880,7 @@ water shutoff
 water-resistant
 watered down
 waterproof
+weak signal
 wear and tear
 weather forecast
 weatherstripping
