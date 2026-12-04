@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-04-canadian-daily-life",
+  "title": "加拿大日常生活：个人保险保单、保障范围与理赔流程",
+  "publishedOn": "2026-12-04",
+  "entries": [
+    {
+      "id": "insurance-policy",
+      "term": "insurance policy",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险单；保险合同",
+      "explanationZh": "保险公司与投保人之间的正式合同，列明保障项目、保额、费用、免赔额、除外责任和生效期限。",
+      "examples": [{"en": "I reviewed the insurance policy before renewing the coverage.", "zh": "续保前，我重新查看了保险合同。", "scenarioZh": "确认新一年度的保险条款"}],
+      "usageNotesZh": ["read、review 或 renew an insurance policy 分别表示阅读、复核或续签保单。", "购买前应查看完整条款，而不只看报价页面上的摘要。"],
+      "tags": ["insurance", "contracts", "coverage", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-policy-number",
+      "term": "policy number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保单号码",
+      "explanationZh": "保险公司分配给某份保单的唯一识别号码，联系客户服务、提交理赔或提供保险证明时常会用到。",
+      "examples": [{"en": "Please include your policy number in the email to the insurance company.", "zh": "请在发给保险公司的电子邮件中注明保单号码。", "scenarioZh": "向保险公司咨询保单问题"}],
+      "usageNotesZh": ["policy number 与 claim number 不同，后者只对应某次具体理赔。", "不要在公开帖子或不可信网站中披露完整保单号码。"],
+      "tags": ["insurance", "documents", "identification", "records"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-premium",
+      "term": "insurance premium",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险费；保费",
+      "explanationZh": "为维持保险保障而定期或一次性支付给保险公司的费用，可按月、按年或按其他周期收取。",
+      "examples": [{"en": "My insurance premium increased when the policy renewed.", "zh": "保单续期时，我的保险费上涨了。", "scenarioZh": "比较新旧年度的保险费用"}],
+      "usageNotesZh": ["pay an insurance premium 表示缴纳保费。", "premium 是保费，deductible 是发生理赔时由自己先承担的金额，两者不要混淆。"],
+      "tags": ["insurance", "costs", "payments", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-coverage-limit",
+      "term": "coverage limit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险赔付上限；保障限额",
+      "explanationZh": "保险公司在某项保障、单次事故或整个保单期内最多承担的金额。",
+      "examples": [{"en": "The coverage limit may not be enough to replace all of my belongings.", "zh": "这个保障限额可能不足以更换我的全部物品。", "scenarioZh": "评估租客保险的财物保障额度"}],
+      "usageNotesZh": ["increase 或 reduce a coverage limit 表示提高或降低保障限额。", "不同保障项目可能各有自己的限额和分项限额。"],
+      "tags": ["insurance", "coverage", "limits", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-claim",
+      "term": "insurance claim",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险理赔申请；保险索赔",
+      "explanationZh": "发生可能属于保障范围的损失后，向保险公司正式申请调查并支付赔偿的案件或请求。",
+      "examples": [{"en": "The insurance claim is still under review.", "zh": "这项保险理赔申请仍在审核中。", "scenarioZh": "查询财物损失理赔的处理状态"}],
+      "usageNotesZh": ["approve、deny 或 settle a claim 分别表示批准、拒绝或结清理赔。", "提交理赔不代表一定获赔，结果取决于保单条款和证据。"],
+      "tags": ["insurance", "claims", "compensation", "process"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-file-a-claim",
+      "term": "file a claim",
+      "partsOfSpeech": ["verb"],
+      "definitionZh": "提出理赔；提交索赔申请",
+      "explanationZh": "向保险公司正式报告损失并启动理赔程序，通常需要填写资料并提交证明文件。",
+      "examples": [{"en": "I filed a claim after water damaged my laptop.", "zh": "笔记本电脑进水受损后，我提交了理赔申请。", "scenarioZh": "租住房屋发生意外财物损失"}],
+      "usageNotesZh": ["file a claim with an insurer 表示向保险公司提出理赔。", "应尽快查看报案时限，并保存照片、收据、维修估价和沟通记录。"],
+      "tags": ["insurance", "claims", "applications", "documents"],
+      "wordAnalysis": {"textZh": "这里的 file 是动词，表示正式提交文件或申请，不是“文件夹”的意思。"}
+    },
+    {
+      "id": "insurance-claim-form",
+      "term": "claim form",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "理赔申请表；索赔表格",
+      "explanationZh": "申请保险赔付时填写的表格，通常要求说明事故、损失金额、相关人员和支持文件。",
+      "examples": [{"en": "I attached the receipts and photos to the completed claim form.", "zh": "我把收据和照片附在填好的理赔申请表上。", "scenarioZh": "整理并提交理赔材料"}],
+      "usageNotesZh": ["complete、sign 或 submit a claim form 分别表示填写、签署或提交理赔表。", "提交前应保留副本，并确认所有必填部分和附件齐全。"],
+      "tags": ["insurance", "claims", "forms", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-claim-number",
+      "term": "claim number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "理赔案件编号；索赔编号",
+      "explanationZh": "保险公司为某次理赔案件分配的识别号码，用于查询进度、发送材料和联系经办人员。",
+      "examples": [{"en": "Keep the claim number for future calls about the case.", "zh": "请保留理赔编号，方便之后致电查询案件。", "scenarioZh": "首次报案后记录案件信息"}],
+      "usageNotesZh": ["quote a claim number 表示在沟通中提供理赔编号。", "同一份保单下的不同事故通常会有不同理赔编号。"],
+      "tags": ["insurance", "claims", "identification", "records"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-adjuster",
+      "term": "insurance adjuster",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险理赔员；损失理算员",
+      "explanationZh": "负责调查理赔事实、查看损失、收集文件并评估赔付事项的专业人员。",
+      "examples": [{"en": "The insurance adjuster asked for photos of the damaged floor.", "zh": "保险理赔员要求提供受损地板的照片。", "scenarioZh": "配合保险公司调查房屋损失"}],
+      "usageNotesZh": ["speak with 或 be assigned an insurance adjuster 表示与理赔员沟通或获分配理赔员。", "理赔员可能为保险公司工作，也可能以独立身份处理案件。"],
+      "tags": ["insurance", "claims", "assessment", "professionals"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-proof-of-insurance",
+      "term": "proof of insurance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险证明",
+      "explanationZh": "用于证明某项保险当前有效的文件或电子凭证，常列有投保人、保险公司、保单号和有效期。",
+      "examples": [{"en": "The landlord asked for proof of tenant insurance before move-in.", "zh": "房东要求在入住前提供租客保险证明。", "scenarioZh": "签租约后办理入住手续"}],
+      "usageNotesZh": ["provide 或 show proof of insurance 表示提供或出示保险证明。", "证明文件不一定展示完整条款，需要时仍应查阅正式保单。"],
+      "tags": ["insurance", "documents", "renting", "verification"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-policyholder",
+      "term": "policyholder",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保单持有人；投保人",
+      "explanationZh": "拥有并管理保险合同、通常负责缴纳保费的人或机构，不一定与每一位受保人完全相同。",
+      "examples": [{"en": "Only the policyholder can make this change online.", "zh": "只有保单持有人可以在线进行这项更改。", "scenarioZh": "尝试修改保险账户资料"}],
+      "usageNotesZh": ["primary policyholder 表示主要保单持有人。", "policyholder、insured person 和 beneficiary 是不同角色，具体身份以保单为准。"],
+      "tags": ["insurance", "policy", "accounts", "identity"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-insurer",
+      "term": "insurer",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "承保人；保险公司",
+      "explanationZh": "签发保单、收取保费并按合同承担保险责任的公司或机构。",
+      "examples": [{"en": "The insurer requested more documents before deciding the claim.", "zh": "保险公司在决定理赔结果前要求提供更多文件。", "scenarioZh": "收到理赔补充材料通知"}],
+      "usageNotesZh": ["contact、notify 或 switch insurers 分别表示联系、通知或更换保险公司。", "经纪人或代理人帮助销售和管理保险，但不一定是实际承保人。"],
+      "tags": ["insurance", "companies", "contracts", "claims"],
+      "wordAnalysis": {"textZh": "insurer 指提供保障的保险公司；insured 指受到保险保障的人或财产。"}
+    },
+    {
+      "id": "insurance-renewal-date",
+      "term": "renewal date",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "续保日期；保单续期日",
+      "explanationZh": "现有保单期限结束并进入下一保险期的日期，新的保费和条款通常从这一天开始适用。",
+      "examples": [{"en": "The renewal date is next month, so I am comparing new quotes now.", "zh": "续保日期在下个月，所以我现在开始比较新的报价。", "scenarioZh": "保单到期前考虑是否更换保险公司"}],
+      "usageNotesZh": ["before the renewal date 表示在续保日期之前。", "自动续保也应提前核对新保费、保障变化和取消通知期限。"],
+      "tags": ["insurance", "renewal", "dates", "planning"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-policy-cancellation",
+      "term": "policy cancellation",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保单取消；保险合同终止",
+      "explanationZh": "由投保人或保险公司在保单期结束前终止保险合同的处理，可能涉及通知期限、费用或退款。",
+      "examples": [{"en": "I received written confirmation of the policy cancellation.", "zh": "我收到了保单取消的书面确认。", "scenarioZh": "更换保险公司后确认旧保单已终止"}],
+      "usageNotesZh": ["request 或 confirm policy cancellation 表示申请或确认取消保单。", "不要只停止付款；应按正式流程取消并确认终止日期，避免出现保障空档。"],
+      "tags": ["insurance", "cancellation", "contracts", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-policy-lapse",
+      "term": "policy lapse",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保单失效；保障中断",
+      "explanationZh": "因未按时缴费或未满足合同要求，导致保险保障不再有效的情况。",
+      "examples": [{"en": "A missed payment could result in a policy lapse.", "zh": "漏缴保费可能导致保单失效。", "scenarioZh": "发现自动扣款没有成功"}],
+      "usageNotesZh": ["avoid a policy lapse 表示避免保单失效。", "发现付款失败时应立即联系保险公司，确认宽限期、恢复条件和实际保障状态。"],
+      "tags": ["insurance", "payments", "coverage", "problems"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-exclusion",
+      "term": "exclusion",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "除外责任；不予保障的情形",
+      "explanationZh": "保单明确说明不属于保障范围、保险公司通常不承担赔偿责任的风险、损失或情况。",
+      "examples": [{"en": "The policy has an exclusion for damage caused by flooding.", "zh": "这份保单把洪水造成的损失列为除外责任。", "scenarioZh": "阅读房屋保险的保障限制"}],
+      "usageNotesZh": ["policy exclusion 表示保单中的除外责任。", "摘要中的 covered 并不代表所有成因都获保障，应同时查看 exclusions 和 conditions。"],
+      "tags": ["insurance", "coverage", "exclusions", "contracts"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-endorsement",
+      "term": "endorsement",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险批单；保单附加修改条款",
+      "explanationZh": "添加到原保单、用于增加、删除或修改保障和条件的正式条款文件。",
+      "examples": [{"en": "The insurer added an endorsement for my expensive camera equipment.", "zh": "保险公司为我的昂贵摄影器材增加了一项附加批单。", "scenarioZh": "为高价值个人物品调整保障"}],
+      "usageNotesZh": ["add an endorsement to a policy 表示给保单增加附加条款。", "保险语境中的 endorsement 不是日常所说的公开支持或代言。"],
+      "tags": ["insurance", "policy", "coverage", "documents"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-add-on-coverage",
+      "term": "add-on coverage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "附加保障；额外保险项目",
+      "explanationZh": "在基本保单之外选择增加的保障，通常需要额外付费，并受自己的限额和条件约束。",
+      "examples": [{"en": "I bought add-on coverage for rental car damage.", "zh": "我购买了租车损坏的附加保障。", "scenarioZh": "根据出行需要增加保险项目"}],
+      "usageNotesZh": ["purchase 或 decline add-on coverage 表示购买或拒绝附加保障。", "添加前应确认现有保单或信用卡福利是否已经提供类似保障。"],
+      "tags": ["insurance", "coverage", "options", "costs"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-liability-coverage",
+      "term": "liability coverage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "责任保险保障；第三方责任保障",
+      "explanationZh": "当被保险人依法需要为他人的人身伤害或财产损失承担责任时，按保单条件提供的保障。",
+      "examples": [{"en": "The tenant policy includes liability coverage if a guest is injured in the apartment.", "zh": "如果访客在公寓里受伤，这份租客保单包含责任保障。", "scenarioZh": "了解租客保险是否覆盖对第三方的责任"}],
+      "usageNotesZh": ["personal liability coverage 表示个人责任保障。", "它主要处理对他人的责任，不等同于保障自己的全部财物损失。"],
+      "tags": ["insurance", "liability", "coverage", "renting"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-personal-property-coverage",
+      "term": "personal property coverage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "个人财物保障",
+      "explanationZh": "在符合保单条件的损失发生时，对家具、衣物、电子产品等个人物品提供赔偿的保险保障。",
+      "examples": [{"en": "I increased my personal property coverage after buying new computer equipment.", "zh": "购买新的电脑设备后，我提高了个人财物保障额度。", "scenarioZh": "更新租客保险中的物品价值"}],
+      "usageNotesZh": ["高价值首饰、艺术品或专业设备可能有较低分项限额。", "保留购买凭证、照片和物品清单有助于日后说明损失。"],
+      "tags": ["insurance", "property", "coverage", "renting"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-replacement-cost",
+      "term": "replacement cost",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "重置成本；更换同类新品所需费用",
+      "explanationZh": "按当前价格购买功能和质量相近的新物品所需的金额，通常不先扣除旧物折旧。",
+      "examples": [{"en": "The policy covers the replacement cost of the damaged furniture, subject to its terms.", "zh": "在符合条款的情况下，这份保单按受损家具的重置成本提供保障。", "scenarioZh": "了解财物损失如何计算赔偿"}],
+      "usageNotesZh": ["replacement cost coverage 表示按重置成本计算的保障。", "实际付款方式可能分阶段进行，并要求先完成更换或提供收据。"],
+      "tags": ["insurance", "property", "valuation", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-actual-cash-value",
+      "term": "actual cash value",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "实际现金价值；扣除折旧后的价值",
+      "explanationZh": "根据物品当前状况、年龄和折旧估算的损失时价值，通常低于购买同类新品的费用。",
+      "examples": [{"en": "The first payment was based on the actual cash value of the damaged items.", "zh": "第一笔赔付款是根据受损物品的实际现金价值计算的。", "scenarioZh": "阅读保险公司的财物损失评估"}],
+      "usageNotesZh": ["actual cash value 常缩写为 ACV。", "它与 replacement cost 的计算方式不同，应查看保单具体采用哪一种。"],
+      "tags": ["insurance", "property", "valuation", "claims"],
+      "wordAnalysis": {"textZh": "ACV 是 actual cash value 的常见缩写，指扣除折旧后的当前价值。"}
+    },
+    {
+      "id": "insurance-out-of-pocket-expense",
+      "term": "out-of-pocket expense",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "自付费用；需自己承担的开支",
+      "explanationZh": "没有由保险直接支付、需要个人先行或最终自行承担的费用。",
+      "examples": [{"en": "Keep every receipt for out-of-pocket expenses related to the temporary move.", "zh": "请保留临时搬迁相关的每一张自付费用收据。", "scenarioZh": "房屋受损后暂住其他地点并准备理赔"}],
+      "usageNotesZh": ["pay out of pocket 表示自费支付。", "自付费用是否可报销取决于保障项目、限额、免赔额和所需凭证。"],
+      "tags": ["insurance", "expenses", "payments", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-damage-estimate",
+      "term": "damage estimate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "损失估价；维修费用估算",
+      "explanationZh": "对受损物品或房屋需要多少维修、更换费用所做的书面或口头估算。",
+      "examples": [{"en": "The insurer asked me to obtain a damage estimate from a licensed contractor.", "zh": "保险公司让我向有执照的承包商取得一份损失估价。", "scenarioZh": "为房屋漏水理赔准备维修报价"}],
+      "usageNotesZh": ["get、provide 或 review a damage estimate 表示取得、提供或审核损失估价。", "estimate 不是最终发票，实际维修费用和批准赔付可能不同。"],
+      "tags": ["insurance", "damage", "estimates", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "insurance-incident-report",
+      "term": "incident report",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "事故报告；事件记录",
+      "explanationZh": "由物业、雇主、警察或相关机构记录事故时间、地点、经过和涉及人员的正式报告。",
+      "examples": [{"en": "The building manager completed an incident report after the pipe burst.", "zh": "水管爆裂后，大楼经理填写了一份事故报告。", "scenarioZh": "公寓公共设施故障造成室内损失"}],
+      "usageNotesZh": ["complete、request 或 attach an incident report 表示填写、索取或附上事故报告。", "报告应记录可核实事实，避免把不确定的推测写成结论。"],
+      "tags": ["insurance", "incidents", "reports", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
