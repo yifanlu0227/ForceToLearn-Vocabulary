@@ -23,7 +23,9 @@ acknowledgement
 action item
 activate a card
 activation fee
+actual cash value
 add a course
+add-on coverage
 admission
 Advil
 advisor
@@ -291,6 +293,8 @@ citation style
 cite
 city councillor
 claim
+claim form
+claim number
 clamshell
 class participation
 class schedule
@@ -378,6 +382,7 @@ course section
 cover a shift
 cover charge
 cover letter
+coverage limit
 coworker
 CPP contribution
 crack an egg
@@ -422,6 +427,7 @@ daily special
 dairy section
 dairy-free
 damage charge
+damage estimate
 damaged
 damaged item
 data analysis
@@ -580,6 +586,7 @@ en-suite laundry
 encore
 end cap
 end credits
+endorsement
 enrol
 enrolment deadline
 entry-level position
@@ -599,6 +606,7 @@ evidence
 exact change
 exchange
 exchange rate
+exclusion
 exercise mat
 exhibit
 exit number
@@ -636,6 +644,7 @@ fender bender
 fever
 fever reducer
 field trip
+file a claim
 fill up
 final boarding call
 final exam
@@ -840,6 +849,7 @@ in-person class
 in-room safe
 in-store pickup
 in-text citation
+incident report
 incidental charge
 ingredient list
 inhaler
@@ -848,6 +858,11 @@ institution number
 instructor
 insufficient funds
 insulated
+insurance adjuster
+insurance claim
+insurance policy
+insurance premium
+insurer
 intake appointment
 intake form
 intercom
@@ -916,6 +931,7 @@ leisure swim
 let it rest
 let passengers off
 level
+liability coverage
 library card
 library database
 licence plate
@@ -1108,6 +1124,7 @@ ottoman
 out of office
 out of stock
 out-of-pocket
+out-of-pocket expense
 outlet
 outreach program
 outstanding balance
@@ -1188,6 +1205,7 @@ permission form
 personal day
 personal item
 personal loan
+personal property coverage
 personal trainer
 pest control
 pest infestation
@@ -1227,6 +1245,10 @@ plunger
 PO box
 poach
 point person
+policy cancellation
+policy lapse
+policy number
+policyholder
 pop
 port a number
 portfolio
@@ -1281,6 +1303,7 @@ promo code
 promotional rate
 proof of address
 proof of income
+proof of insurance
 proof of payment
 proof of purchase
 proof of residency
@@ -1358,6 +1381,7 @@ relevant experience
 reload
 remote work
 renew
+renewal date
 renewal limit
 rent arrears
 rent control
@@ -1375,6 +1399,7 @@ repair appointment
 repair request
 replacement bus
 replacement card
+replacement cost
 replacement stop
 replication study
 report a problem
