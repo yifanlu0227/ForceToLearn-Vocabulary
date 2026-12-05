@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-05-canadian-daily-life",
+  "title": "加拿大日常生活：食品标签、营养成分与包装说明",
+  "publishedOn": "2026-12-05",
+  "entries": [
+    {
+      "id": "food-serving-size",
+      "term": "serving size",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "每份食用量；营养标签参考份量",
+      "explanationZh": "营养成分表用来计算各项数值的参考食物量，不一定等于个人实际一次吃下的分量。",
+      "examples": [{"en": "The serving size on this cereal box is one cup.", "zh": "这盒麦片标示的每份食用量是一杯。", "scenarioZh": "查看早餐麦片包装上的营养成分"}],
+      "usageNotesZh": ["per serving 表示按每份计算。", "比较两个产品时，应先确认它们的 serving size 是否相同或接近。"],
+      "tags": ["food", "nutrition", "labels", "shopping"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-calories",
+      "term": "calories",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "卡路里；食物所含能量",
+      "explanationZh": "营养标签上表示一份食物提供多少能量的数值，实际摄入量会随食用份数变化。",
+      "examples": [{"en": "This drink has 120 calories per bottle.", "zh": "这瓶饮料含有 120 卡路里。", "scenarioZh": "比较不同饮料的能量含量"}],
+      "usageNotesZh": ["营养标签里 calories 通常按标示的 serving size 计算。", "吃两份时，各项营养数值通常也要按两份估算。"],
+      "tags": ["food", "nutrition", "energy", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-daily-value",
+      "term": "daily value",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "每日参考值；营养素每日参考量",
+      "explanationZh": "营养标签用来帮助判断一份食物所含营养素多少的统一参考标准，不是针对个人情况制定的饮食处方。",
+      "examples": [{"en": "The daily value helps shoppers compare the nutrient content of packaged foods.", "zh": "每日参考值帮助消费者比较包装食品的营养含量。", "scenarioZh": "学习阅读加拿大食品营养标签"}],
+      "usageNotesZh": ["常缩写为 DV。", "个人营养需要会因年龄、身体状况和活动水平等因素不同。"],
+      "tags": ["food", "nutrition", "daily-value", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-percent-daily-value",
+      "term": "percent daily value",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "每日参考值百分比",
+      "explanationZh": "营养成分表中表示一份食物所含某种营养素占每日参考值多少百分比的数字。",
+      "examples": [{"en": "This soup contains 30 percent daily value of sodium per serving.", "zh": "这款汤每份所含钠占每日参考值的 30%。", "scenarioZh": "判断包装汤的钠含量是否较高"}],
+      "usageNotesZh": ["包装上常写作 % Daily Value 或 % DV。", "百分比要结合 serving size 阅读，不能只看单个数字。"],
+      "tags": ["food", "nutrition", "daily-value", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-total-fat",
+      "term": "total fat",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "总脂肪",
+      "explanationZh": "一份食物中各种脂肪合计的含量，营养标签通常同时列出其中部分脂肪类型。",
+      "examples": [{"en": "The nutrition label lists eight grams of total fat per serving.", "zh": "营养标签显示每份含八克总脂肪。", "scenarioZh": "查看零食包装的脂肪含量"}],
+      "usageNotesZh": ["total fat 是总量，saturated fat 和 trans fat 是其中的类别。", "比较产品时应使用相同或相近的参考份量。"],
+      "tags": ["food", "nutrition", "fat", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-saturated-fat",
+      "term": "saturated fat",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "饱和脂肪",
+      "explanationZh": "营养标签单独列示的一类脂肪，常与反式脂肪一起查看其含量和每日参考值百分比。",
+      "examples": [{"en": "I compared the saturated fat in the two frozen meals.", "zh": "我比较了两款冷冻餐中的饱和脂肪含量。", "scenarioZh": "在超市选择包装食品"}],
+      "usageNotesZh": ["常见写法：grams of saturated fat。", "不要把 saturated fat 与标签中的 total fat 当作可以直接相加的两个独立总量。"],
+      "tags": ["food", "nutrition", "fat", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-trans-fat",
+      "term": "trans fat",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "反式脂肪",
+      "explanationZh": "营养标签中列出的一类脂肪；查看包装食品时通常与饱和脂肪的数值一并留意。",
+      "examples": [{"en": "The label shows zero grams of trans fat per serving.", "zh": "标签显示每份含零克反式脂肪。", "scenarioZh": "查看烘焙食品的营养成分"}],
+      "usageNotesZh": ["trans fat 通常作为不可数名词使用。", "标签显示零克时仍应按实际份量阅读完整营养表和配料表。"],
+      "tags": ["food", "nutrition", "fat", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-cholesterol",
+      "term": "cholesterol",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "胆固醇",
+      "explanationZh": "部分食品营养标签中以毫克列出的成分，可用来比较不同包装食品每份的含量。",
+      "examples": [{"en": "This product contains 15 milligrams of cholesterol per serving.", "zh": "这款产品每份含十五毫克胆固醇。", "scenarioZh": "阅读乳制品包装上的营养标签"}],
+      "usageNotesZh": ["常见搭配：high in cholesterol、cholesterol content。", "食品中的 cholesterol 与体检报告里的 blood cholesterol 不是同一个数值。"],
+      "tags": ["food", "nutrition", "cholesterol", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-sodium",
+      "term": "sodium",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "钠；食品标签中的钠含量",
+      "explanationZh": "营养标签按每份列出的矿物质含量，常以毫克和每日参考值百分比表示。",
+      "examples": [{"en": "Canned soup can contain a large amount of sodium in one serving.", "zh": "罐头汤一份就可能含有较多的钠。", "scenarioZh": "比较不同罐头汤的标签"}],
+      "usageNotesZh": ["sodium 与日常说的 salt 相关，但标签上的钠含量不等于食盐重量。", "low sodium 和 reduced sodium 是不同类型的包装说明，应按标签条件理解。"],
+      "tags": ["food", "nutrition", "sodium", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-carbohydrate",
+      "term": "carbohydrate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "碳水化合物",
+      "explanationZh": "营养标签中的一项主要营养成分，通常按每份以克数列出，并包含其中的纤维和糖等信息。",
+      "examples": [{"en": "The nutrition facts table lists 28 grams of carbohydrate per serving.", "zh": "营养成分表显示每份含二十八克碳水化合物。", "scenarioZh": "查看面包的营养信息"}],
+      "usageNotesZh": ["包装标签中可能使用 carbohydrate 单数作为项目名称。", "不要把 total carbohydrate 与其下面列出的 fibre 和 sugars 再简单相加。"],
+      "tags": ["food", "nutrition", "carbohydrate", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-dietary-fibre",
+      "term": "dietary fibre",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "膳食纤维",
+      "explanationZh": "营养标签在碳水化合物项目下列出的成分之一，通常按每份以克数和每日参考值百分比表示。",
+      "examples": [{"en": "I chose the cereal with more dietary fibre per serving.", "zh": "我选择了每份膳食纤维更多的麦片。", "scenarioZh": "比较两款早餐麦片"}],
+      "usageNotesZh": ["high in fibre 表示高纤维。", "加拿大英语通常拼写为 fibre；美国英语常写作 fiber。"],
+      "tags": ["food", "nutrition", "fibre", "labels"],
+      "wordAnalysis": {"textZh": "fibre 是加拿大常用拼写；fiber 是美国拼写，两者含义相同。"}
+    },
+    {
+      "id": "food-sugars",
+      "term": "sugars",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "糖；营养标签中的总糖含量",
+      "explanationZh": "营养成分表中列出的糖总量，既可能来自食物本身，也可能包括加工时加入的糖。",
+      "examples": [{"en": "This yogurt has twelve grams of sugars per serving.", "zh": "这款酸奶每份含十二克糖。", "scenarioZh": "比较不同酸奶的糖含量"}],
+      "usageNotesZh": ["加拿大营养标签的项目名称常写作 sugars。", "sugars 的数值不能单独说明其中多少是天然存在、多少是后来添加。"],
+      "tags": ["food", "nutrition", "sugar", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-protein",
+      "term": "protein",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "蛋白质",
+      "explanationZh": "食品营养标签列出的主要营养成分之一，通常显示一份食物含有多少克蛋白质。",
+      "examples": [{"en": "Each container has eighteen grams of protein.", "zh": "每盒含有十八克蛋白质。", "scenarioZh": "查看即食食品的营养成分"}],
+      "usageNotesZh": ["grams of protein 表示多少克蛋白质。", "比较含量时同时核对容器包含几份以及每份大小。"],
+      "tags": ["food", "nutrition", "protein", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-allergen-statement",
+      "term": "allergen statement",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "过敏原声明；过敏信息提示",
+      "explanationZh": "食品包装上集中说明所含或可能涉及哪些常见过敏原的信息，用于帮助消费者判断风险。",
+      "examples": [{"en": "Read the allergen statement carefully before serving the cookies.", "zh": "分发这些饼干前，请仔细阅读过敏原声明。", "scenarioZh": "为有食物过敏的人准备零食"}],
+      "usageNotesZh": ["常见提示包括 contains 和 may contain。", "严重过敏者不应只凭包装正面宣传判断，应阅读完整标签并在需要时咨询专业人士。"],
+      "tags": ["food", "allergies", "safety", "labels"],
+      "wordAnalysis": {"textZh": "allergen 指会引发过敏反应的物质；allergy 指过敏这种反应或状况。"}
+    },
+    {
+      "id": "food-product-of-canada",
+      "term": "product of Canada",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "加拿大产品；加拿大制造的食品标示",
+      "explanationZh": "食品包装上的原产地说明，表示产品符合使用这一加拿大来源表述的相应条件。",
+      "examples": [{"en": "The package is labelled Product of Canada.", "zh": "包装上标有“加拿大产品”。", "scenarioZh": "在超市查看食品的原产地信息"}],
+      "usageNotesZh": ["Product of Canada 与 Made in Canada 不是完全相同的标签表述。", "判断来源时应阅读包装上的完整文字和限定说明。"],
+      "tags": ["food", "canada", "origin", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-organic",
+      "term": "organic",
+      "partsOfSpeech": ["adjective"],
+      "definitionZh": "有机的；符合有机标准的",
+      "explanationZh": "用于描述按照适用有机生产和认证要求生产的食品或农产品，并不只是泛指天然。",
+      "examples": [{"en": "I checked whether the imported coffee had a recognized organic certification.", "zh": "我查看了这款进口咖啡是否有认可的有机认证。", "scenarioZh": "购买标示为有机的包装食品"}],
+      "usageNotesZh": ["certified organic 表示经过认证的有机产品。", "organic、natural 和 local 含义不同，不能互相替代。"],
+      "tags": ["food", "organic", "certification", "shopping"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-reduced-sodium",
+      "term": "reduced sodium",
+      "partsOfSpeech": ["adjective"],
+      "definitionZh": "减钠的；钠含量有所降低的",
+      "explanationZh": "表示产品与相应参考食品相比减少了钠含量，但不一定代表其绝对钠含量很低。",
+      "examples": [{"en": "I compared the reduced sodium soup with the regular version.", "zh": "我把减钠汤和普通版本进行了比较。", "scenarioZh": "在超市选择罐头汤"}],
+      "usageNotesZh": ["reduced sodium 是相对比较说明，low sodium 强调符合低钠条件。", "仍应查看每份钠含量、参考份量和 % DV。"],
+      "tags": ["food", "nutrition", "sodium", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-low-fat",
+      "term": "low fat",
+      "partsOfSpeech": ["adjective"],
+      "definitionZh": "低脂的",
+      "explanationZh": "食品包装上用于说明脂肪含量较低并符合相应标示条件的营养声称。",
+      "examples": [{"en": "The low fat yogurt contains more sugars than the plain version.", "zh": "这款低脂酸奶所含的糖比原味版本更多。", "scenarioZh": "比较不同酸奶的整体营养成分"}],
+      "usageNotesZh": ["low fat 只说明脂肪相关信息，不代表产品在所有营养方面都更合适。", "包装正面的声称应与背面的完整营养成分表一起阅读。"],
+      "tags": ["food", "nutrition", "fat", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-no-added-sugar",
+      "term": "no added sugar",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "未添加糖；无额外加糖",
+      "explanationZh": "表示加工过程中没有额外加入糖类成分，但食品本身仍可能天然含糖。",
+      "examples": [{"en": "The juice says no added sugar, but it still contains naturally occurring sugars.", "zh": "这款果汁标示未添加糖，但仍含有天然存在的糖。", "scenarioZh": "阅读果汁包装上的营养声称"}],
+      "usageNotesZh": ["no added sugar 不等于 sugar-free。", "应继续查看 sugars 数值、配料表和参考份量。"],
+      "tags": ["food", "nutrition", "sugar", "claims"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-unsweetened",
+      "term": "unsweetened",
+      "partsOfSpeech": ["adjective"],
+      "definitionZh": "未加甜味的；无额外甜味剂的",
+      "explanationZh": "表示产品没有为了增加甜味而加入糖或甜味成分，但原料本身可能仍含天然糖分。",
+      "examples": [{"en": "I use unsweetened oat beverage in my coffee.", "zh": "我在咖啡里使用无额外甜味的燕麦饮料。", "scenarioZh": "选择咖啡用的植物饮料"}],
+      "usageNotesZh": ["unsweetened 不一定等于 zero sugar。", "比较时可查看 sugars 数值以及配料表中是否列有甜味剂。"],
+      "tags": ["food", "nutrition", "sugar", "shopping"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-whole-grain",
+      "term": "whole grain",
+      "partsOfSpeech": ["adjective", "noun"],
+      "definitionZh": "全谷物的；全谷物",
+      "explanationZh": "使用保留谷粒主要组成部分的谷物原料制成或指这类谷物，常见于面包、麦片和米类产品。",
+      "examples": [{"en": "Whole grain oats are the first ingredient in this cereal.", "zh": "全谷燕麦是这款麦片配料表中的第一项。", "scenarioZh": "查看麦片的主要原料"}],
+      "usageNotesZh": ["whole grain 作定语时可写 whole grain bread。", "包装颜色或产品名称不能代替配料表，应查看主要原料如何标示。"],
+      "tags": ["food", "grains", "nutrition", "ingredients"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-fortified",
+      "term": "fortified",
+      "partsOfSpeech": ["adjective"],
+      "definitionZh": "强化营养的；添加了特定营养素的",
+      "explanationZh": "表示食品在生产过程中加入了某些维生素、矿物质或其他营养成分。",
+      "examples": [{"en": "This plant-based beverage is fortified with calcium and vitamin D.", "zh": "这款植物饮料添加强化了钙和维生素 D。", "scenarioZh": "比较不同植物饮料的营养成分"}],
+      "usageNotesZh": ["fortified with calcium 表示添加钙进行营养强化。", "不同产品添加的种类和含量不同，应查看营养成分表和配料信息。"],
+      "tags": ["food", "nutrition", "vitamins", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-preservative",
+      "term": "preservative",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "防腐剂；保鲜添加成分",
+      "explanationZh": "为减缓食品变质、延长保存时间或维持品质而使用的食品添加成分。",
+      "examples": [{"en": "The ingredient list names the preservative used in the product.", "zh": "配料表列出了这款产品使用的防腐剂。", "scenarioZh": "查看包装食品含有哪些添加成分"}],
+      "usageNotesZh": ["contain preservatives 表示含有防腐剂。", "是否含防腐剂、使用哪种成分，应以完整配料表为准。"],
+      "tags": ["food", "ingredients", "additives", "labels"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-artificial-flavour",
+      "term": "artificial flavour",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "人工香料；人工调味成分",
+      "explanationZh": "用于为食品提供或增强特定味道、并以人工香味或调味成分形式标示的配料。",
+      "examples": [{"en": "The package says the candy contains artificial flavour.", "zh": "包装说明这款糖果含有人工香料。", "scenarioZh": "阅读糖果配料和包装说明"}],
+      "usageNotesZh": ["加拿大英语常拼写 flavour；美国英语通常写 flavor。", "判断具体配料时应查看包装上的正式配料表。"],
+      "tags": ["food", "ingredients", "flavour", "additives"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "food-net-weight",
+      "term": "net weight",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "净重；不含包装的商品重量",
+      "explanationZh": "食品本身的重量，不把容器或外包装重量计算在内，常以克或千克标示。",
+      "examples": [{"en": "The net weight is printed near the bottom of the package.", "zh": "净重印在包装底部附近。", "scenarioZh": "比较两种不同大小的包装"}],
+      "usageNotesZh": ["net weight 与 gross weight 相对，后者包含包装等总重量。", "比较价格时可结合净重计算每克或每公斤的实际成本。"],
+      "tags": ["food", "packaging", "weight", "shopping"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
