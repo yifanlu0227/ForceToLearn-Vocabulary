@@ -45,6 +45,7 @@ all-season tires
 all-weather tires
 all-you-can-eat
 Allen key
+allergen statement
 alteration
 aluminum foil
 amenity
@@ -67,6 +68,7 @@ aquafit
 arch support
 area code
 area rug
+artificial flavour
 as needed
 assigned seating
 assignment
@@ -231,6 +233,7 @@ call in sick
 call it a day
 call number
 caller ID
+calories
 camera-ready
 campus
 campus card
@@ -238,6 +241,7 @@ cancellation policy
 cancelled
 candidate
 caramelize
+carbohydrate
 carbon monoxide detector
 card activation
 card balance
@@ -285,6 +289,7 @@ chills
 chip and PIN
 chip in
 chipped tooth
+cholesterol
 cilantro
 circle back
 circuit breaker
@@ -424,6 +429,7 @@ cutting board
 CVV
 daily limit
 daily special
+daily value
 dairy section
 dairy-free
 damage charge
@@ -488,6 +494,7 @@ desk rejection
 detour
 device financing
 dice
+dietary fibre
 dietary restriction
 dig out
 dimmer switch
@@ -690,6 +697,7 @@ for sure
 foreign currency
 foreign transaction fee
 formatting requirements
+fortified
 forwarding address
 four-wheel drive
 fraud alert
@@ -968,6 +976,7 @@ long-distance call
 loonie
 lost and found
 low balance alert
+low fat
 low stock
 low-floor bus
 loyalty card
@@ -1055,11 +1064,13 @@ nasal spray
 neat
 neighbourhood association
 net pay
+net weight
 network coverage
 newcomer services
 next stop
 nightcap
 nightstand
+no added sugar
 no biggie
 no heat
 no service
@@ -1116,6 +1127,7 @@ opening act
 order confirmation
 order number
 order status
+organic
 orientation
 original document
 original packaging
@@ -1199,6 +1211,7 @@ peephole
 peer review
 pending transaction
 per customer
+percent daily value
 performance review
 permanent position
 permission form
@@ -1280,6 +1293,7 @@ preprint
 prerequisite
 prescription medication
 presentation
+preservative
 price adjustment
 price check
 price drop
@@ -1296,6 +1310,7 @@ probation period
 processing time
 produce
 produce section
+product of Canada
 program registration
 program requirements
 progress update
@@ -1311,6 +1326,7 @@ proofread
 property manager
 property tax
 proposal
+protein
 provisional credit
 public consultation
 public notice
@@ -1352,6 +1368,7 @@ recycling bin
 red tape
 reduce
 reduced fare
+reduced sodium
 reference
 reference check
 reference number
@@ -1483,6 +1500,7 @@ sales tax
 salt
 salt truck
 sanitize
+saturated fat
 saucepan
 sauté
 savings account
@@ -1539,6 +1557,7 @@ service fee
 service outage
 service request
 service suspended
+serving size
 session fee
 set
 set menu
@@ -1628,6 +1647,7 @@ snowstorm
 soak
 soap scum
 social worker
+sodium
 soft inquiry
 soggy
 sold loose
@@ -1716,6 +1736,7 @@ substitution
 subtitles
 subtotal
 subway platform
+sugars
 sump pump
 sunny side up
 superintendent
@@ -1802,6 +1823,7 @@ top up
 toque
 toss
 total
+total fat
 touch base
 tow truck
 town hall
@@ -1814,6 +1836,7 @@ trail map
 trailer
 trailhead
 train car
+trans fat
 transaction
 transaction alert
 transaction history
@@ -1853,6 +1876,7 @@ unlimited data
 unmute
 unopened
 unpaid leave
+unsweetened
 up in the air
 urgent care
 usher
@@ -1919,6 +1943,7 @@ while supplies last
 whip
 whisk
 whiteout
+whole grain
 wide fit
 wide leg
 wilted
