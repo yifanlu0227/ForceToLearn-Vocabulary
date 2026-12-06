@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-06-canadian-daily-life",
+  "title": "加拿大日常生活：家庭水电账单、用量与服务中断",
+  "publishedOn": "2026-12-06",
+  "entries": [
+    {
+      "id": "utility-bill",
+      "term": "utility bill",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "水电燃气等公用事业账单",
+      "explanationZh": "住房每月常见的生活账单统称，可能包括电、燃气和水等项目；具体由房东还是住户支付，要看租约安排。",
+      "examples": [{"en": "The landlord asked me to put the utility bill in my name.", "zh": "房东让我把水电等公用事业账单转到我的名下。", "scenarioZh": "入住出租屋时确认账单账户"}],
+      "usageNotesZh": ["utilities 常指电、水、燃气等公用服务；utility bill 是其中一项服务的账单或这些账单的统称。"],
+      "tags": ["housing", "utilities", "billing"],
+      "wordAnalysis": {"textZh": "utility 表示水、电、燃气等公用服务；复数 utilities 也常作这些生活开支的统称。"}
+    },
+    {
+      "id": "gas-bill",
+      "term": "gas bill",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "燃气账单",
+      "explanationZh": "使用天然气供暖、烧热水或做饭的住户会收到这类账单，冬季用量通常比夏季高。",
+      "examples": [{"en": "Our gas bill went up after the temperature dropped.", "zh": "降温后，我们的燃气账单涨了。", "scenarioZh": "查看冬季家庭开支"}],
+      "usageNotesZh": ["在家庭账单语境里，gas 通常指 natural gas（天然气），不是汽油。"],
+      "tags": ["housing", "utilities", "winter", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "water-bill",
+      "term": "water bill",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "水费账单",
+      "explanationZh": "记录住宅用水及相关收费的账单。有些租房的水费包含在房租里，有些则由住户另付。",
+      "examples": [{"en": "Is the water bill included in the rent?", "zh": "水费包含在房租里吗？", "scenarioZh": "签租约前询问费用"}],
+      "usageNotesZh": ["常见搭配：pay the water bill、water bill included。"],
+      "tags": ["housing", "utilities", "renting", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "meter-reading",
+      "term": "meter reading",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "仪表读数；抄表数值",
+      "explanationZh": "电表、燃气表或水表在某个时间点显示的数值，服务商会用它计算实际用量。",
+      "examples": [{"en": "I submitted the meter reading through my online account.", "zh": "我通过网上账户提交了仪表读数。", "scenarioZh": "自行上报住宅用量"}],
+      "usageNotesZh": ["take a meter reading 表示查看并记录仪表数值；submit a meter reading 表示提交读数。"],
+      "tags": ["utilities", "meter", "billing"],
+      "wordAnalysis": {"textZh": "reading 在这里不是“阅读”，而是仪器显示并被记录下来的数值。"}
+    },
+    {
+      "id": "smart-meter",
+      "term": "smart meter",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "智能表；可自动传送用量数据的仪表",
+      "explanationZh": "能够自动记录并传送用电或其他公用服务用量的电子仪表，通常不需要住户人工抄表。",
+      "examples": [{"en": "The technician replaced our old meter with a smart meter.", "zh": "技术人员把我们的旧表换成了智能表。", "scenarioZh": "公用事业公司上门更换设备"}],
+      "usageNotesZh": ["常见说法包括 smart electricity meter 和 smart gas meter。"],
+      "tags": ["utilities", "meter", "technology"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "billing-period",
+      "term": "billing period",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "计费周期；账单涵盖期间",
+      "explanationZh": "一张账单所计算的起止日期，可能并非刚好从每月一号到月底。比较用量时要先看周期天数。",
+      "examples": [{"en": "This billing period covers 32 days.", "zh": "这个计费周期涵盖 32 天。", "scenarioZh": "核对账单日期范围"}],
+      "usageNotesZh": ["billing period 与 payment due date 不同：前者是用量计费区间，后者是付款截止日。"],
+      "tags": ["utilities", "billing", "dates"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "account-balance",
+      "term": "account balance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "账户余额；账户当前结余",
+      "explanationZh": "账单账户目前显示的总金额；在公用事业账户里，可能是尚欠款项，也可能是多付后留下的抵扣额。",
+      "examples": [{"en": "Your current account balance is $84.20.", "zh": "你目前的账户余额是 84.20 加元。", "scenarioZh": "登录公用事业账户查看欠款"}],
+      "usageNotesZh": ["要结合页面上的 amount owing、credit 等字样判断这个余额是欠款还是可用抵扣额。"],
+      "tags": ["utilities", "billing", "accounts"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "past-due",
+      "term": "past due",
+      "partsOfSpeech": ["adjective", "phrase"],
+      "definitionZh": "已逾期的；超过付款期限的",
+      "explanationZh": "账单或款项已经过了规定的付款日期但仍未付清，账户页面或催款通知中很常见。",
+      "examples": [{"en": "The notice says my payment is past due.", "zh": "通知说我的付款已经逾期。", "scenarioZh": "收到公用事业催款通知"}],
+      "usageNotesZh": ["past-due 放在名词前时常写连字符，如 a past-due balance；放在 be 后通常写 past due。"],
+      "tags": ["billing", "payments", "accounts"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "late-payment-fee",
+      "term": "late payment fee",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "逾期付款费；迟付费用",
+      "explanationZh": "没有在截止日前付清账单时可能加收的费用，金额和计算方式应以账单条款为准。",
+      "examples": [{"en": "I was charged a late payment fee because the automatic payment failed.", "zh": "因为自动付款失败，我被收了一笔逾期付款费。", "scenarioZh": "查询账单新增费用"}],
+      "usageNotesZh": ["常见搭配：charge a late payment fee、waive the fee（免除这笔费用）。"],
+      "tags": ["billing", "payments", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "utility-delivery-charge",
+      "term": "delivery charge",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "输送费；公用服务配送费用",
+      "explanationZh": "在电力或燃气账单上，指把能源通过电网或管线送到住宅所收的费用，不是快递送货费。",
+      "examples": [{"en": "The delivery charge is listed separately from my electricity usage.", "zh": "输送费与我的用电费分开列出。", "scenarioZh": "查看电费账单明细"}],
+      "usageNotesZh": ["在购物语境里 delivery charge 可指送货费；在公用事业账单上要按能源输送理解。"],
+      "tags": ["utilities", "billing", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "utility-usage-charge",
+      "term": "usage charge",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "用量费；按实际使用量收取的费用",
+      "explanationZh": "根据用了多少电、燃气或水计算的账单项目，通常与固定月费、输送费等分开列出。",
+      "examples": [{"en": "The usage charge was lower this month because we used less electricity.", "zh": "这个月我们用电较少，所以用量费降低了。", "scenarioZh": "比较两个月的电费账单"}],
+      "usageNotesZh": ["usage 表示使用量；账单上常见 usage charge、usage history 和 total usage。"],
+      "tags": ["utilities", "billing", "usage"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "estimated-bill",
+      "term": "estimated bill",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "估算账单",
+      "explanationZh": "没有取得实际仪表读数时，服务商根据过往用量等信息估算金额开出的账单，之后可能会调整。",
+      "examples": [{"en": "This is an estimated bill because the meter could not be read.", "zh": "因为无法抄表，这是一张估算账单。", "scenarioZh": "询问本月账单为何异常"}],
+      "usageNotesZh": ["estimated usage 是估算用量；之后取得实际读数时，账单可能出现 adjustment（调整）。"],
+      "tags": ["utilities", "billing", "meter"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "actual-reading",
+      "term": "actual reading",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "实际抄表读数",
+      "explanationZh": "从仪表真实读取的数值，用来与估算读数区分，并据此结算实际用量。",
+      "examples": [{"en": "The next bill will be adjusted after an actual reading.", "zh": "取得实际抄表读数后，下一张账单会作调整。", "scenarioZh": "客服解释估算账单的后续处理"}],
+      "usageNotesZh": ["账单上 actual 表示依据实际读数，estimated 表示依据估算。"],
+      "tags": ["utilities", "billing", "meter"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "equal-billing",
+      "term": "equal billing",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "均额缴费；平均月费计划",
+      "explanationZh": "服务商把预计的全年费用平均分摊到每月，减少冬夏账单大幅波动；之后通常会按实际用量结算调整。",
+      "examples": [{"en": "We signed up for equal billing to make our monthly expenses more predictable.", "zh": "我们加入了均额缴费计划，让每月开支更容易预估。", "scenarioZh": "安排家庭年度预算"}],
+      "usageNotesZh": ["equal billing 不等于无限量使用，实际用量仍会影响之后的结算金额。"],
+      "tags": ["utilities", "billing", "budgeting"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "time-of-use-rate",
+      "term": "time-of-use rate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "分时电价；按使用时段变化的费率",
+      "explanationZh": "电价随用电时间段而变化的计费方式，通常把一天分为高峰、中峰和低峰时段。",
+      "examples": [{"en": "Our time-of-use rate is lower overnight.", "zh": "我们的分时电价在夜间较低。", "scenarioZh": "选择洗衣时间以节省电费"}],
+      "usageNotesZh": ["time-of-use 常缩写为 TOU；具体时段和价格可能随季节及方案变化。"],
+      "tags": ["utilities", "electricity", "rates", "billing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "off-peak-hours",
+      "term": "off-peak hours",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "非高峰时段；低谷时段",
+      "explanationZh": "整体需求较低、分时电价通常较便宜的时段，常见于夜间、周末或法定节假日。",
+      "examples": [{"en": "I run the dishwasher during off-peak hours.", "zh": "我在非高峰时段运行洗碗机。", "scenarioZh": "调整家电使用时间以省电费"}],
+      "usageNotesZh": ["off-peak 可作定语，如 off-peak rate；准确时段应查看当地服务商公布的费率表。"],
+      "tags": ["utilities", "electricity", "rates", "time"],
+      "wordAnalysis": {"textZh": "off-peak 中 off 表示避开、离开高峰，因此指需求较低的时段。"}
+    },
+    {
+      "id": "mid-peak-hours",
+      "term": "mid-peak hours",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "中峰时段；中等电价时段",
+      "explanationZh": "在分时电价中，需求和费率介于高峰与低峰之间的用电时段。",
+      "examples": [{"en": "The mid-peak hours change when the seasonal schedule changes.", "zh": "季节时段表调整时，中峰时段也会改变。", "scenarioZh": "查看新的分时电价安排"}],
+      "usageNotesZh": ["mid-peak rate 指中峰费率；并非所有电价方案都设置这一档。"],
+      "tags": ["utilities", "electricity", "rates", "time"],
+      "wordAnalysis": {"textZh": "mid- 表示“中间”，mid-peak 就是介于高峰和低峰之间的一档。"}
+    },
+    {
+      "id": "on-peak-hours",
+      "term": "on-peak hours",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "高峰时段；高价用电时段",
+      "explanationZh": "整体用电需求较高、分时电价通常最贵的时段；把部分家务移开这些时段可能节省费用。",
+      "examples": [{"en": "Try not to charge the car during on-peak hours.", "zh": "尽量不要在高峰时段给汽车充电。", "scenarioZh": "家庭安排电动车充电"}],
+      "usageNotesZh": ["on-peak 可作定语，如 on-peak price；具体时段应以当前费率表为准。"],
+      "tags": ["utilities", "electricity", "rates", "time"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "energy-consumption",
+      "term": "energy consumption",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "能源消耗量；能源使用量",
+      "explanationZh": "家庭、设备或建筑在一段时间内使用的电力、燃气等能源总量，常用于比较节能效果。",
+      "examples": [{"en": "The new windows reduced our winter energy consumption.", "zh": "新窗户降低了我们冬季的能源消耗量。", "scenarioZh": "比较房屋节能改造前后的用量"}],
+      "usageNotesZh": ["reduce energy consumption 表示降低能源消耗；账单上可能以 kWh 或其他单位显示。"],
+      "tags": ["utilities", "energy", "conservation"],
+      "wordAnalysis": {"textZh": "consumption 是 consume（消耗）的名词形式；这里注意拼写不是 consumeation。"}
+    },
+    {
+      "id": "outage-map",
+      "term": "outage map",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "停电地图；服务中断地图",
+      "explanationZh": "服务商在线显示停电范围、受影响用户数和预计恢复信息的地图。",
+      "examples": [{"en": "The outage map shows several affected neighbourhoods.", "zh": "停电地图显示有几个社区受到影响。", "scenarioZh": "停电后查询影响范围"}],
+      "usageNotesZh": ["outage 多指电力、网络或其他服务中断；电力语境可说 power outage map。"],
+      "tags": ["utilities", "outage", "emergency", "online-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "restoration-time",
+      "term": "restoration time",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "预计恢复时间；服务恢复时间",
+      "explanationZh": "停电或其他服务中断后，服务商预计恢复供应的时间；现场情况变化时，这个时间也可能更新。",
+      "examples": [{"en": "The estimated restoration time is 8 p.m.", "zh": "预计恢复供电时间是晚上八点。", "scenarioZh": "在停电地图上查看进度"}],
+      "usageNotesZh": ["常见完整表达是 estimated restoration time，强调这是预估而非保证。"],
+      "tags": ["utilities", "outage", "time", "emergency"],
+      "wordAnalysis": {"textZh": "restoration 是 restore（恢复）的名词形式，常用于电力或服务恢复。"}
+    },
+    {
+      "id": "report-an-outage",
+      "term": "report an outage",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "报告停电或服务中断",
+      "explanationZh": "通过电话、网站或应用告知服务商某处停电或其他公用服务中断，帮助对方确认受影响位置。",
+      "examples": [{"en": "Please report the outage if it is not shown on the map.", "zh": "如果地图上没有显示，请报告这次停电。", "scenarioZh": "停电后查看服务商指引"}],
+      "usageNotesZh": ["report an outage 后可补地点；若有倒下的电线，应远离并按当地紧急指引报告。"],
+      "tags": ["utilities", "outage", "emergency", "customer-service"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "connect-utility-service",
+      "term": "connect service",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "开通服务；接通公用服务",
+      "explanationZh": "搬入住宅时，请服务商建立账户并开始供应电、燃气或其他公用服务。",
+      "examples": [{"en": "I need to connect service at my new address next Friday.", "zh": "我需要下周五在新地址开通服务。", "scenarioZh": "搬家前联系公用事业公司"}],
+      "usageNotesZh": ["联系服务商时也常说 set up service 或 start service；说明地址和希望开通的日期。"],
+      "tags": ["utilities", "moving", "customer-service"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "disconnect-utility-service",
+      "term": "disconnect service",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "停止服务；断开公用服务",
+      "explanationZh": "搬出或不再需要服务时，请服务商在指定日期停止供应并结清最后账单。",
+      "examples": [{"en": "I scheduled the service to be disconnected on my move-out day.", "zh": "我安排在搬出当天停止服务。", "scenarioZh": "搬家前关闭旧地址账户"}],
+      "usageNotesZh": ["主动停用账户可说 disconnect service、stop service 或 close the account；不要只拔掉住宅设备。"],
+      "tags": ["utilities", "moving", "customer-service"],
+      "wordAnalysis": {"textZh": "disconnect 由 dis-（分开、取消连接）和 connect 构成，表示断开连接。"}
+    },
+    {
+      "id": "utility-provider",
+      "term": "utility provider",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "公用事业服务商",
+      "explanationZh": "向住宅提供电、水、燃气等公用服务并负责账户、账单或中断信息的机构。",
+      "examples": [{"en": "Contact your utility provider to update the mailing address.", "zh": "请联系你的公用事业服务商更新邮寄地址。", "scenarioZh": "搬家后修改账单资料"}],
+      "usageNotesZh": ["具体服务可说 electricity provider、gas provider 或 water utility。"],
+      "tags": ["utilities", "customer-service", "billing"],
+      "wordAnalysis": {"textZh": "provider 来自 provide（提供）；utility provider 就是提供公用服务的机构。"}
+    }
+  ]
+}
