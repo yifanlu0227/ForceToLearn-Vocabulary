@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-07-canadian-daily-life",
+  "title": "加拿大日常生活：社区活动报名与公共泳池设施",
+  "publishedOn": "2026-12-07",
+  "entries": [
+    {
+      "id": "recreation-membership-pass",
+      "term": "membership pass",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "会员通行证；会员卡",
+      "explanationZh": "在社区中心或健身设施按月、按季或按年购买的入场资格，通常比每次单独付费更适合经常使用的人。",
+      "examples": [{"en": "My membership pass includes access to the pool and fitness room.", "zh": "我的会员通行证包括泳池和健身房的使用资格。", "scenarioZh": "咨询社区中心会员权益"}],
+      "usageNotesZh": ["常见搭配：buy a membership pass、renew a membership、show your pass at the front desk。"],
+      "tags": ["community", "recreation", "membership"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-family-pass",
+      "term": "family pass",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "家庭通行证；家庭套票",
+      "explanationZh": "让符合条件的家庭成员共同使用设施或参加指定活动的通行证；可包含的人数和关系由各机构规定。",
+      "examples": [{"en": "A family pass is cheaper than buying four individual admissions.", "zh": "家庭通行证比购买四张个人入场票更便宜。", "scenarioZh": "比较社区泳池入场价格"}],
+      "usageNotesZh": ["购买前应确认 family 的资格定义、可登记人数和是否要求同住地址。"],
+      "tags": ["community", "recreation", "family", "membership"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-resident-rate",
+      "term": "resident rate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "居民价；本地居民费率",
+      "explanationZh": "市政府或社区设施向本辖区居民提供的价格，通常需要用带地址的证件或账单证明居住地。",
+      "examples": [{"en": "Toronto residents qualify for the resident rate.", "zh": "多伦多居民可以享受居民价。", "scenarioZh": "报名市营康乐课程"}],
+      "usageNotesZh": ["qualify for the resident rate 表示符合居民价资格；具体证明材料以机构要求为准。"],
+      "tags": ["community", "recreation", "fees", "residency"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-non-resident-rate",
+      "term": "non-resident rate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "非居民价；外地居民费率",
+      "explanationZh": "向不住在该市或辖区的人收取的价格，可能高于由当地税费补贴的居民价。",
+      "examples": [{"en": "The non-resident rate is listed in the second column.", "zh": "非居民价列在第二栏。", "scenarioZh": "查看社区课程费用表"}],
+      "usageNotesZh": ["non-resident 常加连字符；与 resident rate 对照出现。"],
+      "tags": ["community", "recreation", "fees", "residency"],
+      "wordAnalysis": {"textZh": "non- 表示“非、不属于”，non-resident 就是不属于该辖区居民的人。"}
+    },
+    {
+      "id": "pool-family-change-room",
+      "term": "family change room",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "家庭更衣室",
+      "explanationZh": "方便家长照顾孩子或不同性别家庭成员共同使用的更衣空间，通常设有独立隔间。",
+      "examples": [{"en": "Parents with young children can use the family change room.", "zh": "带幼儿的家长可以使用家庭更衣室。", "scenarioZh": "到公共泳池更换衣物"}],
+      "usageNotesZh": ["不同设施也可能写作 family changeroom 或 universal change room，使用规则以现场标示为准。"],
+      "tags": ["community", "pool", "facilities", "family"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pool-locker-rental",
+      "term": "locker rental",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "储物柜租用；储物柜租金",
+      "explanationZh": "在泳池、溜冰场或健身中心临时或长期租用储物柜的服务和费用。",
+      "examples": [{"en": "Locker rental is available at the front desk.", "zh": "前台提供储物柜租用服务。", "scenarioZh": "存放游泳用品和外套"}],
+      "usageNotesZh": ["询问时可说 How much is a locker rental?；有些场所需自带锁。"],
+      "tags": ["community", "recreation", "facilities", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pool-schedule",
+      "term": "pool schedule",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "泳池开放时刻表；泳池活动安排",
+      "explanationZh": "列出泳池每天开放时间以及泳道游、公众游泳、课程等不同时段的安排。",
+      "examples": [{"en": "Check the pool schedule before you leave home.", "zh": "出门前先查看泳池时刻表。", "scenarioZh": "确认当天是否有公众游泳"}],
+      "usageNotesZh": ["泳池不同区域可能同时安排不同项目，不能只看建筑的营业时间。"],
+      "tags": ["community", "pool", "schedule"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-facility-closure",
+      "term": "facility closure",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "设施关闭；场馆暂停开放",
+      "explanationZh": "场馆因维修、天气、假日或突发情况而暂时不对公众开放，通知中通常会列明日期和受影响区域。",
+      "examples": [{"en": "The website posted a facility closure notice for Monday.", "zh": "网站发布了周一场馆暂停开放的通知。", "scenarioZh": "出发前查看社区中心状态"}],
+      "usageNotesZh": ["closure 可指整座场馆关闭，也可用于 pool closure、washroom closure 等局部关闭。"],
+      "tags": ["community", "recreation", "facilities", "notices"],
+      "wordAnalysis": {"textZh": "closure 是 close 的名词形式，表示关闭这一状态或事件。"}
+    },
+    {
+      "id": "recreation-program-cancellation",
+      "term": "program cancellation",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "活动或课程取消",
+      "explanationZh": "已经安排的社区活动或课程因报名不足、天气、师资或场地问题而不再举行。",
+      "examples": [{"en": "We received an email about the program cancellation.", "zh": "我们收到了一封关于活动取消的邮件。", "scenarioZh": "报名后收到社区中心通知"}],
+      "usageNotesZh": ["若主办方取消，通知通常会说明退款、改期或转班安排。"],
+      "tags": ["community", "recreation", "programs", "cancellation"],
+      "wordAnalysis": {"textZh": "cancellation 是 cancel 的名词形式；拼写时注意双写 l。"}
+    },
+    {
+      "id": "recreation-make-up-class",
+      "term": "make-up class",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "补课；补上的一节课",
+      "explanationZh": "原定课程取消或学员获准补上缺课时，另行安排的一节替代课程。",
+      "examples": [{"en": "The make-up class will be held next Saturday.", "zh": "补课将安排在下周六。", "scenarioZh": "游泳课因场馆关闭而改期"}],
+      "usageNotesZh": ["make-up 在这里表示补上的、替代的，不是化妆品 makeup。"],
+      "tags": ["community", "recreation", "classes", "schedule"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-age-group",
+      "term": "age group",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "年龄组；年龄段",
+      "explanationZh": "活动按参加者年龄划分的组别，用来安排适合的课程内容、比赛或看护要求。",
+      "examples": [{"en": "This skating class is for the six-to-nine age group.", "zh": "这门滑冰课面向六至九岁年龄组。", "scenarioZh": "为孩子选择社区课程"}],
+      "usageNotesZh": ["常见问法：Which age group is this program for?"],
+      "tags": ["community", "recreation", "programs", "age"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-skill-level",
+      "term": "skill level",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "技能水平；熟练程度",
+      "explanationZh": "课程或活动用来区分初学者、中级和高级参加者的能力等级，报名时应按实际经验选择。",
+      "examples": [{"en": "Choose a class that matches your current skill level.", "zh": "请选择符合你目前技能水平的课程。", "scenarioZh": "报名游泳或滑冰课程"}],
+      "usageNotesZh": ["常见等级包括 beginner、intermediate 和 advanced。"],
+      "tags": ["community", "recreation", "classes", "skills"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "first-come-first-served",
+      "term": "first come, first served",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "先到先得；按到达先后提供",
+      "explanationZh": "没有预留名额时，工作人员按参加者到场或申请的先后顺序提供位置、物品或服务。",
+      "examples": [{"en": "Drop-in spots are available on a first come, first served basis.", "zh": "临时报名名额按先到先得原则提供。", "scenarioZh": "查看社区活动入场规则"}],
+      "usageNotesZh": ["常见完整搭配是 on a first come, first served basis；表示不保证晚到者有位置。"],
+      "tags": ["community", "recreation", "registration", "capacity"],
+      "wordAnalysis": {"textZh": "可按句子顺序记：先来（first come）的人先得到服务（first served）。"}
+    },
+    {
+      "id": "withdraw-from-a-program",
+      "term": "withdraw from a program",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "退出活动或课程",
+      "explanationZh": "报名后取消自己的参加资格；能否退款以及退款比例通常取决于退出时间和机构政策。",
+      "examples": [{"en": "You can withdraw from the program online before it starts.", "zh": "你可以在活动开始前在线退出。", "scenarioZh": "取消已报名的社区课程"}],
+      "usageNotesZh": ["withdraw from 后接课程或活动；不能说 withdraw a program 来表达退出。"],
+      "tags": ["community", "recreation", "registration", "cancellation"],
+      "wordAnalysis": {"textZh": "withdraw 的过去式是 withdrew，过去分词是 withdrawn。"}
+    },
+    {
+      "id": "aquatic-centre",
+      "term": "aquatic centre",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "水上活动中心；游泳馆",
+      "explanationZh": "以游泳池、游泳课程和其他水上康乐项目为主的公共或私人设施。",
+      "examples": [{"en": "The aquatic centre has a lap pool and a warm-water pool.", "zh": "这座水上活动中心有一个泳道池和一个温水池。", "scenarioZh": "了解社区游泳设施"}],
+      "usageNotesZh": ["加拿大英语常写 centre；美国英语常写 center。"],
+      "tags": ["community", "pool", "facilities", "recreation"],
+      "wordAnalysis": {"textZh": "aquatic 表示“与水有关的”，常见于 aquatic centre、aquatic program。"}
+    },
+    {
+      "id": "community-swim-lesson",
+      "term": "swim lesson",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "游泳课",
+      "explanationZh": "由教练教授水中安全和游泳技能的课程，可按年龄和能力分为不同等级。",
+      "examples": [{"en": "I registered my daughter for a Saturday swim lesson.", "zh": "我给女儿报名了周六的游泳课。", "scenarioZh": "在线报名社区课程"}],
+      "usageNotesZh": ["也常用复数 swim lessons 表示一整期课程。"],
+      "tags": ["community", "pool", "classes", "swimming"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pool-deck",
+      "term": "pool deck",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "泳池边地面；池畔区域",
+      "explanationZh": "紧邻泳池、供人行走和工作人员巡视的硬质区域，不是水中的部分。",
+      "examples": [{"en": "Please do not run on the pool deck.", "zh": "请不要在泳池边地面奔跑。", "scenarioZh": "阅读公共泳池安全规则"}],
+      "usageNotesZh": ["on the pool deck 表示在池边区域；该处湿滑，现场常见 no running 标示。"],
+      "tags": ["community", "pool", "facilities", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-waiver-form",
+      "term": "waiver form",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "免责确认表；风险知情同意表",
+      "explanationZh": "参加某些体育或康乐活动前要求阅读并签署的表格，用来确认风险、规则及相关责任条款。",
+      "examples": [{"en": "Please sign the waiver form before the first class.", "zh": "请在第一节课前签署风险知情同意表。", "scenarioZh": "参加攀岩或体育活动前办理手续"}],
+      "usageNotesZh": ["sign a waiver form 是常见搭配；签署前应阅读条款，不清楚时向主办方询问。"],
+      "tags": ["community", "recreation", "forms", "safety"],
+      "wordAnalysis": {"textZh": "waiver 与 waive（放弃某项权利或要求）属于同一词族。"}
+    },
+    {
+      "id": "recreation-emergency-contact",
+      "term": "emergency contact",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "紧急联系人",
+      "explanationZh": "发生受伤、身体不适或其他紧急情况时，机构可以联系的人及其电话资料。",
+      "examples": [{"en": "The registration form asks for an emergency contact.", "zh": "报名表要求填写一位紧急联系人。", "scenarioZh": "填写孩子的社区课程资料"}],
+      "usageNotesZh": ["通常需填写 contact name、relationship 和 phone number，并确保对方知情。"],
+      "tags": ["community", "recreation", "forms", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pool-swim-test",
+      "term": "swim test",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "游泳能力测试",
+      "explanationZh": "工作人员用来判断参加者能否安全进入深水区或参加特定水上活动的现场测试。",
+      "examples": [{"en": "Children must pass the swim test before entering the deep end.", "zh": "儿童进入深水区前必须通过游泳能力测试。", "scenarioZh": "公共泳池评估儿童水中能力"}],
+      "usageNotesZh": ["pass a swim test 表示通过测试；测试内容和识别腕带规则因泳池而异。"],
+      "tags": ["community", "pool", "safety", "swimming"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pool-deep-end",
+      "term": "deep end",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "泳池深水区",
+      "explanationZh": "泳池水较深的一端或区域，部分场馆会限制不会游泳者或未通过测试的儿童进入。",
+      "examples": [{"en": "The diving board is above the deep end.", "zh": "跳水板位于泳池深水区上方。", "scenarioZh": "辨认泳池不同区域"}],
+      "usageNotesZh": ["常与 shallow end（浅水区）相对；进入前应查看深度标示。"],
+      "tags": ["community", "pool", "facilities", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pool-shallow-end",
+      "term": "shallow end",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "泳池浅水区",
+      "explanationZh": "泳池水较浅的一端或区域，常用于初学练习，但仍需遵守看护和安全规则。",
+      "examples": [{"en": "The beginner class meets in the shallow end.", "zh": "初学者课程在浅水区集合。", "scenarioZh": "参加第一节游泳课"}],
+      "usageNotesZh": ["shallow 表示浅的；shallow end 与 deep end 相对。"],
+      "tags": ["community", "pool", "facilities", "swimming"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-household-account",
+      "term": "household account",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "家庭账户；同住成员共用的报名账户",
+      "explanationZh": "社区康乐系统中管理同一家庭成员资料、课程报名和付款记录的网上账户。",
+      "examples": [{"en": "Add your child to the household account before registration opens.", "zh": "报名前先把孩子添加到家庭账户。", "scenarioZh": "准备抢报社区课程"}],
+      "usageNotesZh": ["household 在这里指同一家庭或住户；账户中的每位 participant 通常有独立资料。"],
+      "tags": ["community", "recreation", "accounts", "registration"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recreation-online-registration",
+      "term": "online registration",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "网上报名；在线注册",
+      "explanationZh": "通过网站或应用选择活动、填写参加者资料并完成付款的报名方式。",
+      "examples": [{"en": "Online registration begins at 7 a.m. on Tuesday.", "zh": "网上报名于周二早上七点开始。", "scenarioZh": "查看市营课程开放报名时间"}],
+      "usageNotesZh": ["complete online registration 表示完成网上报名；提交后应确认是否收到成功页面或邮件。"],
+      "tags": ["community", "recreation", "registration", "online-services"],
+      "wordAnalysis": {"textZh": "registration 是 register（登记、报名）的名词形式。"}
+    },
+    {
+      "id": "recreation-confirmation-email",
+      "term": "confirmation email",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "确认邮件",
+      "explanationZh": "报名或付款完成后系统发送的邮件，用来确认活动名称、日期、地点和订单资料。",
+      "examples": [{"en": "I saved the confirmation email on my phone.", "zh": "我把确认邮件保存在手机里了。", "scenarioZh": "报名成功后留存凭证"}],
+      "usageNotesZh": ["若没收到，可先查看垃圾邮件，再到账号中确认报名状态，避免重复付款。"],
+      "tags": ["community", "recreation", "registration", "email"],
+      "wordAnalysis": {"textZh": "confirmation 是 confirm（确认）的名词形式。"}
+    }
+  ]
+}
