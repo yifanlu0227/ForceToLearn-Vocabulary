@@ -32,6 +32,7 @@ admission
 Advil
 advisor
 affiliation
+age group
 age restriction
 agenda
 air filter
@@ -67,6 +68,7 @@ apply
 apply for a job
 appointment
 aquafit
+aquatic centre
 arch support
 area code
 area rug
@@ -353,6 +355,7 @@ concession stand
 concierge
 conditioner
 conference
+confirmation email
 confirmation number
 conflict of interest
 connect service
@@ -460,6 +463,7 @@ declined transaction
 decongestant
 deductible
 deep clean
+deep end
 defective
 defective item
 deferred exam
@@ -589,6 +593,7 @@ elevator outage
 eligibility
 eligibility assessment
 elliptical
+emergency contact
 emergency kit
 emergency repair
 emergency shelter
@@ -640,11 +645,14 @@ extra blanket
 extreme cold warning
 eye drops
 fabric softener
+facility closure
 faculty
 fair enough
 fallen tree
+family change room
 family doctor
 family pack
+family pass
 family style
 family swim
 fare
@@ -668,6 +676,7 @@ final sale
 findings
 fire alarm
 fire drill
+first come, first served
 first month's rent
 fitness class
 fitted sheet
@@ -838,6 +847,7 @@ hot water
 hourly rate
 hourly wage
 house wine
+household account
 household hazardous waste
 housekeeping
 humidifier
@@ -980,6 +990,7 @@ local anesthetic
 local bus
 local charity
 locker
+locker rental
 locker room
 long shot
 long story short
@@ -1005,6 +1016,7 @@ maintenance request
 maintenance staff
 major
 major revision
+make-up class
 make-up exam
 management office
 manuscript
@@ -1026,6 +1038,7 @@ medium rare
 meeting invite
 meeting room
 member price
+membership pass
 menu item
 merchant dispute
 merge
@@ -1092,6 +1105,7 @@ no-show
 no-show fee
 noise complaint
 non-perishables
+non-resident rate
 non-smoking room
 non-stick
 nonprofit organization
@@ -1136,6 +1150,7 @@ online course
 online exclusive
 online order
 online portal
+online registration
 open enrollment
 open gym
 opening act
@@ -1279,6 +1294,8 @@ policy cancellation
 policy lapse
 policy number
 policyholder
+pool deck
+pool schedule
 pop
 port a number
 portfolio
@@ -1328,6 +1345,7 @@ processing time
 produce
 produce section
 product of Canada
+program cancellation
 program registration
 program requirements
 progress update
@@ -1449,6 +1467,7 @@ research question
 reservation
 reserve
 resident
+resident rate
 resistance band
 response letter
 rest stop
@@ -1584,6 +1603,7 @@ setlist
 settle up
 settlement worker
 shallot
+shallow end
 shampoo
 shared accommodation
 shaving cream
@@ -1638,6 +1658,7 @@ ski patrol
 ski resort
 ski run
 skid
+skill level
 skillet
 sleet
 slim fit
@@ -1770,6 +1791,8 @@ suspicious transaction
 swab
 swamped
 Swiffer
+swim lesson
+swim test
 swimming lessons
 swimsuit
 swing by
@@ -1934,6 +1957,7 @@ waist size
 waitlist
 waitlisted
 waive
+waiver form
 wake-up call
 walk-in
 walk-in clinic
@@ -1989,6 +2013,7 @@ wire transfer
 wisdom tooth
 withdraw
 withdraw from a course
+withdraw from a program
 withdrawal alert
 withdrawal deadline
 withdrawal limit
