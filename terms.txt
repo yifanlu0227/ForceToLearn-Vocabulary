@@ -55,6 +55,7 @@ amenity
 amortization period
 annual fee
 annual maximum
+annual salary
 anonymize
 antibiotics
 antihistamine
@@ -179,6 +180,7 @@ body wash
 boil over
 boil water advisory
 bok choy
+bonus
 book drop
 booking confirmation
 booking fee
@@ -194,6 +196,7 @@ bowling
 box office
 box spring
 braking distance
+break time
 bring your own
 broil
 broke
@@ -338,6 +341,7 @@ collateral
 collection day
 combo
 comforter
+commission
 committee
 common area
 common cold
@@ -485,6 +489,7 @@ delivery fee
 delivery instructions
 delivery window
 dental appointment
+dental benefits
 dental clinic
 dental crown
 dental exam
@@ -599,6 +604,9 @@ emergency repair
 emergency shelter
 employee assistance program
 employee badge
+employee benefits
+employee discount
+employee handbook
 employment contract
 en-suite laundry
 encore
@@ -632,6 +640,7 @@ exercise mat
 exhibit
 exit number
 expedite
+expense claim
 experiment
 expired
 expiry date
@@ -840,6 +849,7 @@ hold mail
 hold period
 hold the
 hole in the wall
+holiday pay
 homeroom
 honk
 host
@@ -879,6 +889,7 @@ in-store pickup
 in-text citation
 incident report
 incidental charge
+income tax deduction
 ingredient list
 inhaler
 inseam
@@ -1028,6 +1039,7 @@ mash
 matinee
 mattress topper
 may contain
+meal break
 meal program
 measuring cup
 meat counter
@@ -1185,6 +1197,7 @@ overdue rent
 overhead bin
 overtime
 overtime hours
+overtime pay
 overweight baggage
 P-trap
 PA day
@@ -1230,18 +1243,22 @@ patio
 patio seating
 pay date
 pay period
+pay raise
 pay rent
 pay stub
+payday
 payee
 payment due date
 payroll
 payroll deduction
+payroll department
 peak hours
 peak period
 peeler
 peephole
 peer review
 pending transaction
+pension plan
 per customer
 percent daily value
 performance review
@@ -1458,6 +1475,7 @@ report a problem
 report an outage
 report card
 reproducibility
+request time off
 requisition
 reschedule
 research
@@ -1470,6 +1488,7 @@ resident
 resident rate
 resistance band
 response letter
+rest break
 rest stop
 restock
 restocking fee
@@ -1545,6 +1564,7 @@ savings account
 scale
 scarf
 scenic route
+schedule change
 schedule conflict
 scheduled arrival
 scholarship
@@ -1609,6 +1629,8 @@ shared accommodation
 shaving cream
 shelf
 shift
+shift schedule
+shift swap
 shipping address
 shipping fee
 shipping label
@@ -1734,6 +1756,7 @@ station entrance
 station exit
 stationary bike
 status update
+statutory holiday
 stay hydrated
 steep
 step stool
@@ -1915,6 +1938,7 @@ unauthorized transaction
 under the weather
 undergraduate
 unfurnished
+union dues
 unit price
 unlimited data
 unmute
@@ -2024,6 +2048,7 @@ work sample
 work schedule
 workload
 workout
+workplace policy
 wrap up
 yard waste
 year-to-date earnings
