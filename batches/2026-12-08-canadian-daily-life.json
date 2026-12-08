@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-08-canadian-daily-life",
+  "title": "加拿大日常生活：职场薪酬、福利与排班沟通",
+  "publishedOn": "2026-12-08",
+  "entries": [
+    {
+      "id": "payroll-income-tax-deduction",
+      "term": "income tax deduction",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "所得税扣款；工资中预扣的所得税",
+      "explanationZh": "雇主发工资时从应发金额中预先扣下并代缴的所得税，通常会在工资单上单独列出。",
+      "examples": [{"en": "The income tax deduction is shown near the bottom of my pay stub.", "zh": "所得税扣款列在我的工资单靠下位置。", "scenarioZh": "核对本期工资单"}],
+      "usageNotesZh": ["deduction 表示从工资中扣除的项目；实际年度税额要以个人报税结果为准。"],
+      "tags": ["work", "payroll", "taxes"],
+      "wordAnalysis": {"textZh": "deduction 是 deduct（扣除）的名词形式。"}
+    },
+    {
+      "id": "work-statutory-holiday",
+      "term": "statutory holiday",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "法定节假日",
+      "explanationZh": "由法律规定的公共假日；员工是否休假、如何计算假日工资，取决于适用地区和个人资格。",
+      "examples": [{"en": "The office will be closed for the statutory holiday.", "zh": "办公室将在法定节假日关闭。", "scenarioZh": "查看公司假期通知"}],
+      "usageNotesZh": ["加拿大职场常简称 stat holiday；各省和联邦管辖岗位的具体日期与规则可能不同。"],
+      "tags": ["work", "holidays", "employment"],
+      "wordAnalysis": {"textZh": "statutory 与 statute（成文法律）相关，表示“由法律规定的”。"}
+    },
+    {
+      "id": "work-overtime-pay",
+      "term": "overtime pay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "加班工资",
+      "explanationZh": "员工在符合加班条件的工作时间内获得的额外工资；适用门槛和计算方式取决于劳动规则及岗位情况。",
+      "examples": [{"en": "Please check whether the overtime pay was included in this paycheque.", "zh": "请确认这张工资支票里是否包含加班工资。", "scenarioZh": "向薪资部门查询工资"}],
+      "usageNotesZh": ["work overtime 表示加班；overtime pay 表示相应的工资，不应混为工作时数。"],
+      "tags": ["work", "payroll", "overtime"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-shift-schedule",
+      "term": "shift schedule",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "轮班表；班次安排",
+      "explanationZh": "列明员工在一周或一个排班周期内具体上班日期、开始时间和结束时间的安排。",
+      "examples": [{"en": "The manager posted next week's shift schedule.", "zh": "经理发布了下周的轮班表。", "scenarioZh": "查看零售门店下周班次"}],
+      "usageNotesZh": ["check the shift schedule 表示查看排班；be on the schedule 表示已被排入班次。"],
+      "tags": ["work", "scheduling", "shifts"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-schedule-change",
+      "term": "schedule change",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "排班变更；日程调整",
+      "explanationZh": "已经公布的工作时间、会议或任务日期发生调整，通常需要通知受影响的员工。",
+      "examples": [{"en": "I received a message about a schedule change for Friday.", "zh": "我收到一条关于周五排班变更的消息。", "scenarioZh": "主管临时调整工作班次"}],
+      "usageNotesZh": ["request a schedule change 表示申请调整时间；notify someone of a schedule change 表示通知变更。"],
+      "tags": ["work", "scheduling", "communication"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-shift-swap",
+      "term": "shift swap",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "互换班次；换班",
+      "explanationZh": "两名员工经同意并按公司流程交换各自的工作班次，很多单位还要求主管批准。",
+      "examples": [{"en": "My supervisor approved the shift swap.", "zh": "我的主管批准了这次换班。", "scenarioZh": "与同事交换周末班次"}],
+      "usageNotesZh": ["arrange a shift swap 表示安排换班；也可用动词短语 swap shifts。"],
+      "tags": ["work", "scheduling", "shifts"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "request-time-off",
+      "term": "request time off",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "申请休假；申请不上班",
+      "explanationZh": "向主管或系统提出在某些工作日不排班的申请，是否带薪以及是否获批要看假期余额和单位政策。",
+      "examples": [{"en": "I need to request time off for a medical appointment.", "zh": "我需要为就医预约申请休假。", "scenarioZh": "在公司系统提交请假申请"}],
+      "usageNotesZh": ["time off 是离岗休息的统称；常说 request time off 或 submit a time-off request。"],
+      "tags": ["work", "leave", "scheduling"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-employee-benefits",
+      "term": "employee benefits",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "员工福利",
+      "explanationZh": "工资以外由雇主提供或协助提供的待遇，可能包括医疗、牙科、退休储蓄、保险或带薪休假。",
+      "examples": [{"en": "The recruiter explained the employee benefits during the call.", "zh": "招聘人员在电话中介绍了员工福利。", "scenarioZh": "了解新工作的整体待遇"}],
+      "usageNotesZh": ["benefits package 表示整套福利方案；具体保障范围应查看计划文件。"],
+      "tags": ["work", "benefits", "employment"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-dental-benefits",
+      "term": "dental benefits",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "牙科福利；牙科保险待遇",
+      "explanationZh": "员工福利中用于报销或承担部分牙科检查、洁牙和治疗费用的保障。",
+      "examples": [{"en": "My dental benefits cover part of the cost of a filling.", "zh": "我的牙科福利承担部分补牙费用。", "scenarioZh": "看牙前确认公司福利"}],
+      "usageNotesZh": ["coverage、annual maximum 和 co-payment 会影响实际可报金额，应以计划说明为准。"],
+      "tags": ["work", "benefits", "dental"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-pension-plan",
+      "term": "pension plan",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "养老金计划；退休金计划",
+      "explanationZh": "为员工退休后提供收入的计划，可能由员工、雇主或双方缴款；具体形式和权益因单位而异。",
+      "examples": [{"en": "New employees can enrol in the pension plan after the waiting period.", "zh": "新员工可以在等待期结束后加入养老金计划。", "scenarioZh": "阅读入职福利资料"}],
+      "usageNotesZh": ["enrol in a pension plan 表示加入计划；不要与个人日常银行账户混淆。"],
+      "tags": ["work", "benefits", "retirement"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "workplace-policy",
+      "term": "workplace policy",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "工作场所政策；公司内部规定",
+      "explanationZh": "单位对出勤、安全、行为、设备使用或其他工作事项制定的正式规则和流程。",
+      "examples": [{"en": "The workplace policy requires employees to report safety hazards.", "zh": "工作场所政策要求员工报告安全隐患。", "scenarioZh": "参加公司入职培训"}],
+      "usageNotesZh": ["follow a workplace policy 表示遵守政策；policy 不等同于政府法律。"],
+      "tags": ["work", "policy", "workplace"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "employee-handbook",
+      "term": "employee handbook",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "员工手册",
+      "explanationZh": "集中说明单位政策、福利、请假、行为规范和常用流程的文件，常在入职时提供。",
+      "examples": [{"en": "The sick leave procedure is in the employee handbook.", "zh": "病假流程写在员工手册里。", "scenarioZh": "查找公司请假规定"}],
+      "usageNotesZh": ["也可说 staff handbook；政策更新时应查看当前版本。"],
+      "tags": ["work", "policy", "onboarding"],
+      "wordAnalysis": {"textZh": "handbook 是 hand（手边）与 book（书）的复合词，指便于随手查阅的手册。"}
+    },
+    {
+      "id": "payroll-department",
+      "term": "payroll department",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "薪资部门",
+      "explanationZh": "负责计算和发放工资、处理工资单、扣款及相关薪资资料的部门或团队。",
+      "examples": [{"en": "I contacted the payroll department about a missing deduction.", "zh": "我联系薪资部门询问一项缺失的扣款。", "scenarioZh": "发现工资单信息不一致"}],
+      "usageNotesZh": ["payroll 也可指工资发放系统或全体员工薪资记录；具体联系人可能属于 HR 或财务部门。"],
+      "tags": ["work", "payroll", "departments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-payday",
+      "term": "payday",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "发薪日",
+      "explanationZh": "员工收到工资的日期，可能按周、每两周、半月或每月安排。",
+      "examples": [{"en": "Friday is payday, but the deposit sometimes appears Thursday night.", "zh": "周五是发薪日，但入账有时会在周四晚上显示。", "scenarioZh": "查看工资直接存款"}],
+      "usageNotesZh": ["on payday 表示在发薪日；payday 是一个词。"],
+      "tags": ["work", "payroll", "dates"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-annual-salary",
+      "term": "annual salary",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "年薪",
+      "explanationZh": "按一年计算的固定工资金额，通常不代表扣税后的实际到手收入，也不一定包含奖金和其他福利。",
+      "examples": [{"en": "The offer letter lists the annual salary before deductions.", "zh": "录用信列出的是扣款前的年薪。", "scenarioZh": "核对工作录用条件"}],
+      "usageNotesZh": ["annual salary 通常指税前基本工资；total compensation 的范围可能更广。"],
+      "tags": ["work", "pay", "employment"],
+      "wordAnalysis": {"textZh": "annual 表示“每年的、按年计算的”，与 year 对应。"}
+    },
+    {
+      "id": "work-pay-raise",
+      "term": "pay raise",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "加薪；工资上调",
+      "explanationZh": "基本工资或时薪获得提高，可能与年度评估、晋升、市场调整或集体协议有关。",
+      "examples": [{"en": "She received a pay raise after her annual review.", "zh": "她在年度评估后获得了加薪。", "scenarioZh": "讨论年度薪酬调整"}],
+      "usageNotesZh": ["get a pay raise 表示获得加薪；加拿大职场也常说 salary increase。"],
+      "tags": ["work", "pay", "career"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-bonus",
+      "term": "bonus",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "奖金；额外奖励金",
+      "explanationZh": "在基本工资之外发放的额外款项，可能与个人表现、公司业绩、签约或留任条件有关。",
+      "examples": [{"en": "The year-end bonus will be paid with the next paycheque.", "zh": "年终奖金会随下一笔工资发放。", "scenarioZh": "公司通知奖金发放时间"}],
+      "usageNotesZh": ["常见表达：performance bonus、signing bonus、year-end bonus；是否保证发放要看书面条件。"],
+      "tags": ["work", "pay", "compensation"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-sales-commission",
+      "term": "commission",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "销售佣金；按业绩计算的提成",
+      "explanationZh": "根据销售额、成交数量或其他业绩指标支付的报酬，可能与固定工资同时发放。",
+      "examples": [{"en": "The sales team earns commission on each completed contract.", "zh": "销售团队会从每份完成的合同中获得佣金。", "scenarioZh": "了解销售岗位薪酬结构"}],
+      "usageNotesZh": ["commission 还有委员会、委托等含义；在 pay structure 语境中常指提成。"],
+      "tags": ["work", "pay", "sales"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-expense-claim",
+      "term": "expense claim",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "费用报销申请",
+      "explanationZh": "员工为工作相关的交通、餐饮、住宿或采购费用提交的报销记录和证明材料。",
+      "examples": [{"en": "Attach the receipt to your expense claim.", "zh": "请把收据附在费用报销申请上。", "scenarioZh": "报销出差期间的工作开支"}],
+      "usageNotesZh": ["submit an expense claim 表示提交报销申请；claim 获批后才会得到 reimbursement。"],
+      "tags": ["work", "expenses", "reimbursement"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-break-time",
+      "term": "break time",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "休息时间",
+      "explanationZh": "班次中暂时停止工作的时间，可包括用餐休息或较短的休息；具体安排由适用规则和单位政策决定。",
+      "examples": [{"en": "Please return to the counter when your break time is over.", "zh": "休息时间结束后请回到柜台。", "scenarioZh": "零售门店安排员工休息"}],
+      "usageNotesZh": ["take a break 表示休息一下；break time 强调整段安排好的休息时间。"],
+      "tags": ["work", "scheduling", "breaks"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-meal-break",
+      "term": "meal break",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "用餐休息；吃饭时间",
+      "explanationZh": "工作班次中留给员工吃饭的休息时段，是否带薪以及时长要看适用规则和单位安排。",
+      "examples": [{"en": "My meal break starts at noon.", "zh": "我的用餐休息从中午开始。", "scenarioZh": "确认当天班次休息安排"}],
+      "usageNotesZh": ["常见说法包括 take a meal break、lunch break；不能仅凭名称判断是否带薪。"],
+      "tags": ["work", "scheduling", "breaks", "meals"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-rest-break",
+      "term": "rest break",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "短暂休息；工间休息",
+      "explanationZh": "班次中用于短暂放松、喝水或离开工作岗位的休息，通常比正式用餐休息短。",
+      "examples": [{"en": "I took a short rest break after the morning rush.", "zh": "早高峰过后，我短暂休息了一会儿。", "scenarioZh": "繁忙班次中的工间休息"}],
+      "usageNotesZh": ["rest break 和 meal break 可能有不同安排；应以适用政策和排班为准。"],
+      "tags": ["work", "scheduling", "breaks"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-union-dues",
+      "term": "union dues",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "工会会费",
+      "explanationZh": "工会成员或受相关集体协议覆盖的员工按规定缴纳的费用，可能直接从工资中扣除。",
+      "examples": [{"en": "Union dues appear as a separate deduction on the pay stub.", "zh": "工会会费在工资单上列为单独扣款。", "scenarioZh": "查看工资单扣款明细"}],
+      "usageNotesZh": ["dues 在这里指应缴会费，通常使用复数形式。"],
+      "tags": ["work", "payroll", "union"],
+      "wordAnalysis": {"textZh": "dues 在“会费”这个含义中通常以复数出现，如 union dues、membership dues。"}
+    },
+    {
+      "id": "work-holiday-pay",
+      "term": "holiday pay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "假日工资；法定假日相关工资",
+      "explanationZh": "与法定假日有关的工资项目，资格、金额及假日当天上班时的计算方式依适用规则而定。",
+      "examples": [{"en": "Holiday pay is listed separately on this pay stub.", "zh": "假日工资在这张工资单上单独列出。", "scenarioZh": "核对法定假日后的工资"}],
+      "usageNotesZh": ["holiday pay 不一定等同于 vacation pay；两者在工资单上可能是不同项目。"],
+      "tags": ["work", "payroll", "holidays"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "work-employee-discount",
+      "term": "employee discount",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "员工折扣",
+      "explanationZh": "雇主允许员工购买本公司商品或服务时享受的优惠价格，适用范围和使用限制由公司规定。",
+      "examples": [{"en": "The employee discount does not apply to gift cards.", "zh": "员工折扣不适用于礼品卡。", "scenarioZh": "在员工商店购买商品"}],
+      "usageNotesZh": ["use an employee discount 表示使用员工折扣；有些单位禁止转让给他人。"],
+      "tags": ["work", "benefits", "shopping"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
