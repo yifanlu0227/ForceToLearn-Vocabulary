@@ -58,6 +58,7 @@ annual maximum
 annual salary
 anonymize
 antibiotics
+antifreeze
 antihistamine
 antiperspirant
 apartment viewing
@@ -131,6 +132,7 @@ basement apartment
 baste
 batter
 battery booster
+battery charger
 beat
 bedbugs
 beginner class
@@ -185,6 +187,8 @@ book drop
 booking confirmation
 booking fee
 bookstore
+boost a car
+booster pack
 booster shot
 booth
 borrow
@@ -202,6 +206,7 @@ broil
 broke
 brokerage fee
 bruised
+brush off the car
 brutal
 buck
 bug spray
@@ -248,6 +253,7 @@ campus card
 cancellation policy
 cancelled
 candidate
+car battery
 caramelize
 carbohydrate
 carbon monoxide detector
@@ -455,6 +461,7 @@ day lodge
 day pass
 day-old
 de-ice
+de-icer
 dead battery
 deadbolt
 deadline
@@ -479,6 +486,7 @@ degreaser
 degree requirements
 dehumidifier
 delay
+delayed opening
 deli
 deli counter
 deliverable
@@ -552,6 +560,7 @@ dredge
 dressing on the side
 drive-thru
 driver's licence
+driveway
 drizzle
 drop a course
 drop cloth
@@ -687,6 +696,7 @@ fire alarm
 fire drill
 first come, first served
 first month's rent
+fishtail
 fitness class
 fitted sheet
 fitting room
@@ -873,6 +883,7 @@ ice pellets
 ice scraper
 Iced Capp
 icy
+icy conditions
 identity verification
 idle
 impulse buy
@@ -929,6 +940,7 @@ journal
 jug
 julienne
 jump-start
+jump-start a car
 jumper cables
 junk drawer
 keener
@@ -1195,6 +1207,7 @@ overdue
 overdue fine
 overdue rent
 overhead bin
+overnight parking
 overtime
 overtime hours
 overtime pay
@@ -1407,6 +1420,7 @@ raw meat
 razor
 reading week
 real-time arrival
+rear defroster
 rear-end
 rebate
 rebuttal
@@ -1570,10 +1584,12 @@ scheduled arrival
 scholarship
 school board
 school bus
+school closure
 school council
 school registration
 scope
 scramble
+scrape the windshield
 screen door
 screen share
 screening
@@ -1643,6 +1659,7 @@ shortlist
 shotgun
 shoulder
 shovel
+shovel snow
 shower caddy
 shower curtain
 shower curtain liner
@@ -1685,6 +1702,7 @@ skillet
 sleet
 slim fit
 sling
+slippery roads
 slotted spoon
 slush
 small plates
@@ -1698,12 +1716,14 @@ snow brush
 snow day
 snow pants
 snow removal
+snow route
 snow shovel
 snow squall
 snowbank
 snowdrift
 snowed in
 snowfall
+snowfall warning
 snowmaking
 snowplow
 snowstorm
@@ -1770,6 +1790,7 @@ stop announcement
 stop closure
 stop payment
 stop request
+stopping distance
 storage locker
 storage unit
 store brand
@@ -1871,6 +1892,7 @@ timetable
 Timmies
 tip
 tire pressure
+tire tread
 tissue
 to-go box
 toilet brush
@@ -2004,6 +2026,7 @@ watered down
 waterproof
 weak signal
 wear and tear
+weather advisory
 weather forecast
 weatherstripping
 weekend service
@@ -2028,10 +2051,12 @@ windproof
 windshield washer fluid
 windshield wipers
 wing it
+winter maintenance
 winter storm warning
 winter tires
 wipe
 wipe down
+wiper blade
 wiper blades
 wire transfer
 wisdom tooth
