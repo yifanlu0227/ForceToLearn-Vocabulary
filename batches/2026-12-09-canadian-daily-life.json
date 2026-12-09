@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-09-canadian-daily-life",
+  "title": "加拿大日常生活：冬季天气、车辆准备与清雪",
+  "publishedOn": "2026-12-09",
+  "entries": [
+    {
+      "id": "weather-snowfall-warning",
+      "term": "snowfall warning",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "降雪警报；大雪警告",
+      "explanationZh": "气象部门预计某地区将出现达到警报标准的降雪时发布的正式天气信息。",
+      "examples": [{"en": "A snowfall warning is in effect until tomorrow morning.", "zh": "降雪警报持续生效到明天早上。", "scenarioZh": "出门前查看冬季天气预警"}],
+      "usageNotesZh": ["a warning is in effect 表示警报正在生效；具体范围和预计雪量应查看当前官方通知。"],
+      "tags": ["winter", "weather", "warnings"],
+      "wordAnalysis": {"textZh": "snowfall 由 snow 和 fall 组成，指从天空降下的雪，也可指一次降雪或降雪量。"}
+    },
+    {
+      "id": "winter-de-icer",
+      "term": "de-icer",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "除冰剂；除冰装置",
+      "explanationZh": "用来融化或清除车窗、台阶、路面等处冰层的产品或装置，使用时要按产品说明操作。",
+      "examples": [{"en": "I keep a small bottle of de-icer in the car during winter.", "zh": "冬天我会在车里放一小瓶除冰剂。", "scenarioZh": "处理结冰的汽车玻璃"}],
+      "usageNotesZh": ["de-icer 可指喷剂、融冰材料或设备；不要把热水直接倒在冰冷车窗上。"],
+      "tags": ["winter", "ice", "vehicles", "maintenance"],
+      "wordAnalysis": {"textZh": "de- 表示去除，ice 是冰，-er 表示用品或装置：de-icer 就是除冰用品。"}
+    },
+    {
+      "id": "winter-car-battery",
+      "term": "car battery",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "汽车电池；汽车蓄电池",
+      "explanationZh": "为汽车启动和电气系统供电的电池，寒冷天气可能让电量不足或老化电池更难启动车辆。",
+      "examples": [{"en": "The mechanic tested my car battery before winter.", "zh": "修车师傅在冬天前检测了我的汽车电池。", "scenarioZh": "做车辆入冬检查"}],
+      "usageNotesZh": ["常见表达：dead battery（没电的电池）、replace the battery、test the battery。"],
+      "tags": ["winter", "vehicles", "maintenance"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "boost-a-car",
+      "term": "boost a car",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "搭电启动汽车",
+      "explanationZh": "用另一辆车或便携启动电源给没电的汽车电池提供电力，让发动机重新启动。",
+      "examples": [{"en": "Could you help me boost my car?", "zh": "你能帮我给车搭电启动吗？", "scenarioZh": "停车场里汽车因电池没电无法启动"}],
+      "usageNotesZh": ["加拿大口语里 give a car a boost 很常见；接线错误可能损坏车辆，应按车辆说明操作。"],
+      "tags": ["winter", "vehicles", "battery", "emergency"],
+      "wordAnalysis": {"textZh": "boost 原本有“增强、助推”之意；在车辆语境中可指给电池搭电启动。"}
+    },
+    {
+      "id": "jump-start-a-car",
+      "term": "jump-start a car",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "搭电启动汽车",
+      "explanationZh": "通过跨接电缆或便携启动电源为电量不足的汽车提供启动电力。",
+      "examples": [{"en": "We used a booster pack to jump-start the car.", "zh": "我们用便携启动电源给汽车搭电启动。", "scenarioZh": "寒冷早晨车辆无法启动"}],
+      "usageNotesZh": ["jump-start 是 boost a car 的常见同义表达；作动词时通常写连字符。"],
+      "tags": ["winter", "vehicles", "battery", "emergency"],
+      "wordAnalysis": {"textZh": "jump-start 表示借助外部电力让车辆“突然启动起来”，作动词时通常写作带连字符的整体。"}
+    },
+    {
+      "id": "rear-defroster",
+      "term": "rear defroster",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "后窗除霜器；后挡风玻璃加热除雾装置",
+      "explanationZh": "通过后窗上的加热线清除霜、冰或雾气，帮助驾驶员恢复后方视野的车辆装置。",
+      "examples": [{"en": "Turn on the rear defroster before backing out.", "zh": "倒车出去前先打开后窗除霜器。", "scenarioZh": "冬季开车前清理车窗视野"}],
+      "usageNotesZh": ["rear 指车辆后部；按钮图标通常是带波浪加热线的长方形。"],
+      "tags": ["winter", "vehicles", "visibility", "safety"],
+      "wordAnalysis": {"textZh": "defrost 是除霜，-er 表示装置；defroster 就是除霜装置。"}
+    },
+    {
+      "id": "slippery-roads",
+      "term": "slippery roads",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "湿滑道路；容易打滑的路面",
+      "explanationZh": "因冰、雪、冻雨或积水而抓地力降低的道路，车辆需要减速并增加跟车距离。",
+      "examples": [{"en": "Drive slowly because the roads are slippery tonight.", "zh": "今晚路面湿滑，请慢速驾驶。", "scenarioZh": "冬季夜间收到路况提醒"}],
+      "usageNotesZh": ["slippery when wet 是常见警示语；描述单条道路也可用 a slippery road。"],
+      "tags": ["winter", "driving", "roads", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "home-driveway",
+      "term": "driveway",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "住宅车道；房屋通往街道的私家车道",
+      "explanationZh": "连接住宅车库或停车位置与公共道路的短车道，冬季通常由住户或物业负责清雪。",
+      "examples": [{"en": "The snowplow left a ridge of snow at the end of the driveway.", "zh": "铲雪车在住宅车道出口留下了一道雪堆。", "scenarioZh": "清理大雪后的住宅入口"}],
+      "usageNotesZh": ["in the driveway 表示车停在住宅车道上；不要与公共道路上的 driving lane 混淆。"],
+      "tags": ["housing", "winter", "parking", "snow"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shovel-snow",
+      "term": "shovel snow",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "铲雪",
+      "explanationZh": "用雪铲把车道、台阶或人行道上的积雪移走，让人车能够安全通行。",
+      "examples": [{"en": "I need to shovel snow before leaving for work.", "zh": "我上班出门前需要先铲雪。", "scenarioZh": "清晨清理住宅车道"}],
+      "usageNotesZh": ["shovel 可作名词“铲子”，也可作动词“用铲子清理”；常说 shovel the driveway。"],
+      "tags": ["housing", "winter", "snow", "chores"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "winter-snow-route",
+      "term": "snow route",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "重点清雪路线；雪天管制道路",
+      "explanationZh": "城市为优先清雪或实施冬季停车限制而指定的道路，规则会在标志或市政通知中说明。",
+      "examples": [{"en": "Parking is restricted on this snow route during major storms.", "zh": "发生大型暴风雪时，这条重点清雪路线会限制停车。", "scenarioZh": "查看街边冬季停车标志"}],
+      "usageNotesZh": ["不同城市对 snow route 的启用条件和停车规则不同，应查看当地最新通知。"],
+      "tags": ["winter", "roads", "parking", "municipal-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "parking-overnight",
+      "term": "overnight parking",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "夜间停车；过夜停车",
+      "explanationZh": "车辆从夜间停放到第二天早上的安排；冬季可能因清雪作业受到临时或季节性限制。",
+      "examples": [{"en": "Overnight parking is not allowed on the street during the snow clearing operation.", "zh": "清雪作业期间，街道上不允许夜间停车。", "scenarioZh": "大雪前查看市政停车通知"}],
+      "usageNotesZh": ["overnight 作定语表示整夜的；能否停车应以现场标志和当地规定为准。"],
+      "tags": ["winter", "parking", "roads"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "weather-advisory",
+      "term": "weather advisory",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "天气提示；天气公告",
+      "explanationZh": "针对可能影响出行或日常活动的天气发布的信息，提醒公众留意风险并做好准备。",
+      "examples": [{"en": "The weather advisory recommends avoiding unnecessary travel.", "zh": "天气提示建议避免不必要的出行。", "scenarioZh": "暴风雪前查看天气信息"}],
+      "usageNotesZh": ["advisory、watch 和 warning 的具体等级与含义应按发布机构当前说明理解。"],
+      "tags": ["winter", "weather", "advisories"],
+      "wordAnalysis": {"textZh": "advisory 与 advise（建议、提醒）同属一个词族，指正式发布的提示信息。"}
+    },
+    {
+      "id": "winter-school-closure",
+      "term": "school closure",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "学校关闭；停课",
+      "explanationZh": "学校因恶劣天气、设施问题或其他情况暂停开放，通知通常会说明是否改为线上学习。",
+      "examples": [{"en": "The school closure was announced early this morning.", "zh": "学校关闭的消息今天一早公布了。", "scenarioZh": "家长查看大雪天校方通知"}],
+      "usageNotesZh": ["school closure 指学校不开放；它与仅校车取消或开门延迟并不完全相同。"],
+      "tags": ["winter", "school", "closures", "weather"],
+      "wordAnalysis": {"textZh": "closure 是 close 的名词形式，表示关闭这一状态或事件。"}
+    },
+    {
+      "id": "winter-delayed-opening",
+      "term": "delayed opening",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "延迟开放；推迟开门",
+      "explanationZh": "学校、办公室或公共设施因天气等原因比平常更晚开放，但并非全天关闭。",
+      "examples": [{"en": "The community centre has a delayed opening at 10 a.m.", "zh": "社区中心延迟到上午十点开放。", "scenarioZh": "大雪后查看场馆营业通知"}],
+      "usageNotesZh": ["a delayed opening at 10 a.m. 表示延迟至十点开放；注意与 closure 区分。"],
+      "tags": ["winter", "weather", "schedules", "closures"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "winter-maintenance",
+      "term": "winter maintenance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "冬季维护；冬季道路养护",
+      "explanationZh": "冬季进行的铲雪、撒盐、除冰以及车辆和设施保养等工作，具体含义由使用场景决定。",
+      "examples": [{"en": "The city increased winter maintenance on major roads.", "zh": "市政府加强了主要道路的冬季养护。", "scenarioZh": "了解暴风雪后的道路清理"}],
+      "usageNotesZh": ["道路语境中常包括 plowing、salting 和 de-icing；住宅语境也可指房屋入冬保养。"],
+      "tags": ["winter", "maintenance", "roads", "municipal-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "car-battery-charger",
+      "term": "battery charger",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "电池充电器；蓄电池充电器",
+      "explanationZh": "把外部电力充入汽车电池或其他可充电电池的设备，通常需要一段时间才能完成充电。",
+      "examples": [{"en": "I connected the battery charger in the garage overnight.", "zh": "我在车库里接上电池充电器充了一夜。", "scenarioZh": "为电量不足的汽车电池充电"}],
+      "usageNotesZh": ["battery charger 用于充电；booster pack 主要用于临时提供启动电力，两者用途不完全相同。"],
+      "tags": ["winter", "vehicles", "battery", "maintenance"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "car-booster-pack",
+      "term": "booster pack",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "便携式汽车启动电源",
+      "explanationZh": "内置电池、可在车辆电池没电时提供短时大电流帮助启动发动机的便携设备。",
+      "examples": [{"en": "Keep the booster pack charged during the winter.", "zh": "冬季要让便携启动电源保持有电。", "scenarioZh": "准备汽车冬季应急用品"}],
+      "usageNotesZh": ["也常称 jump starter；使用前应确认电压、接线顺序和设备说明。"],
+      "tags": ["winter", "vehicles", "battery", "emergency"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "winter-stopping-distance",
+      "term": "stopping distance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "停车距离；车辆完全停下所需距离",
+      "explanationZh": "驾驶员发现危险到车辆完全停止之间行驶的总距离，冰雪路面上通常会明显增加。",
+      "examples": [{"en": "Leave extra space because the stopping distance is longer on ice.", "zh": "冰面上的停车距离更长，所以要留出更多空间。", "scenarioZh": "冬季道路安全驾驶"}],
+      "usageNotesZh": ["increase the following distance 有助于为更长的 stopping distance 留出空间。"],
+      "tags": ["winter", "driving", "roads", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "car-fishtail",
+      "term": "fishtail",
+      "partsOfSpeech": ["verb", "noun"],
+      "definitionZh": "车尾左右甩动；车辆甩尾",
+      "explanationZh": "车辆后部失去抓地力后左右摆动的情况，常见于湿滑或结冰路面。",
+      "examples": [{"en": "The car started to fishtail on the icy curve.", "zh": "汽车在结冰的弯道上开始甩尾。", "scenarioZh": "描述冬季道路打滑"}],
+      "usageNotesZh": ["可作动词 the car fishtailed，也可作名词 a fishtail；遇到打滑应按车辆安全指引处理。"],
+      "tags": ["winter", "driving", "vehicles", "safety"],
+      "wordAnalysis": {"textZh": "可想成车尾像 fish tail（鱼尾）一样左右摆动，fishtail 就是车辆甩尾。"}
+    },
+    {
+      "id": "brush-off-the-car",
+      "term": "brush off the car",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "把汽车上的雪刷掉",
+      "explanationZh": "开车前用雪刷清除车顶、车窗、车灯和车身上的积雪，避免遮挡视线或行驶中掉落。",
+      "examples": [{"en": "Give me five minutes to brush off the car.", "zh": "给我五分钟把车上的雪刷掉。", "scenarioZh": "大雪后准备开车出门"}],
+      "usageNotesZh": ["brush snow off the car 也是自然说法；off 表示把雪从车表面移开。"],
+      "tags": ["winter", "vehicles", "snow", "visibility"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "scrape-the-windshield",
+      "term": "scrape the windshield",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "刮除挡风玻璃上的冰霜",
+      "explanationZh": "用专用刮冰器清除挡风玻璃上的霜或薄冰，以恢复驾驶视野。",
+      "examples": [{"en": "I had to scrape the windshield before driving.", "zh": "开车前我不得不把挡风玻璃上的冰霜刮掉。", "scenarioZh": "寒冷早晨准备车辆"}],
+      "usageNotesZh": ["scrape ice off the windshield 表达更完整；应使用适合车窗的工具。"],
+      "tags": ["winter", "vehicles", "ice", "visibility"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "winter-icy-conditions",
+      "term": "icy conditions",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "结冰状况；冰滑环境",
+      "explanationZh": "道路、人行道或其他表面因低温结冰而湿滑危险的整体情况。",
+      "examples": [{"en": "The bus is delayed because of icy conditions.", "zh": "公交车因道路结冰状况而延误。", "scenarioZh": "冬季通勤查看延误原因"}],
+      "usageNotesZh": ["due to icy conditions 是通知中常见搭配；icy 是形容词，表示结冰的。"],
+      "tags": ["winter", "weather", "roads", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "car-tire-tread",
+      "term": "tire tread",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "轮胎胎面花纹；轮胎纹路",
+      "explanationZh": "轮胎接触路面的带沟槽表面，状态和深度会影响排水、排雪及抓地能力。",
+      "examples": [{"en": "The technician checked the tire tread before installing the winter tires.", "zh": "技术人员在安装冬季轮胎前检查了胎面花纹。", "scenarioZh": "做季节性轮胎检查"}],
+      "usageNotesZh": ["tread depth 表示花纹深度；是否需要更换应由磨损标记、专业检查和适用要求判断。"],
+      "tags": ["winter", "vehicles", "tires", "maintenance"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "car-antifreeze",
+      "term": "antifreeze",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "防冻液",
+      "explanationZh": "车辆冷却系统中帮助防止液体在低温结冰并协助控制发动机温度的液体。",
+      "examples": [{"en": "The mechanic checked the antifreeze level during the winter inspection.", "zh": "修车师傅在冬季检查中查看了防冻液液位。", "scenarioZh": "车辆入冬保养"}],
+      "usageNotesZh": ["车辆所需类型和配比应按车主手册或专业建议选择；不要随意混用。"],
+      "tags": ["winter", "vehicles", "fluids", "maintenance"],
+      "wordAnalysis": {"textZh": "anti- 表示“防止、对抗”，freeze 是结冰；antifreeze 就是防止结冰的液体。"}
+    },
+    {
+      "id": "car-wiper-blade",
+      "term": "wiper blade",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "雨刷片；挡风玻璃雨刮片",
+      "explanationZh": "雨刷器上直接接触挡风玻璃、刮走雨雪和清洗液的橡胶部件。",
+      "examples": [{"en": "One wiper blade is leaving streaks on the windshield.", "zh": "有一片雨刷在挡风玻璃上留下条纹。", "scenarioZh": "发现冬季行车视野不清"}],
+      "usageNotesZh": ["wiper 可指整套雨刷器，wiper blade 更具体地指接触玻璃的刮片。"],
+      "tags": ["winter", "vehicles", "visibility", "maintenance"],
+      "wordAnalysis": {"textZh": "wiper 来自 wipe（擦拭），表示执行擦拭动作的装置。"}
+    }
+  ]
+}
