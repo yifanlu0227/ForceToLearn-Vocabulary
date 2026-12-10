@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-10-canadian-daily-life",
+  "title": "加拿大日常生活：租房报修与室内维修",
+  "publishedOn": "2026-12-10",
+  "entries": [
+    {
+      "id": "housing-building-manager",
+      "term": "building manager",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "楼宇管理员；大楼管理人员",
+      "explanationZh": "负责公寓楼日常管理、住户沟通和维修协调的人，具体职责会因大楼而异。",
+      "examples": [{"en": "I reported the broken lobby door to the building manager.", "zh": "我把大堂门损坏的情况报告给了楼宇管理员。", "scenarioZh": "向公寓管理人员报告公共区域问题"}],
+      "usageNotesZh": ["building manager 强调管理整栋楼；property manager 的职责范围可能还包括租约、租金或多个物业。"],
+      "tags": ["housing", "renting", "building-management"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-access-permission",
+      "term": "access permission",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "进入许可；入内授权",
+      "explanationZh": "住户允许维修人员或管理人员在约定条件下进入住宅单位的许可。",
+      "examples": [{"en": "The maintenance team needs your access permission before entering the unit.", "zh": "维修团队进入住宅单位前需要得到你的入内许可。", "scenarioZh": "安排住户不在家时上门维修"}],
+      "usageNotesZh": ["常见搭配：give permission to enter、grant access；许可不等于放弃提前通知等适用权利。"],
+      "tags": ["housing", "renting", "maintenance", "access"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-entry-notice",
+      "term": "entry notice",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "入户通知；进入住宅的通知",
+      "explanationZh": "房东或物业在计划进入出租单位前向租客发出的通知，通常会写明日期、时间范围和原因。",
+      "examples": [{"en": "The landlord posted an entry notice for the annual inspection.", "zh": "房东张贴了年度检查的入户通知。", "scenarioZh": "收到出租单位检查通知"}],
+      "usageNotesZh": ["通知期限和允许进入的理由受当地租务规则约束，应查看通知内容和所在省份的现行规定。"],
+      "tags": ["housing", "renting", "notices", "inspection"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-water-leak",
+      "term": "water leak",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "漏水；渗水点",
+      "explanationZh": "水从管道、接头、屋顶或设备不该出水的位置漏出，发现后应尽快报告以免损坏扩大。",
+      "examples": [{"en": "There is a water leak under the kitchen sink.", "zh": "厨房水槽下面有漏水。", "scenarioZh": "向物业说明漏水位置"}],
+      "usageNotesZh": ["常见表达：find a leak、fix a leak、a leak under the sink；若大量漏水，应使用物业提供的紧急联系方式。"],
+      "tags": ["housing", "maintenance", "plumbing", "water"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-dripping-faucet",
+      "term": "dripping faucet",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "滴水的水龙头",
+      "explanationZh": "关闭后仍持续一滴一滴漏水的水龙头，常见原因包括垫圈、阀芯或连接部件磨损。",
+      "examples": [{"en": "The dripping faucet kept me awake last night.", "zh": "滴水的水龙头昨晚吵得我睡不着。", "scenarioZh": "描述浴室水龙头故障"}],
+      "usageNotesZh": ["也常说 a faucet that drips 或 a leaky faucet；加拿大英语中 faucet 和 tap 都常见。"],
+      "tags": ["housing", "maintenance", "plumbing", "bathroom"],
+      "wordAnalysis": {"textZh": "drip 表示液体一滴一滴落下；dripping 描写水龙头正在持续滴水。"}
+    },
+    {
+      "id": "housing-running-toilet",
+      "term": "running toilet",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "持续流水的马桶",
+      "explanationZh": "冲水后水箱没有正常停止进水，水持续流入马桶的故障，可能造成噪音和用水浪费。",
+      "examples": [{"en": "I submitted a repair request for the running toilet.", "zh": "我为持续流水的马桶提交了报修申请。", "scenarioZh": "在线提交卫生间报修"}],
+      "usageNotesZh": ["这里 running 指水持续流动，不是“正在跑”；也可说 the toilet keeps running。"],
+      "tags": ["housing", "maintenance", "plumbing", "bathroom"],
+      "wordAnalysis": {"textZh": "running 在这里表示水或机器持续运转；running toilet 指冲水后仍不停流水的马桶。"}
+    },
+    {
+      "id": "housing-power-outlet",
+      "term": "power outlet",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "电源插座",
+      "explanationZh": "墙上或其他固定位置用来连接电器插头并供电的接口。",
+      "examples": [{"en": "The power outlet beside the desk has stopped working.", "zh": "书桌旁边的电源插座不通电了。", "scenarioZh": "向维修人员说明电气故障位置"}],
+      "usageNotesZh": ["也常说 electrical outlet 或 wall outlet；发现烧焦味、火花或发热时不要继续使用。"],
+      "tags": ["housing", "maintenance", "electricity", "safety"],
+      "wordAnalysis": {"textZh": "outlet 可指让电流输出的接口，因此 electrical outlet 或 power outlet 都表示电源插座。"}
+    },
+    {
+      "id": "housing-fuse-box",
+      "term": "fuse box",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "保险丝盒；熔断器箱",
+      "explanationZh": "集中安装保险丝、用于在电流过大时切断电路的电气箱，较老的住宅中比较常见。",
+      "examples": [{"en": "The electrician checked the fuse box in the basement.", "zh": "电工检查了地下室里的保险丝盒。", "scenarioZh": "排查老房子的断电问题"}],
+      "usageNotesZh": ["fuse box 使用保险丝；breaker panel 使用可复位的断路器，两者不要混为一谈。"],
+      "tags": ["housing", "maintenance", "electricity", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-furnace-filter",
+      "term": "furnace filter",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "暖炉过滤网；暖气系统滤网",
+      "explanationZh": "安装在强制送风暖气系统中的过滤材料，用来拦截灰尘等颗粒，需要按设备要求定期检查或更换。",
+      "examples": [{"en": "The superintendent replaced the furnace filter before winter.", "zh": "大楼管理员在冬天前更换了暖炉过滤网。", "scenarioZh": "进行住宅暖气系统保养"}],
+      "usageNotesZh": ["常见搭配：replace the filter、change the filter；型号、尺寸和更换频率以设备说明为准。"],
+      "tags": ["housing", "heating", "maintenance", "indoor-air"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-baseboard-heater",
+      "term": "baseboard heater",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "踢脚线式暖气；墙脚暖气器",
+      "explanationZh": "沿墙面底部安装的细长型取暖设备，可能使用电力或热水供暖。",
+      "examples": [{"en": "Do not place the sofa directly against the baseboard heater.", "zh": "不要把沙发直接靠在踢脚线式暖气上。", "scenarioZh": "布置公寓家具时注意取暖设备"}],
+      "usageNotesZh": ["不要遮挡设备或在上面放置物品；安全距离和操作方法应按设备及物业说明执行。"],
+      "tags": ["housing", "heating", "maintenance", "safety"],
+      "wordAnalysis": {"textZh": "baseboard 是墙面最底部的踢脚板；沿这一位置安装的 heater 就叫 baseboard heater。"}
+    },
+    {
+      "id": "housing-hot-water-tank",
+      "term": "hot water tank",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "热水箱；储水式热水器水箱",
+      "explanationZh": "储存并加热生活用水的圆筒形设备，为水龙头、淋浴等提供热水。",
+      "examples": [{"en": "The technician inspected the hot water tank for leaks.", "zh": "技术人员检查了热水箱是否漏水。", "scenarioZh": "上门检查住宅热水设备"}],
+      "usageNotesZh": ["也常称 water heater；hot water tank 特别强调储水水箱式设备。"],
+      "tags": ["housing", "hot-water", "maintenance", "plumbing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-no-hot-water",
+      "term": "no hot water",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "没有热水；热水供应中断",
+      "explanationZh": "水龙头或淋浴只有冷水、无法获得热水的情况，报修时应说明影响范围和开始时间。",
+      "examples": [{"en": "We have had no hot water since this morning.", "zh": "我们从今天早上起就一直没有热水。", "scenarioZh": "向物业报告热水中断"}],
+      "usageNotesZh": ["常见表达：There is no hot water. 或 We don't have hot water.；可补充 entire unit 或 entire building。"],
+      "tags": ["housing", "hot-water", "maintenance", "utilities"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-bedbug-inspection",
+      "term": "bedbug inspection",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "臭虫检查；床虱检查",
+      "explanationZh": "由住户、物业或专业人员检查床垫、家具和缝隙中是否存在臭虫迹象。",
+      "examples": [{"en": "The property manager scheduled a bedbug inspection for Friday.", "zh": "物业经理把臭虫检查安排在周五。", "scenarioZh": "收到虫害检查安排"}],
+      "usageNotesZh": ["bedbug 也常写作 bed bug；发现疑似迹象时先记录并联系物业或专业虫害人员。"],
+      "tags": ["housing", "pests", "inspection", "health"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-caulking",
+      "term": "caulking",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "密封胶；打密封胶的处理",
+      "explanationZh": "用于填补浴缸、水槽、窗框等接缝，防止水或空气渗入的密封材料或施工处理。",
+      "examples": [{"en": "The caulking around the bathtub is cracked.", "zh": "浴缸周围的密封胶开裂了。", "scenarioZh": "检查浴室接缝是否需要维修"}],
+      "usageNotesZh": ["caulk 可指密封胶，也可作动词表示打胶；caulking 常指材料或完成密封的接缝。"],
+      "tags": ["housing", "maintenance", "bathroom", "sealing"],
+      "wordAnalysis": {"textZh": "caulk 可作名词“密封胶”或动词“填缝密封”；caulking 指这种材料或密封处理。"}
+    },
+    {
+      "id": "housing-weather-stripping",
+      "term": "weather stripping",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "门窗密封条；防风雨密封材料",
+      "explanationZh": "安装在门窗边缘、用来减少冷风、雨水和室外空气进入的条状密封材料。",
+      "examples": [{"en": "The weather stripping around the door needs to be replaced.", "zh": "门周围的密封条需要更换。", "scenarioZh": "排查冬季门缝漏风"}],
+      "usageNotesZh": ["也写作 weatherstripping；常见搭配：install、replace 或 remove weather stripping。"],
+      "tags": ["housing", "maintenance", "insulation", "weatherproofing"],
+      "wordAnalysis": {"textZh": "weatherstripping 也可连写；这里 stripping 指沿门窗边缘安装的条状密封材料。"}
+    },
+    {
+      "id": "housing-drafty-window",
+      "term": "drafty window",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "漏风的窗户",
+      "explanationZh": "关闭后仍有明显冷风从缝隙进入的窗户，可能与密封条、窗框或安装状况有关。",
+      "examples": [{"en": "The bedroom has a drafty window that makes the room cold.", "zh": "卧室有一扇漏风的窗户，弄得房间很冷。", "scenarioZh": "冬季向房东描述窗户问题"}],
+      "usageNotesZh": ["drafty 描述有穿堂风或漏风；加拿大也能见到英式拼法 draughty。"],
+      "tags": ["housing", "maintenance", "windows", "winter"],
+      "wordAnalysis": {"textZh": "draft 可指从缝隙吹进的气流，drafty 就是容易进风的；英式拼法为 draughty。"}
+    },
+    {
+      "id": "housing-broken-lock",
+      "term": "broken lock",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "损坏的门锁；坏掉的锁",
+      "explanationZh": "无法正常上锁、解锁或固定门窗的锁具，涉及住宅安全时应及时联系负责维修的人。",
+      "examples": [{"en": "The broken lock on the balcony door needs urgent repair.", "zh": "阳台门损坏的门锁需要尽快维修。", "scenarioZh": "报告影响住宅安全的门锁故障"}],
+      "usageNotesZh": ["可具体说明 the lock won't turn、won't latch 或 the key is stuck，帮助维修人员判断问题。"],
+      "tags": ["housing", "maintenance", "locks", "security"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-spare-key",
+      "term": "spare key",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "备用钥匙",
+      "explanationZh": "在常用钥匙丢失、损坏或临时交给可信任的人时使用的额外钥匙。",
+      "examples": [{"en": "I left a spare key with my sister while I was away.", "zh": "我外出期间把一把备用钥匙留给了姐姐。", "scenarioZh": "安排亲友代为照看住宅"}],
+      "usageNotesZh": ["常见搭配：keep a spare key、make a spare key；复制钥匙前应确认租约和大楼规定。"],
+      "tags": ["housing", "keys", "security", "renting"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-unit-number",
+      "term": "unit number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "住宅单元号；房号",
+      "explanationZh": "公寓、联排住宅或商业楼内用于识别具体单位的号码，报修和安排上门服务时经常需要提供。",
+      "examples": [{"en": "Please include your unit number in the repair request.", "zh": "请在报修申请中填写你的住宅单元号。", "scenarioZh": "填写物业在线报修表"}],
+      "usageNotesZh": ["unit number 可写在 street address 后；不同表格也可能使用 apartment number 或 suite number。"],
+      "tags": ["housing", "addresses", "maintenance", "forms"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-ceiling-stain",
+      "term": "ceiling stain",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "天花板污渍；天花板水渍",
+      "explanationZh": "出现在天花板上的变色痕迹，尤其是黄褐色水印，可能提示上方存在漏水或旧水损。",
+      "examples": [{"en": "A brown ceiling stain appeared after the heavy rain.", "zh": "大雨过后，天花板上出现了一块褐色污渍。", "scenarioZh": "向物业报告疑似屋顶漏水"}],
+      "usageNotesZh": ["若污渍正在扩大、滴水或天花板鼓起，应避免站在下方并使用紧急报修渠道。"],
+      "tags": ["housing", "maintenance", "water-damage", "ceiling"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-water-damage",
+      "term": "water damage",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "水损；进水造成的损坏",
+      "explanationZh": "漏水、积水或洪水对墙面、地板、家具和其他物品造成的损坏。",
+      "examples": [{"en": "The landlord took photos of the water damage in the hallway.", "zh": "房东拍下了走廊水损的照片。", "scenarioZh": "记录漏水后的房屋损坏"}],
+      "usageNotesZh": ["water damage 通常作不可数名词；常说 assess、document 或 repair the damage。"],
+      "tags": ["housing", "maintenance", "water", "damage"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-repair-estimate",
+      "term": "repair estimate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "维修估价；维修费用预估",
+      "explanationZh": "维修开始前对所需工作、材料和大致费用作出的书面或口头估算，并不一定等于最终账单。",
+      "examples": [{"en": "The contractor emailed a repair estimate for the damaged flooring.", "zh": "承包商通过电子邮件发来了受损地板的维修估价。", "scenarioZh": "比较房屋维修费用"}],
+      "usageNotesZh": ["ask for an estimate 表示要求估价；estimate 是预估，quote 是否具有约束力要看具体条款。"],
+      "tags": ["housing", "repairs", "costs", "contractors"],
+      "wordAnalysis": {"textZh": "estimate 在这里是名词“估价”；也可作动词，如 estimate the repair cost。"}
+    },
+    {
+      "id": "housing-service-call",
+      "term": "service call",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "上门检修；维修服务出勤",
+      "explanationZh": "技术人员为检查、保养或维修设备而上门的一次服务，有时会单独收取出勤费。",
+      "examples": [{"en": "The service call is booked for Tuesday afternoon.", "zh": "上门检修安排在周二下午。", "scenarioZh": "预约暖气设备维修"}],
+      "usageNotesZh": ["service call fee 指上门出勤费，可能与零件费和实际维修费分开计算。"],
+      "tags": ["housing", "repairs", "appointments", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-low-water-pressure",
+      "term": "low water pressure",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "水压低；水流压力不足",
+      "explanationZh": "水龙头或淋浴出水力量明显偏弱的情况，可能只影响一个出水口，也可能影响整个住宅单位。",
+      "examples": [{"en": "The shower has had low water pressure since yesterday.", "zh": "淋浴从昨天开始水压就很低。", "scenarioZh": "向物业描述淋浴供水问题"}],
+      "usageNotesZh": ["报修时可说明 hot water、cold water 或 both，以及问题是否出现在 every faucet。"],
+      "tags": ["housing", "maintenance", "plumbing", "water"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "housing-peeling-paint",
+      "term": "peeling paint",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "起皮的油漆；剥落的漆层",
+      "explanationZh": "墙面、天花板或木制表面的油漆翘起并成片脱落，可能与潮气、老化或表面处理有关。",
+      "examples": [{"en": "I noticed peeling paint near the bathroom window.", "zh": "我注意到浴室窗户附近有油漆起皮。", "scenarioZh": "入住检查时记录墙面状况"}],
+      "usageNotesZh": ["常见表达：the paint is peeling、paint is flaking off；不要随意打磨年代不明的旧漆层。"],
+      "tags": ["housing", "maintenance", "paint", "inspection"],
+      "wordAnalysis": {"textZh": "peel 表示表层剥落；peeling paint 就是正在起皮、脱落的漆层。"}
+    }
+  ]
+}
