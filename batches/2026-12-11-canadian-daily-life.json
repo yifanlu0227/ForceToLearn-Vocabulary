@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-11-canadian-daily-life",
+  "title": "加拿大日常生活：购物退换货与省钱表达",
+  "publishedOn": "2026-12-11",
+  "entries": [
+    {
+      "id": "shopping-clearance-item",
+      "term": "clearance item",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "清仓商品；特价清货商品",
+      "explanationZh": "商店为了清理库存而降价出售的商品，可能数量有限，也可能适用不同的退换货条件。",
+      "examples": [{"en": "This clearance item is missing its original box.", "zh": "这件清仓商品没有原包装盒。", "scenarioZh": "购买前检查清仓商品状况"}],
+      "usageNotesZh": ["购买前查看价格标签和退换货说明；clearance 不自动等于 final sale。"],
+      "tags": ["shopping", "clearance", "prices", "returns"],
+      "wordAnalysis": {"textZh": "clearance 在零售语境中指清理库存；clearance item 就是为清货而降价的商品。"}
+    },
+    {
+      "id": "shopping-exchange-policy",
+      "term": "exchange policy",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "换货政策",
+      "explanationZh": "商店关于哪些商品可以换货、可在多长时间内办理以及需要哪些凭证的规则。",
+      "examples": [{"en": "Could you explain your exchange policy for sale items?", "zh": "你能说明一下特价商品的换货政策吗？", "scenarioZh": "结账前询问换货条件"}],
+      "usageNotesZh": ["exchange 通常指换成另一件商品；refund 指退回款项，具体处理以商店政策为准。"],
+      "tags": ["shopping", "returns", "exchanges", "policies"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-redeem-points",
+      "term": "redeem points",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "兑换积分；用积分抵扣",
+      "explanationZh": "把会员计划中积累的积分用于抵扣购物金额或换取奖励。",
+      "examples": [{"en": "I'd like to redeem points toward this purchase.", "zh": "我想用积分抵扣这次购物。", "scenarioZh": "在收银台使用会员积分"}],
+      "usageNotesZh": ["常见搭配：redeem points for rewards、redeem points at checkout；兑换门槛以计划规则为准。"],
+      "tags": ["shopping", "loyalty-programs", "points", "checkout"],
+      "wordAnalysis": {"textZh": "redeem 在积分语境中表示把积分换成实际价值，如折扣、商品或其他奖励。"}
+    },
+    {
+      "id": "shopping-collect-points",
+      "term": "collect points",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "积累积分；赚取会员积分",
+      "explanationZh": "购物或参加会员活动时把积分记入账户，之后可按规则兑换。",
+      "examples": [{"en": "You can collect points by scanning your loyalty card.", "zh": "扫描会员卡就可以积累积分。", "scenarioZh": "结账时使用会员账户"}],
+      "usageNotesZh": ["也常说 earn points；collect 强调积分逐渐累积，redeem points 则是使用积分。"],
+      "tags": ["shopping", "loyalty-programs", "points", "rewards"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-store-flyer",
+      "term": "store flyer",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "商店促销传单；商店广告单",
+      "explanationZh": "商店发布的纸质或电子促销单，列出本周折扣、优惠商品和活动期限。",
+      "examples": [{"en": "I checked the store flyer before making my grocery list.", "zh": "我列购物清单前看了商店促销传单。", "scenarioZh": "买菜前比较本周优惠"}],
+      "usageNotesZh": ["也可说 weekly flyer；电子版通常可在商店网站或应用中查看。"],
+      "tags": ["shopping", "flyers", "sales", "groceries"],
+      "wordAnalysis": {"textZh": "flyer 在这里不是“乘飞机的人”，而是用于宣传活动或优惠的单页传单。"}
+    },
+    {
+      "id": "shopping-weekly-special",
+      "term": "weekly special",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "每周特价；本周优惠商品",
+      "explanationZh": "商店在某一周内提供的特别价格或促销，通常有明确的开始和结束日期。",
+      "examples": [{"en": "Apples are part of this week's weekly specials.", "zh": "苹果是本周特价商品之一。", "scenarioZh": "查看超市每周促销"}],
+      "usageNotesZh": ["常用复数 weekly specials 指多项本周优惠；应留意会员限定、限购和有效日期。"],
+      "tags": ["shopping", "sales", "groceries", "weekly-deals"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-bulk-section",
+      "term": "bulk section",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "散装商品区",
+      "explanationZh": "商店里按顾客所需重量或数量出售坚果、谷物、糖果等散装食品的区域。",
+      "examples": [{"en": "The oats are in the bulk section near the back of the store.", "zh": "燕麦在商店后部附近的散装商品区。", "scenarioZh": "在超市寻找散装食品"}],
+      "usageNotesZh": ["散装商品通常按重量计价；装袋后要按商店要求填写商品代码或打印标签。"],
+      "tags": ["shopping", "groceries", "bulk-food", "store-sections"],
+      "wordAnalysis": {"textZh": "bulk 表示大批量或散装；bulk section 是集中出售散装商品的区域。"}
+    },
+    {
+      "id": "shopping-price-per-kilogram",
+      "term": "price per kilogram",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "每公斤价格",
+      "explanationZh": "商品按重量计价时，每一公斤对应的单价，常见于肉类、水果和散装食品标签。",
+      "examples": [{"en": "The price per kilogram is shown on the shelf label.", "zh": "货架标签上标有每公斤价格。", "scenarioZh": "比较不同包装的食品单价"}],
+      "usageNotesZh": ["也常写作 price/kg 或 $/kg；实际总价取决于商品重量。"],
+      "tags": ["shopping", "prices", "weight", "groceries"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-bag-fee",
+      "term": "bag fee",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "购物袋费用",
+      "explanationZh": "商店为结账时提供的纸袋、可重复使用袋或其他购物袋收取的费用。",
+      "examples": [{"en": "There is a small bag fee if you need a reusable bag.", "zh": "如果你需要一个可重复使用的购物袋，会收取一小笔袋费。", "scenarioZh": "结账时临时购买购物袋"}],
+      "usageNotesZh": ["常见表达：pay a bag fee、charge for bags；费用和袋子类型因商店及当地规则而异。"],
+      "tags": ["shopping", "bags", "fees", "checkout"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-deposit-refund",
+      "term": "deposit refund",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "押金退还；容器押金退款",
+      "explanationZh": "购买饮料等商品时先支付押金，按当地制度归还符合要求的空容器后取回的款项。",
+      "examples": [{"en": "The depot issued a deposit refund for the empty bottles.", "zh": "回收站为这些空瓶退还了押金。", "scenarioZh": "归还饮料容器领取押金"}],
+      "usageNotesZh": ["可退容器、退还金额和回收地点由各省或地区的制度决定。"],
+      "tags": ["shopping", "recycling", "deposits", "refunds"],
+      "wordAnalysis": {"textZh": "deposit 是预先支付的押金，refund 是退回的钱；deposit refund 就是押金退还。"}
+    },
+    {
+      "id": "shopping-substituted-item",
+      "term": "substituted item",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "替换商品；被替代配送的商品",
+      "explanationZh": "网上买菜或下单取货时，原商品缺货后由商店用相近商品替代提供的商品。",
+      "examples": [{"en": "The substituted item was a different size from the one I ordered.", "zh": "替换商品的尺寸和我订购的不一样。", "scenarioZh": "核对网上买菜订单"}],
+      "usageNotesZh": ["常见选项包括 allow substitutions 或 no substitutions；不满意时按平台政策申请处理。"],
+      "tags": ["shopping", "online-orders", "groceries", "substitutions"],
+      "wordAnalysis": {"textZh": "substitute 表示用一项替代另一项；substituted item 是因原商品不可用而换上的商品。"}
+    },
+    {
+      "id": "shopping-receipt-number",
+      "term": "receipt number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "收据编号；小票号码",
+      "explanationZh": "印在纸质或电子收据上的识别号码，客服查询交易、退货或保修时可能会要求提供。",
+      "examples": [{"en": "Please enter the receipt number on the return form.", "zh": "请在退货表格中填写收据编号。", "scenarioZh": "在线提交退货申请"}],
+      "usageNotesZh": ["receipt number 不一定等同于 order number 或 transaction number，应按表格提示查找。"],
+      "tags": ["shopping", "receipts", "returns", "forms"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-refund-method",
+      "term": "refund method",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "退款方式",
+      "explanationZh": "商店把退款退回给顾客的渠道，例如原付款卡、现金、礼品卡或商店额度。",
+      "examples": [{"en": "You can select the refund method when you submit the return.", "zh": "提交退货时可以选择退款方式。", "scenarioZh": "办理网购退货"}],
+      "usageNotesZh": ["可用的退款方式取决于原付款方式和商店政策，到账时间也可能不同。"],
+      "tags": ["shopping", "refunds", "returns", "payments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-cash-refund",
+      "term": "cash refund",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "现金退款",
+      "explanationZh": "商店以现金形式退还符合条件的购物款项。",
+      "examples": [{"en": "The cashier said a cash refund was not available for this return.", "zh": "收银员说这次退货不能以现金退款。", "scenarioZh": "在服务台询问退款方式"}],
+      "usageNotesZh": ["刷卡购买的商品通常按政策退回原付款方式，不一定能获得 cash refund。"],
+      "tags": ["shopping", "refunds", "cash", "returns"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-credit-card-refund",
+      "term": "credit card refund",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "信用卡退款",
+      "explanationZh": "商家把退货或取消交易的款项退回信用卡账户，通常需要一段处理时间才会显示。",
+      "examples": [{"en": "The credit card refund may take several business days to appear.", "zh": "信用卡退款可能需要几个工作日才会显示。", "scenarioZh": "确认退货款项到账时间"}],
+      "usageNotesZh": ["常见表达：refund the amount to the card、a refund will appear on your statement。"],
+      "tags": ["shopping", "refunds", "credit-cards", "returns"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-pickup-order",
+      "term": "pickup order",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "到店自取订单；取货订单",
+      "explanationZh": "在线下单后由商店备货、顾客到指定地点领取的订单。",
+      "examples": [{"en": "My pickup order is ready at the customer service desk.", "zh": "我的自取订单已经备好，可以到客服台领取。", "scenarioZh": "收到订单可取通知"}],
+      "usageNotesZh": ["pickup 作名词或定语通常写成一个词；动词短语 pick up 分开写，如 pick up an order。"],
+      "tags": ["shopping", "online-orders", "pickup", "stores"],
+      "wordAnalysis": {"textZh": "pickup 是名词或定语，如 pickup order；pick up 是动词短语，如 pick up the order。"}
+    },
+    {
+      "id": "shopping-return-counter",
+      "term": "return counter",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "退货柜台",
+      "explanationZh": "商店内专门办理退货、换货或相关客服事项的柜台。",
+      "examples": [{"en": "Take the unopened item to the return counter with your receipt.", "zh": "请带着收据把未开封的商品拿到退货柜台。", "scenarioZh": "到实体店办理退货"}],
+      "usageNotesZh": ["有些商店不设独立 return counter，而是在 customer service desk 办理。"],
+      "tags": ["shopping", "returns", "customer-service", "stores"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-price-scanner",
+      "term": "price scanner",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "价格扫描器；查价机",
+      "explanationZh": "顾客扫描商品条形码后查看当前系统价格的店内设备。",
+      "examples": [{"en": "I used the price scanner to check whether the mug was on sale.", "zh": "我用查价机确认这个杯子是否在打折。", "scenarioZh": "商品没有清楚标价时查询价格"}],
+      "usageNotesZh": ["如果扫描价格与货架标签不同，可拍下标签并向店员询问。"],
+      "tags": ["shopping", "prices", "barcodes", "stores"],
+      "wordAnalysis": {"textZh": "scan 是扫描，-er 表示设备；scanner 就是执行扫描的装置。"}
+    },
+    {
+      "id": "shopping-shelf-price",
+      "term": "shelf price",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "货架标价",
+      "explanationZh": "商品所在货架标签上显示的价格，可能同时列出普通价、会员价或单位价格。",
+      "examples": [{"en": "The checkout price was higher than the shelf price.", "zh": "结账价格比货架标价高。", "scenarioZh": "发现扫描价格与标签不一致"}],
+      "usageNotesZh": ["可说 the shelf price is $5；核对时应确认标签对应的商品规格和促销日期。"],
+      "tags": ["shopping", "prices", "shelves", "checkout"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-shopping-basket",
+      "term": "shopping basket",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "购物篮",
+      "explanationZh": "在商店内手提或拖行、用来装少量待购商品的篮子。",
+      "examples": [{"en": "I grabbed a shopping basket near the entrance.", "zh": "我在入口附近拿了一个购物篮。", "scenarioZh": "进入超市购买少量商品"}],
+      "usageNotesZh": ["shopping basket 通常比 shopping cart 小，适合商品不多时使用。"],
+      "tags": ["shopping", "stores", "baskets", "groceries"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-bulk-bin",
+      "term": "bulk bin",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "散装食品箱；散装商品容器",
+      "explanationZh": "散装商品区中存放坚果、谷物、糖果或其他按重量出售商品的大容器。",
+      "examples": [{"en": "Use the scoop provided for each bulk bin.", "zh": "请使用每个散装食品箱配备的勺子。", "scenarioZh": "在超市购买散装食品"}],
+      "usageNotesZh": ["为避免交叉污染，不要把取物勺放进其他 bulk bin，也不要把取出的商品倒回去。"],
+      "tags": ["shopping", "groceries", "bulk-food", "containers"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-weigh-produce",
+      "term": "weigh produce",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "给蔬果称重",
+      "explanationZh": "把按重量出售的水果或蔬菜放到秤上，确定重量并计算价格或打印标签。",
+      "examples": [{"en": "Do I need to weigh the produce before checkout?", "zh": "结账前需要先给这些蔬果称重吗？", "scenarioZh": "询问超市蔬果计价流程"}],
+      "usageNotesZh": ["有些商店由收银台称重，有些需要顾客在蔬果区自行称重并贴标签。"],
+      "tags": ["shopping", "groceries", "produce", "weight"],
+      "wordAnalysis": {"textZh": "weigh 是动词“称重”，weight 是名词“重量”；这里应说 weigh the produce。"}
+    },
+    {
+      "id": "shopping-produce-bag",
+      "term": "produce bag",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "蔬果袋",
+      "explanationZh": "在超市里装散装水果和蔬菜的小袋子，可以是薄塑料袋、纸袋或可重复使用的网袋。",
+      "examples": [{"en": "I brought reusable produce bags for the apples and onions.", "zh": "我带了可重复使用的蔬果袋来装苹果和洋葱。", "scenarioZh": "购买散装水果和蔬菜"}],
+      "usageNotesZh": ["produce 在这里统指新鲜水果和蔬菜；不要与结账后装全部商品的 shopping bag 混淆。"],
+      "tags": ["shopping", "groceries", "produce", "bags"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-aisle-number",
+      "term": "aisle number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "货架通道编号",
+      "explanationZh": "商店用来标识不同货架通道的号码，方便顾客和店员定位商品。",
+      "examples": [{"en": "The app shows the aisle number for each item on my list.", "zh": "应用会显示我清单上每件商品所在的货架通道编号。", "scenarioZh": "在大型超市快速寻找商品"}],
+      "usageNotesZh": ["常见表达：in aisle 5、on the end of aisle 5；不同门店的通道编号可能不同。"],
+      "tags": ["shopping", "stores", "aisles", "navigation"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "shopping-store-associate",
+      "term": "store associate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "商店员工；门店工作人员",
+      "explanationZh": "在商店内协助顾客、整理商品、补货或处理销售事务的员工。",
+      "examples": [{"en": "A store associate helped me find the correct size.", "zh": "一位商店员工帮我找到了合适的尺码。", "scenarioZh": "在服装店请店员协助"}],
+      "usageNotesZh": ["也可说 store employee 或 sales associate；associate 是零售业职位名称中的常见用词。"],
+      "tags": ["shopping", "stores", "customer-service", "staff"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
