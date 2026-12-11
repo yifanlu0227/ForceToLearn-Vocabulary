@@ -40,6 +40,7 @@ air filter
 air out
 airtight container
 aisle
+aisle number
 aisle seat
 al dente
 all ears
@@ -103,6 +104,7 @@ background check
 backorder
 backseat driver
 backsplash
+bag fee
 bag of milk
 baggage allowance
 baggage carousel
@@ -218,7 +220,9 @@ building management
 building manager
 building permit
 building superintendent
+bulk bin
 bulk bins
+bulk section
 bulky item
 bumper-to-bumper
 bunch
@@ -278,6 +282,7 @@ caseworker
 cash advance
 cash back
 cash deposit
+cash refund
 cashier
 cast
 casters
@@ -328,6 +333,7 @@ clean up a spill
 cleaning fee
 cleaning supplies
 clearance
+clearance item
 clearance rack
 clock in
 clock out
@@ -351,6 +357,7 @@ cold cuts
 cold snap
 collaborate
 collateral
+collect points
 collection day
 combo
 comforter
@@ -422,6 +429,7 @@ credit
 credit application
 credit card
 credit card hold
+credit card refund
 credit card statement
 credit check
 credit limit
@@ -518,6 +526,7 @@ department
 departure board
 dependency
 deposit
+deposit refund
 designated driver
 desk rejection
 detour
@@ -653,6 +662,7 @@ eviction notice
 evidence
 exact change
 exchange
+exchange policy
 exchange rate
 exclusion
 exercise mat
@@ -1310,6 +1320,7 @@ physical
 pick up
 pickup location
 pickup notice
+pickup order
 pickup window
 piece of cake
 pileup
@@ -1379,6 +1390,8 @@ price adjustment
 price check
 price drop
 price match
+price per kilogram
+price scanner
 price tag
 primary source
 principal
@@ -1390,6 +1403,7 @@ prix fixe
 probation period
 processing time
 produce
+produce bag
 produce section
 product of Canada
 program cancellation
@@ -1442,6 +1456,7 @@ rear-end
 rebate
 rebuttal
 receipt
+receipt number
 recess
 recipient
 recreation centre
@@ -1449,6 +1464,7 @@ recreation program
 recruiter
 recycling bin
 red tape
+redeem points
 reduce
 reduced fare
 reduced sodium
@@ -1460,6 +1476,7 @@ referral
 refill
 refrigerate
 refund
+refund method
 refund policy
 regional transit
 register
@@ -1528,6 +1545,7 @@ restoration time
 resubmit
 resume
 return address
+return counter
 return label
 return policy
 return the keys
@@ -1664,6 +1682,7 @@ shampoo
 shared accommodation
 shaving cream
 shelf
+shelf price
 shift
 shift schedule
 shift swap
@@ -1672,6 +1691,7 @@ shipping fee
 shipping label
 shoe size
 shoot someone a text
+shopping basket
 shopping cart
 short turn
 short-staffed
@@ -1814,8 +1834,10 @@ stop request
 stopping distance
 storage locker
 storage unit
+store associate
 store brand
 store credit
+store flyer
 storm drain
 straight leg
 streetcar
@@ -1838,6 +1860,7 @@ submission deadline
 submission portal
 submit
 subsidized housing
+substituted item
 substitution
 subtitles
 subtotal
@@ -2055,7 +2078,9 @@ weather forecast
 weather stripping
 weatherstripping
 weekend service
+weekly special
 weigh
+weigh produce
 weight room
 well done
 westbound
