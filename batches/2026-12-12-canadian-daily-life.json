@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-12-canadian-daily-life",
+  "title": "加拿大日常生活：大学课程、作业与学术支持",
+  "publishedOn": "2026-12-12",
+  "entries": [
+    {
+      "id": "academic-course-syllabus",
+      "term": "course syllabus",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课程大纲；课程教学计划",
+      "explanationZh": "教师在开课时提供的课程文件，通常列出学习目标、每周安排、作业、评分方式和课程规则。",
+      "examples": [{"en": "The due dates are listed in the course syllabus.", "zh": "所有截止日期都列在课程大纲里。", "scenarioZh": "开学后确认作业安排"}],
+      "usageNotesZh": ["常说 check、read 或 refer to the syllabus；课程安排如有更新，应以教师最新通知为准。"],
+      "tags": ["academic", "university", "courses", "planning"],
+      "wordAnalysis": {"textZh": "syllabus 的复数可用 syllabi 或 syllabuses；在课程语境中都表示多份课程大纲。"}
+    },
+    {
+      "id": "academic-lecture-notes",
+      "term": "lecture notes",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课堂笔记；讲义笔记",
+      "explanationZh": "学生听课时记录的内容，或教师为讲课上传的要点、幻灯片说明和补充材料。",
+      "examples": [{"en": "I reviewed my lecture notes before the quiz.", "zh": "小测前我复习了课堂笔记。", "scenarioZh": "准备课程小测"}],
+      "usageNotesZh": ["take lecture notes 指听课时做笔记；教师上传的材料也可称 lecture notes。"],
+      "tags": ["academic", "university", "lectures", "studying"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-reading-list",
+      "term": "reading list",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "阅读清单；课程书目",
+      "explanationZh": "课程要求或建议学生阅读的书籍、论文、章节和其他材料列表。",
+      "examples": [{"en": "The professor added two articles to the reading list.", "zh": "教授在阅读清单里增加了两篇文章。", "scenarioZh": "查看本周课程阅读材料"}],
+      "usageNotesZh": ["reading list 可同时包含 required 和 recommended readings，应留意每项标注。"],
+      "tags": ["academic", "university", "reading", "course-materials"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-required-reading",
+      "term": "required reading",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "必读材料；指定阅读",
+      "explanationZh": "教师要求学生在上课、讨论或考核前必须完成的书籍章节、论文或其他文本。",
+      "examples": [{"en": "This chapter is required reading for Monday's seminar.", "zh": "这一章是周一研讨课的必读材料。", "scenarioZh": "准备下周课堂讨论"}],
+      "usageNotesZh": ["required reading 常作不可数整体表达；具体多项材料可说 required readings。"],
+      "tags": ["academic", "university", "reading", "assignments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-recommended-reading",
+      "term": "recommended reading",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "推荐阅读；建议阅读材料",
+      "explanationZh": "教师建议学生阅读、用于加深理解但通常不属于强制要求的材料。",
+      "examples": [{"en": "The recommended reading gives more background on the topic.", "zh": "推荐阅读提供了更多这个主题的背景知识。", "scenarioZh": "拓展课程知识"}],
+      "usageNotesZh": ["recommended 不等于 required；是否纳入考核应查看课程说明或询问教师。"],
+      "tags": ["academic", "university", "reading", "course-materials"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-course-prerequisite",
+      "term": "course prerequisite",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课程先修要求；先修课程",
+      "explanationZh": "注册某门课程前必须已经完成的课程、具备的成绩或满足的其他学术条件。",
+      "examples": [{"en": "Calculus is a course prerequisite for this statistics class.", "zh": "微积分是这门统计课的先修课程。", "scenarioZh": "选课前查看课程要求"}],
+      "usageNotesZh": ["常说 meet、satisfy 或 waive a prerequisite；豁免是否可行由院系决定。"],
+      "tags": ["academic", "university", "registration", "requirements"],
+      "wordAnalysis": {"textZh": "pre- 表示“在前”，requisite 表示必要条件；prerequisite 就是事先必须满足的条件。"}
+    },
+    {
+      "id": "academic-corequisite",
+      "term": "corequisite",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "共同修读要求；同修课程",
+      "explanationZh": "必须与另一门课程同时修读，或需在此前已经完成的课程要求。",
+      "examples": [{"en": "The laboratory course is a corequisite for the lecture course.", "zh": "这门实验课是该讲授课程的同修课程。", "scenarioZh": "注册配套的讲授课和实验课"}],
+      "usageNotesZh": ["prerequisite 通常要求事先完成；corequisite 通常允许或要求同时修读。"],
+      "tags": ["academic", "university", "registration", "requirements"],
+      "wordAnalysis": {"textZh": "co- 表示“共同、一起”，corequisite 指需要与另一门课同时满足的课程要求。"}
+    },
+    {
+      "id": "academic-elective-course",
+      "term": "elective course",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "选修课",
+      "explanationZh": "学生可在项目允许的范围内自行选择、用来满足学位或兴趣学习需求的课程。",
+      "examples": [{"en": "I chose a film course as my elective course this term.", "zh": "这学期我选了一门电影课作为选修课。", "scenarioZh": "规划学期课程"}],
+      "usageNotesZh": ["elective 的可选范围可能受项目、年级或学分要求限制。"],
+      "tags": ["academic", "university", "courses", "degree-planning"],
+      "wordAnalysis": {"textZh": "elective 与 elect（选择）同属一个词族，指可由学生选择修读的课程。"}
+    },
+    {
+      "id": "academic-required-course",
+      "term": "required course",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "必修课",
+      "explanationZh": "完成某个专业、项目或学位必须修读并达到规定成绩的课程。",
+      "examples": [{"en": "This is a required course for all first-year students in the program.", "zh": "这是该项目所有一年级学生的必修课。", "scenarioZh": "查看培养方案要求"}],
+      "usageNotesZh": ["也常说 compulsory course 或 mandatory course；北美大学里 required course 很常见。"],
+      "tags": ["academic", "university", "courses", "degree-requirements"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-course-credit",
+      "term": "course credit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课程学分",
+      "explanationZh": "完成课程后计入学位要求的学术单位；不同学校和项目的学分计算方式可能不同。",
+      "examples": [{"en": "This seminar counts as one course credit toward my degree.", "zh": "这门研讨课可计作我学位要求中的一个课程学分。", "scenarioZh": "核对学位进度"}],
+      "usageNotesZh": ["常见搭配：earn credit、receive credit、count toward a degree；具体数值以学校系统为准。"],
+      "tags": ["academic", "university", "credits", "degree-requirements"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-full-course-load",
+      "term": "full course load",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "全额课程负担；满课时修课量",
+      "explanationZh": "学校认定为全日制或标准进度的一学期课程数量或学分量，具体标准由学校和项目规定。",
+      "examples": [{"en": "She is taking a full course load while working part-time.", "zh": "她一边兼职工作，一边修读满额课程。", "scenarioZh": "讨论本学期学习安排"}],
+      "usageNotesZh": ["take、carry 或 maintain a full course load 都很常见；不要自行假定固定课程门数。"],
+      "tags": ["academic", "university", "course-load", "student-status"],
+      "wordAnalysis": {"textZh": "load 在这里不是物品重量，而是需要承担的学习工作量；course load 指修课负担。"}
+    },
+    {
+      "id": "academic-part-time-student",
+      "term": "part-time student",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "非全日制学生；兼职修读学生",
+      "explanationZh": "修读课程量低于学校全日制标准的学生，学费、福利和资格可能适用不同规则。",
+      "examples": [{"en": "He registered as a part-time student this semester.", "zh": "他这学期以非全日制学生身份注册。", "scenarioZh": "调整学期修课量"}],
+      "usageNotesZh": ["part-time 作定语时通常带连字符；身份标准应以学校和相关机构定义为准。"],
+      "tags": ["academic", "university", "student-status", "registration"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-full-time-student",
+      "term": "full-time student",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "全日制学生",
+      "explanationZh": "达到学校规定的全日制修课量或注册条件的学生。",
+      "examples": [{"en": "You must remain a full-time student to keep this scholarship.", "zh": "你必须保持全日制学生身份才能保留这项奖学金。", "scenarioZh": "查看奖学金资格条件"}],
+      "usageNotesZh": ["full-time 作定语时通常带连字符；不同用途可能采用不同的全日制认定标准。"],
+      "tags": ["academic", "university", "student-status", "registration"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-course-enrolment",
+      "term": "course enrolment",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课程注册；选课登记",
+      "explanationZh": "学生正式加入课程名单的过程或课程当前注册人数。",
+      "examples": [{"en": "Course enrolment opens for graduate students on Monday.", "zh": "研究生课程注册将在周一开放。", "scenarioZh": "查看选课开放时间"}],
+      "usageNotesZh": ["加拿大英语常写 enrolment；美国英语常写 enrollment，两者含义相同。"],
+      "tags": ["academic", "university", "registration", "courses"],
+      "wordAnalysis": {"textZh": "enrolment 是 enrol 的名词形式；加拿大常用单写 l 的 enrolment，美国常见 enrollment。"}
+    },
+    {
+      "id": "academic-waitlist-position",
+      "term": "waitlist position",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "候补名单顺位；候补位置",
+      "explanationZh": "课程已满时，学生在候补名单中的当前排序位置。",
+      "examples": [{"en": "My waitlist position moved from twelve to five.", "zh": "我的候补顺位从第十二升到了第五。", "scenarioZh": "等待满员课程腾出名额"}],
+      "usageNotesZh": ["常说 move up the waitlist；排位靠前不一定保证最终能够加入课程。"],
+      "tags": ["academic", "university", "waitlists", "registration"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-tutorial-section",
+      "term": "tutorial section",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "辅导课小组；习题课分组",
+      "explanationZh": "大课之外安排的小班辅导或讨论时段，学生通常需要注册其中一个具体分组。",
+      "examples": [{"en": "I switched to a tutorial section that fits my schedule.", "zh": "我换到了一个更符合我时间安排的辅导课分组。", "scenarioZh": "调整课程小班时间"}],
+      "usageNotesZh": ["不同 section 可能由不同助教带领，但课程要求通常相同；变更前应查看空位。"],
+      "tags": ["academic", "university", "tutorials", "schedules"],
+      "wordAnalysis": {"textZh": "tutorial 与 tutor（辅导者）同属一个词族，在大学里常指辅导课或讨论课。"}
+    },
+    {
+      "id": "academic-lab-section",
+      "term": "lab section",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "实验课分组；实验班次",
+      "explanationZh": "课程中按时间和人数划分的实验课班次，学生通常只能参加自己注册的分组。",
+      "examples": [{"en": "The Tuesday lab section is already full.", "zh": "周二的实验课分组已经满员了。", "scenarioZh": "选择实验课时段"}],
+      "usageNotesZh": ["lab 是 laboratory 的常用简称；section 在这里指同一课程的具体班次。"],
+      "tags": ["academic", "university", "labs", "schedules"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-course-instructor",
+      "term": "course instructor",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课程教师；任课教师",
+      "explanationZh": "负责教授和管理某门课程的人，可能是教授、讲师或其他获授权的教师。",
+      "examples": [{"en": "Email the course instructor if you have questions about the assignment.", "zh": "如果对作业有疑问，请给任课教师发邮件。", "scenarioZh": "咨询课程作业要求"}],
+      "usageNotesZh": ["course instructor 强调负责该课程的人；不必假定对方的具体职称。"],
+      "tags": ["academic", "university", "instructors", "courses"],
+      "wordAnalysis": {"textZh": "instructor 与 instruct（教授、指导）同属一个词族，指负责教学或指导的人。"}
+    },
+    {
+      "id": "academic-assignment-deadline",
+      "term": "assignment deadline",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "作业截止时间",
+      "explanationZh": "课程作业必须提交的最后日期和时间，可能精确到具体时区和分钟。",
+      "examples": [{"en": "The assignment deadline is Friday at 11:59 p.m.", "zh": "作业截止时间是周五晚上十一点五十九分。", "scenarioZh": "确认线上作业提交时间"}],
+      "usageNotesZh": ["常说 meet、miss 或 extend a deadline；应同时确认日期、时区和提交平台。"],
+      "tags": ["academic", "university", "assignments", "deadlines"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-extension-request",
+      "term": "extension request",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "延期申请；延长截止期的请求",
+      "explanationZh": "学生因健康、家庭或其他合理情况，请求把作业或项目截止时间延后的申请。",
+      "examples": [{"en": "I submitted an extension request before the assignment deadline.", "zh": "我在作业截止前提交了延期申请。", "scenarioZh": "因突发情况申请延迟交作业"}],
+      "usageNotesZh": ["常见表达：request an extension、ask for an extension；应按课程规定尽早联系教师。"],
+      "tags": ["academic", "university", "assignments", "deadlines"],
+      "wordAnalysis": {"textZh": "extension 与 extend（延长）同属一个词族；request an extension 就是申请延长期限。"}
+    },
+    {
+      "id": "academic-late-submission",
+      "term": "late submission",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "逾期提交；迟交的作业",
+      "explanationZh": "在规定截止时间之后交付作业、报告或其他课程材料。",
+      "examples": [{"en": "A late submission may receive a grade penalty.", "zh": "逾期提交可能会被扣分。", "scenarioZh": "查看课程迟交规则"}],
+      "usageNotesZh": ["late-submission policy 指迟交政策；是否接受及如何扣分以课程规则为准。"],
+      "tags": ["academic", "university", "assignments", "deadlines"],
+      "wordAnalysis": {"textZh": "submission 与 submit（提交）同属一个词族，既可指提交行为，也可指交上去的作品。"}
+    },
+    {
+      "id": "academic-grading-rubric",
+      "term": "grading rubric",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "评分量表；评分细则表",
+      "explanationZh": "把作业要求拆成若干评价标准，并说明各标准等级或分值的评分工具。",
+      "examples": [{"en": "Read the grading rubric before starting the presentation.", "zh": "开始准备展示前先阅读评分量表。", "scenarioZh": "按评分标准规划作业内容"}],
+      "usageNotesZh": ["rubric 常列出 criteria 和 performance levels；它比只给总分比例更具体。"],
+      "tags": ["academic", "university", "grading", "assignments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-participation-grade",
+      "term": "participation grade",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课堂参与成绩",
+      "explanationZh": "根据出席、讨论、课堂活动或其他参与表现计入课程总评的成绩部分。",
+      "examples": [{"en": "Class discussion counts toward the participation grade.", "zh": "课堂讨论会计入参与成绩。", "scenarioZh": "了解课程评分组成"}],
+      "usageNotesZh": ["participation 的具体认定方式应查看课程大纲，不一定只看发言次数。"],
+      "tags": ["academic", "university", "grading", "participation"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-final-grade",
+      "term": "final grade",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "课程最终成绩；期末总评",
+      "explanationZh": "综合作业、考试、项目和参与等各项评分后得到的课程最终结果。",
+      "examples": [{"en": "My final grade appeared in the student system this morning.", "zh": "我的课程最终成绩今天早上显示在学生系统里了。", "scenarioZh": "学期结束后查询成绩"}],
+      "usageNotesZh": ["final grade 指整门课程的最终总评，不一定等同于 final exam grade。"],
+      "tags": ["academic", "university", "grading", "student-records"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "academic-unofficial-transcript",
+      "term": "unofficial transcript",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "非正式成绩单",
+      "explanationZh": "学生可自行下载或查看、但通常没有学校正式认证标记的成绩记录副本。",
+      "examples": [{"en": "I downloaded an unofficial transcript for my scholarship application.", "zh": "我下载了一份非正式成绩单用于奖学金申请。", "scenarioZh": "准备不要求正式成绩单的申请材料"}],
+      "usageNotesZh": ["若申请方要求 official transcript，不能自行用 unofficial transcript 替代。"],
+      "tags": ["academic", "university", "transcripts", "student-records"],
+      "wordAnalysis": {"textZh": "un- 表示否定；unofficial transcript 是未经正式认证的成绩单副本。"}
+    }
+  ]
+}
