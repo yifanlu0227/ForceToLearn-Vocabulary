@@ -80,6 +80,7 @@ artificial flavour
 as needed
 assigned seating
 assignment
+assignment deadline
 ATM
 attendance
 attendance policy
@@ -398,6 +399,7 @@ cool down
 cooling centre
 copy edit
 core
+corequisite
 corkage fee
 corresponding author
 cortisone cream
@@ -410,11 +412,16 @@ cough drop
 cough syrup
 counter service
 coupon
+course credit
+course enrolment
+course instructor
 course load
 course outline
+course prerequisite
 course registration
 course reserve
 course section
+course syllabus
 cover a shift
 cover charge
 cover letter
@@ -617,6 +624,7 @@ eggplant
 eh
 EI premium
 elective
+elective course
 electrical outlet
 elementary school
 elevator access
@@ -678,6 +686,7 @@ express lane
 extended warranty
 extension
 extension cord
+extension request
 exterminator
 extra blanket
 extreme cold warning
@@ -710,6 +719,7 @@ file a claim
 fill up
 final boarding call
 final exam
+final grade
 final sale
 findings
 fire alarm
@@ -770,9 +780,11 @@ front desk
 front row
 frostbite
 frozen pipe
+full course load
 full text
 full-time
 full-time position
+full-time student
 fully booked
 funding
 furnace
@@ -816,6 +828,7 @@ grab a bite
 grace period
 grade
 grade appeal
+grading rubric
 graduate student
 graffiti
 grant
@@ -976,6 +989,7 @@ kindergarten
 knead
 lab
 lab meeting
+lab section
 ladle
 landlord
 lane swim
@@ -987,6 +1001,7 @@ late fee
 late payment
 late payment fee
 late slip
+late submission
 laundry card
 laundry detergent
 laundry pods
@@ -1001,6 +1016,7 @@ lease renewal
 leave of absence
 leave request
 lecture
+lecture notes
 leftovers
 leisure swim
 let it rest
@@ -1269,8 +1285,10 @@ parking spot
 parking ticket
 part-time
 part-time position
+part-time student
 partial payment
 participant recruitment
+participation grade
 party of
 party room
 pass/fail
@@ -1449,6 +1467,7 @@ random screening
 rash
 raw meat
 razor
+reading list
 reading week
 real-time arrival
 rear defroster
@@ -1459,6 +1478,7 @@ receipt
 receipt number
 recess
 recipient
+recommended reading
 recreation centre
 recreation program
 recruiter
@@ -1525,6 +1545,8 @@ report an outage
 report card
 reproducibility
 request time off
+required course
+required reading
 requisition
 reschedule
 research
@@ -1996,6 +2018,7 @@ tuition
 Tupperware
 turn signal
 tutorial
+tutorial section
 twist tie
 two-four
 Tylenol
@@ -2009,6 +2032,7 @@ unit number
 unit price
 unlimited data
 unmute
+unofficial transcript
 unopened
 unpaid leave
 unsweetened
@@ -2046,6 +2070,7 @@ volunteer orientation
 volunteer shift
 waist size
 waitlist
+waitlist position
 waitlisted
 waive
 waiver form
