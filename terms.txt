@@ -28,6 +28,7 @@ activation fee
 actual cash value
 actual reading
 add a course
+add a payee
 add-on coverage
 admission
 Advil
@@ -82,6 +83,7 @@ assigned seating
 assignment
 assignment deadline
 ATM
+ATM fee
 attendance
 attendance policy
 audio description
@@ -90,6 +92,7 @@ author contribution
 author guidelines
 authorized user
 authorship
+auto-deposit
 auto-load
 Autodeposit
 automatic gratuity
@@ -202,10 +205,12 @@ bottle brush
 bottle deposit
 bottle return
 bottomless
+bounced cheque
 bowling
 box office
 box spring
 braking distance
+branch number
 break time
 bring your own
 broil
@@ -260,6 +265,7 @@ calories
 camera-ready
 campus
 campus card
+cancel a transfer
 cancellation policy
 cancelled
 candidate
@@ -284,6 +290,8 @@ cash advance
 cash back
 cash deposit
 cash refund
+cash withdrawal
+cashback at checkout
 cashier
 cast
 casters
@@ -310,6 +318,7 @@ checkout
 checkout divider
 checkout lane
 cheque deposit
+cheque hold
 chequing account
 childproof cap
 chills
@@ -533,7 +542,9 @@ department
 departure board
 dependency
 deposit
+deposit limit
 deposit refund
+deposit slip
 designated driver
 desk rejection
 detour
@@ -1105,6 +1116,7 @@ member price
 membership pass
 menu item
 merchant dispute
+merchant name
 merge
 meter reading
 methodology
@@ -1114,6 +1126,7 @@ midterm
 mildew
 milestone
 mince
+minimum balance
 minimum payment
 minimum purchase
 minor
@@ -1125,6 +1138,7 @@ missed payment
 mittens
 mixing bowl
 mobile banking
+mobile cheque deposit
 mobile deposit
 mobile plan
 mobile wallet
@@ -1133,6 +1147,7 @@ money order
 month-to-month
 monthly fee
 monthly pass
+monthly statement
 mop
 mortgage pre-approval
 mould
@@ -1230,6 +1245,7 @@ original payment method
 ottoman
 out of office
 out of stock
+out-of-network ATM
 out-of-pocket
 out-of-pocket expense
 outage map
@@ -1308,6 +1324,7 @@ payment due date
 payroll
 payroll deduction
 payroll department
+payroll deposit
 peak hours
 peak period
 peeler
@@ -1321,6 +1338,7 @@ percent daily value
 performance review
 permanent position
 permission form
+personal cheque
 personal day
 personal item
 personal loan
@@ -1379,6 +1397,7 @@ postage
 postal code
 posted transaction
 poster
+posting date
 postpaid plan
 pot lights
 pothole
@@ -1669,6 +1688,7 @@ second interview
 secondary school
 secondary source
 security checkpoint
+security code
 security deposit
 security question
 security screening
@@ -1833,6 +1853,7 @@ start a tab
 start date
 statement balance
 statement date
+statement period
 static electricity
 station attendant
 station entrance
@@ -1887,6 +1908,7 @@ substitution
 subtitles
 subtotal
 subway platform
+sufficient funds
 sugars
 sump pump
 sunny side up
@@ -1919,6 +1941,7 @@ take over
 takeout
 takeout container
 tap
+tap limit
 tap off
 tap on
 tap water
@@ -1994,12 +2017,14 @@ train car
 trans fat
 transaction
 transaction alert
+transaction date
 transaction history
 transcript
 transfer
 transfer credit
 transfer limit
 transfer point
+transfer recipient
 transfer window
 transferable skills
 transit number
