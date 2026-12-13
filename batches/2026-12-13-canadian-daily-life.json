@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-13-canadian-daily-life",
+  "title": "加拿大日常生活：银行账户、银行卡与日常交易",
+  "publishedOn": "2026-12-13",
+  "entries": [
+    {
+      "id": "banking-branch-number",
+      "term": "branch number",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "银行分行号码",
+      "explanationZh": "用于识别账户所属银行网点的编号，在加拿大银行资料中通常与 transit number 指同一项。",
+      "examples": [{"en": "The branch number is printed on my void cheque.", "zh": "我的空白作废支票上印有分行号码。", "scenarioZh": "填写工资直接存款资料"}],
+      "usageNotesZh": ["加拿大表格可能写 branch number 或 transit number；不要与 institution number 混淆。"],
+      "tags": ["banking", "accounts", "direct-deposit", "forms"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-payroll-deposit",
+      "term": "payroll deposit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "工资入账；薪资存款",
+      "explanationZh": "雇主通过工资系统直接存入员工银行账户的薪资款项。",
+      "examples": [{"en": "My payroll deposit usually appears on Friday morning.", "zh": "我的工资通常在周五早上入账。", "scenarioZh": "查看发薪日银行账户"}],
+      "usageNotesZh": ["银行流水中的描述可能包含 payroll、pay 或雇主名称；实际到账时间由发薪安排和银行处理决定。"],
+      "tags": ["banking", "payroll", "deposits", "work"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-add-a-payee",
+      "term": "add a payee",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "添加收款机构；新增账单收款方",
+      "explanationZh": "在网上银行中把水电、信用卡或其他账单机构加入可付款列表。",
+      "examples": [{"en": "I need to add the utility company as a payee before paying the bill.", "zh": "交账单前，我需要把公用事业公司添加为收款机构。", "scenarioZh": "首次通过网上银行缴费"}],
+      "usageNotesZh": ["添加时通常需要准确选择机构并输入客户账号；payee 是收款方，payer 是付款方。"],
+      "tags": ["banking", "bill-payments", "online-banking", "payees"],
+      "wordAnalysis": {"textZh": "payee 是接受付款的一方；与表示付款人的 payer 对比记忆。"}
+    },
+    {
+      "id": "banking-monthly-statement",
+      "term": "monthly statement",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "月度账单；每月账户结单",
+      "explanationZh": "银行或信用卡机构按月提供的账户记录，汇总该期间的交易、余额、费用和其他信息。",
+      "examples": [{"en": "I downloaded the monthly statement from online banking.", "zh": "我从网上银行下载了月度账单。", "scenarioZh": "整理每月财务记录"}],
+      "usageNotesZh": ["bank statement 和 credit card statement 都可能按月生成；查看时应确认账户及结单月份。"],
+      "tags": ["banking", "statements", "accounts", "records"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-statement-period",
+      "term": "statement period",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "账单周期；结单涵盖期间",
+      "explanationZh": "一份银行或信用卡账单所涵盖的起止日期范围。",
+      "examples": [{"en": "The statement period runs from November 5 to December 4.", "zh": "这份账单的周期是十一月五日至十二月四日。", "scenarioZh": "核对交易是否属于本期账单"}],
+      "usageNotesZh": ["statement period 不一定与自然月相同；应查看账单首页的具体起止日期。"],
+      "tags": ["banking", "statements", "dates", "credit-cards"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-transaction-date",
+      "term": "transaction date",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "交易日期",
+      "explanationZh": "付款、取现、转账或其他交易实际发生的日期。",
+      "examples": [{"en": "The transaction date was two days before the posting date.", "zh": "交易日期比入账日期早两天。", "scenarioZh": "核对信用卡消费记录"}],
+      "usageNotesZh": ["transaction date 和 posting date 可能不同，尤其是周末、节假日或商户延迟提交时。"],
+      "tags": ["banking", "transactions", "dates", "statements"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-posting-date",
+      "term": "posting date",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "入账日期；记账日期",
+      "explanationZh": "银行正式把一笔交易记入账户记录的日期，可能晚于实际消费或付款日期。",
+      "examples": [{"en": "Check the posting date when matching the charge to your receipt.", "zh": "把这笔扣款与收据核对时，请查看入账日期。", "scenarioZh": "核对银行卡账单"}],
+      "usageNotesZh": ["posted 表示交易已正式记账；仍在处理中的交易通常标为 pending。"],
+      "tags": ["banking", "transactions", "dates", "statements"],
+      "wordAnalysis": {"textZh": "post 在银行语境中可指正式记入账户；posting date 就是完成记账的日期。"}
+    },
+    {
+      "id": "banking-cash-withdrawal",
+      "term": "cash withdrawal",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "现金取款；提取现金",
+      "explanationZh": "从银行账户通过自动柜员机或柜台取出现金的交易。",
+      "examples": [{"en": "The cash withdrawal appears on my account history.", "zh": "这笔现金取款显示在我的账户记录中。", "scenarioZh": "查看自动柜员机取款记录"}],
+      "usageNotesZh": ["常见搭配：make a withdrawal、withdraw cash；应留意每日限额和可能的柜员机费用。"],
+      "tags": ["banking", "cash", "withdrawals", "atm"],
+      "wordAnalysis": {"textZh": "withdraw 是动词“取出”，过去式 withdrew、过去分词 withdrawn；withdrawal 是名词“取款”。"}
+    },
+    {
+      "id": "banking-deposit-slip",
+      "term": "deposit slip",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "存款单；存款凭条",
+      "explanationZh": "在银行柜台办理现金或支票存款时，用来填写账户、金额和存款明细的表单。",
+      "examples": [{"en": "I filled out a deposit slip before going to the teller.", "zh": "去柜台前，我填好了一张存款单。", "scenarioZh": "在银行网点办理存款"}],
+      "usageNotesZh": ["部分银行和交易已不需要纸质 deposit slip，具体流程以网点或设备提示为准。"],
+      "tags": ["banking", "deposits", "forms", "branches"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-personal-cheque",
+      "term": "personal cheque",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "个人支票",
+      "explanationZh": "由个人从自己的银行账户开出的支票，用于向指定收款人支付款项。",
+      "examples": [{"en": "The landlord accepts a personal cheque for the key deposit.", "zh": "房东接受用个人支票支付钥匙押金。", "scenarioZh": "使用支票支付一笔款项"}],
+      "usageNotesZh": ["加拿大通常拼作 cheque；填写时要核对日期、收款人、数字金额、文字金额和签名。"],
+      "tags": ["banking", "cheques", "payments", "accounts"],
+      "wordAnalysis": {"textZh": "加拿大英语通常写 cheque；美国英语常写 check，在银行语境中含义相同。"}
+    },
+    {
+      "id": "banking-minimum-balance",
+      "term": "minimum balance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "最低余额",
+      "explanationZh": "账户需要保持的最低金额，可能与免除月费、获得某项服务或满足账户条件有关。",
+      "examples": [{"en": "This account waives the monthly fee if I keep the minimum balance.", "zh": "如果我保持最低余额，这个账户会免除月费。", "scenarioZh": "比较银行账户收费条件"}],
+      "usageNotesZh": ["应确认银行按每日、月内最低值还是其他方式计算；具体金额以账户条款为准。"],
+      "tags": ["banking", "accounts", "balances", "fees"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-security-code",
+      "term": "security code",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "银行卡安全码",
+      "explanationZh": "印在信用卡或借记卡上的短数字代码，网上或电话支付时可能用于验证持卡人拥有实体卡。",
+      "examples": [{"en": "The checkout page asks for the card's security code.", "zh": "结账页面要求填写银行卡安全码。", "scenarioZh": "进行网上银行卡付款"}],
+      "usageNotesZh": ["也可能标为 CVV、CVC 或 verification code；不要通过不可信渠道透露。"],
+      "tags": ["banking", "cards", "online-payments", "security"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-tap-limit",
+      "term": "tap limit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "感应支付限额；轻触支付上限",
+      "explanationZh": "使用银行卡或手机轻触终端付款时，单笔或累计交易可能适用的金额限制。",
+      "examples": [{"en": "The purchase was over the tap limit, so I inserted my card.", "zh": "这笔消费超过了感应支付限额，所以我插卡付款。", "scenarioZh": "商店刷卡终端要求改用插卡"}],
+      "usageNotesZh": ["tap limit 可能因卡片、银行、商户和终端而异；超过限额不一定表示交易被拒绝。"],
+      "tags": ["banking", "cards", "contactless-payments", "limits"],
+      "wordAnalysis": {"textZh": "tap 在这里指把卡或设备轻触支付终端；tap limit 是这种支付方式的限额。"}
+    },
+    {
+      "id": "banking-merchant-name",
+      "term": "merchant name",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "商户名称；账单商家名称",
+      "explanationZh": "银行或信用卡交易记录中显示的收款商户名称，有时与店铺招牌名称不同。",
+      "examples": [{"en": "I searched the merchant name because I did not recognize the charge.", "zh": "因为不认识这笔扣款，我查询了账单上的商户名称。", "scenarioZh": "核对陌生银行卡交易"}],
+      "usageNotesZh": ["merchant name 可能显示母公司、支付处理方或缩写；无法确认时应使用银行官方渠道查询。"],
+      "tags": ["banking", "transactions", "merchants", "statements"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-auto-deposit",
+      "term": "auto-deposit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "自动存入；电子转账自动入账功能",
+      "explanationZh": "启用后，符合条件的电子转账可直接存入指定账户，不必逐笔回答安全问题。",
+      "examples": [{"en": "I enabled auto-deposit for transfers sent to my email address.", "zh": "我为发送到自己邮箱的转账启用了自动存入。", "scenarioZh": "设置电子转账收款方式"}],
+      "usageNotesZh": ["启用前应核对绑定的邮箱或手机号及存入账户；银行界面也可能写 Autodeposit。"],
+      "tags": ["banking", "e-transfers", "deposits", "online-banking"],
+      "wordAnalysis": {"textZh": "auto- 表示自动，deposit 表示存入；auto-deposit 就是收到转账后自动入账。"}
+    },
+    {
+      "id": "banking-transfer-recipient",
+      "term": "transfer recipient",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "转账收款人",
+      "explanationZh": "通过电子转账或账户转账接收款项的个人或机构。",
+      "examples": [{"en": "Double-check the transfer recipient before sending the money.", "zh": "汇款前请再次核对转账收款人。", "scenarioZh": "确认电子转账信息"}],
+      "usageNotesZh": ["recipient 是接收方；填写时应核对姓名、邮箱、手机号或账户资料。"],
+      "tags": ["banking", "transfers", "recipients", "payments"],
+      "wordAnalysis": {"textZh": "recipient 与 receive（接收）同属一个词族，指收到某物或款项的人。"}
+    },
+    {
+      "id": "banking-cancel-a-transfer",
+      "term": "cancel a transfer",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "取消转账",
+      "explanationZh": "在转账尚未完成且系统允许时，撤销已经发出的转账指令。",
+      "examples": [{"en": "I cancelled the transfer after noticing the wrong email address.", "zh": "发现邮箱地址错误后，我取消了转账。", "scenarioZh": "处理尚未领取的错误转账"}],
+      "usageNotesZh": ["已自动存入、已被领取或已完成的转账通常不能直接取消；以银行状态和规则为准。"],
+      "tags": ["banking", "transfers", "cancellations", "online-banking"],
+      "wordAnalysis": {"textZh": "cancel 的过去式和过去分词可写 cancelled（加拿大常见）或 canceled（美国常见）。"}
+    },
+    {
+      "id": "banking-atm-fee",
+      "term": "ATM fee",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "自动柜员机手续费",
+      "explanationZh": "使用自动柜员机取款或办理某些交易时，由账户银行或机器运营方收取的费用。",
+      "examples": [{"en": "This ATM charges a fee for withdrawals from another bank.", "zh": "这台自动柜员机对其他银行账户的取款收取手续费。", "scenarioZh": "在非本行柜员机取现"}],
+      "usageNotesZh": ["取款前屏幕通常会显示运营方费用；账户银行也可能另收费用。"],
+      "tags": ["banking", "atm", "fees", "cash"],
+      "wordAnalysis": {"textZh": "ATM 是 automated teller machine 的缩写，即自动柜员机。"}
+    },
+    {
+      "id": "banking-out-of-network-atm",
+      "term": "out-of-network ATM",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "非本行网络自动柜员机",
+      "explanationZh": "不属于账户银行或其合作网络的自动柜员机，使用时可能产生额外费用。",
+      "examples": [{"en": "I used an out-of-network ATM because there was no bank branch nearby.", "zh": "附近没有银行网点，所以我使用了一台非本行网络的自动柜员机。", "scenarioZh": "外出时临时提取现金"}],
+      "usageNotesZh": ["out-of-network 作定语时通常带连字符；费用和可用功能应以屏幕提示及账户条款为准。"],
+      "tags": ["banking", "atm", "fees", "cash"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-cashback-at-checkout",
+      "term": "cashback at checkout",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "结账时随购物取现",
+      "explanationZh": "在支持该服务的商店使用借记卡付款时，把额外现金金额加入交易并由收银员交付现金。",
+      "examples": [{"en": "Can I get twenty dollars cashback at checkout?", "zh": "我结账时可以额外取二十加元现金吗？", "scenarioZh": "在超市使用借记卡付款并取现"}],
+      "usageNotesZh": ["不是所有商店或付款方式都支持；cashback 也可指返现奖励，需按语境区分。"],
+      "tags": ["banking", "cash", "debit-cards", "checkout"],
+      "wordAnalysis": {"textZh": "cashback 在这里指付款时同时取得现金；在其他语境也可能指消费返现。"}
+    },
+    {
+      "id": "banking-mobile-cheque-deposit",
+      "term": "mobile cheque deposit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "手机支票存款；移动端支票入账",
+      "explanationZh": "通过银行手机应用拍摄支票正反面并提交，把支票金额存入账户的功能。",
+      "examples": [{"en": "I used mobile cheque deposit instead of visiting a branch.", "zh": "我使用手机支票存款，没有去银行网点。", "scenarioZh": "通过银行应用存入支票"}],
+      "usageNotesZh": ["提交前后应按应用提示签署、拍摄和保管支票，并确认存款状态。"],
+      "tags": ["banking", "cheques", "mobile-banking", "deposits"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-cheque-hold",
+      "term": "cheque hold",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "支票资金冻结期；支票待解冻",
+      "explanationZh": "支票存入后，银行在资金完全可用前暂时限制提取部分或全部金额的安排。",
+      "examples": [{"en": "The banking app shows a five-day cheque hold.", "zh": "银行应用显示这张支票有五天冻结期。", "scenarioZh": "查看支票存款何时可用"}],
+      "usageNotesZh": ["hold 的长度和立即可用金额取决于账户、支票及银行政策；应查看具体释放日期。"],
+      "tags": ["banking", "cheques", "deposits", "holds"],
+      "wordAnalysis": {"textZh": "hold 在这里指暂时扣住、限制使用；cheque hold 是支票资金尚未完全可用的期间。"}
+    },
+    {
+      "id": "banking-deposit-limit",
+      "term": "deposit limit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "存款限额",
+      "explanationZh": "某种存款方式在单笔、每日或特定期间内允许提交的最高金额或数量。",
+      "examples": [{"en": "The app shows my daily mobile deposit limit.", "zh": "应用显示了我的手机存款每日限额。", "scenarioZh": "准备通过手机存入较大金额支票"}],
+      "usageNotesZh": ["应确认限额适用于现金、支票、自动柜员机还是手机存款，以及计算周期。"],
+      "tags": ["banking", "deposits", "limits", "mobile-banking"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "banking-sufficient-funds",
+      "term": "sufficient funds",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "足够资金；余额充足",
+      "explanationZh": "账户中的可用金额足以完成付款、支票兑付或转账的状态。",
+      "examples": [{"en": "Make sure the account has sufficient funds before the payment date.", "zh": "请确保账户在付款日前有足够资金。", "scenarioZh": "准备自动扣款"}],
+      "usageNotesZh": ["常见表达：have sufficient funds；相反表达是 insufficient funds。"],
+      "tags": ["banking", "balances", "payments", "accounts"],
+      "wordAnalysis": {"textZh": "sufficient 表示足够的；sufficient funds 就是足以完成交易的资金。"}
+    },
+    {
+      "id": "banking-bounced-cheque",
+      "term": "bounced cheque",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "退票支票；未能兑付的支票",
+      "explanationZh": "因账户资金不足、账户问题或其他原因未能由银行完成付款并被退回的支票。",
+      "examples": [{"en": "The landlord contacted me about a bounced cheque.", "zh": "房东联系我，说有一张支票被退票了。", "scenarioZh": "处理未能兑付的租金支票"}],
+      "usageNotesZh": ["也可说 returned cheque；可能产生费用，应联系银行确认具体退票原因。"],
+      "tags": ["banking", "cheques", "payments", "fees"],
+      "wordAnalysis": {"textZh": "可想成支票没有成功付款，反而被银行“弹回”给付款方：bounced cheque 即退票支票。"}
+    }
+  ]
+}
