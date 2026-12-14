@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-transit-navigation-and-fares",
+  "title": "加拿大公共交通：班次、车费与无障碍出行",
+  "publishedOn": "2026-12-14",
+  "entries": [
+    {
+      "id": "public-transit-delay",
+      "term": "transit delay",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "公共交通延误",
+      "explanationZh": "公交、地铁、轻轨或通勤列车没有按原定时间运行时，都可以说 transit delay。出门前查看通知，能判断是否需要改走其他路线。",
+      "examples": [{"en": "A transit delay may add twenty minutes to my commute this morning.", "zh": "今天早上的公共交通延误可能会让我的通勤多花二十分钟。", "scenarioZh": "上班前查看交通通知"}],
+      "usageNotesZh": ["常见搭配：expect transit delays（预计公共交通会延误）、due to a transit delay（由于交通延误）。"],
+      "tags": ["public-transit", "delays", "commuting"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "missed-connection",
+      "term": "missed connection",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "没赶上的转乘班次",
+      "explanationZh": "前一班车晚点，导致没赶上下一班公交、地铁或火车时，可以用 missed connection。它强调的是转乘衔接失败，不只是单纯错过一辆车。",
+      "examples": [{"en": "The late bus caused a missed connection at the station.", "zh": "公交车晚点，导致我在车站没赶上转乘班次。", "scenarioZh": "向客服说明行程被延误"}],
+      "usageNotesZh": ["常见表达：miss a connection（没赶上转乘班次）；connection 在这里指衔接的下一段交通。"],
+      "tags": ["public-transit", "transfers", "delays"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "next-departure",
+      "term": "next departure",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "下一班出发的车次",
+      "explanationZh": "在站牌、电子屏或行程规划工具上，next departure 指接下来最早离站的公交、地铁或火车班次。",
+      "examples": [{"en": "The next departure for downtown is at 8:15.", "zh": "下一班开往市中心的车在八点十五分出发。", "scenarioZh": "在车站询问下一班车"}],
+      "usageNotesZh": ["常与 for 加目的地：the next departure for Ottawa。"],
+      "tags": ["public-transit", "schedules", "stations"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "estimated-arrival",
+      "term": "estimated arrival",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "预计到达时间",
+      "explanationZh": "根据当前运行情况推算的到站时间，不保证完全准时。交通 App 和车站屏幕常用 estimated arrival 告诉乘客还要等多久。",
+      "examples": [{"en": "The estimated arrival of the streetcar is 6:42 p.m.", "zh": "这班有轨电车预计在下午六点四十二分到达。", "scenarioZh": "查看实时到站信息"}],
+      "usageNotesZh": ["也常见 estimated arrival time；如果只是说还要几分钟，可问 How long until it arrives?"],
+      "tags": ["public-transit", "schedules", "real-time-information"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "fare-inspection",
+      "term": "fare inspection",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "车费凭证检查；查票",
+      "explanationZh": "工作人员在车上或车站检查乘客是否已经付费、刷卡或持有有效车票。采用先上车后抽查制度的线路上很常见。",
+      "examples": [{"en": "Keep your transfer because there may be a fare inspection.", "zh": "请留好转乘凭证，因为可能会查票。", "scenarioZh": "乘坐轻轨时提醒同行者保留凭证"}],
+      "usageNotesZh": ["接受检查时通常需要出示票、交通卡或手机里的有效凭证。"],
+      "tags": ["public-transit", "fares", "tickets"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "senior-fare",
+      "term": "senior fare",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "老年人优惠车费",
+      "explanationZh": "交通机构为达到规定年龄的乘客提供的优惠票价。年龄门槛和所需身份证明因城市或运营机构而异。",
+      "examples": [{"en": "What identification do I need to pay the senior fare?", "zh": "购买老年人优惠票需要出示什么身份证明？", "scenarioZh": "在交通服务中心咨询优惠资格"}],
+      "usageNotesZh": ["先确认当地的年龄要求；senior fare 不一定在所有时段或所有线路适用。"],
+      "tags": ["public-transit", "fares", "seniors"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "exact-fare",
+      "term": "exact fare",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "不多不少的准确车费金额",
+      "explanationZh": "用现金乘车时，有些公交车要求乘客准备正好等于票价的金额，因为司机不找零。车门或投币箱附近常会提示 exact fare。",
+      "examples": [{"en": "You need exact fare because the driver cannot make change.", "zh": "你需要准备正好的车费，因为司机不能找零。", "scenarioZh": "第一次用现金搭公交"}],
+      "usageNotesZh": ["常见提示：Exact fare required.（请准备正好的车费。）"],
+      "tags": ["public-transit", "fares", "cash"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "cash-fare",
+      "term": "cash fare",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "现金车费；现金票价",
+      "explanationZh": "不用交通卡或电子票，直接用现金支付的乘车费用。现金票价可能与刷卡票价不同，也可能不包含某些转乘优惠。",
+      "examples": [{"en": "The cash fare is four dollars, and no change is given.", "zh": "现金车费是四加元，而且不找零。", "scenarioZh": "上车前查看票价说明"}],
+      "usageNotesZh": ["问价可说 How much is the cash fare?；付款前确认是否接受纸币。"],
+      "tags": ["public-transit", "fares", "cash"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "first-train",
+      "term": "first train",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "当天首班列车",
+      "explanationZh": "某条地铁或火车线路当天最早发出的班次。赶早班飞机或清晨上班时，常需要先确认 first train 的时间。",
+      "examples": [{"en": "What time is the first train on Sunday morning?", "zh": "周日早上的首班列车是几点？", "scenarioZh": "安排清晨出行"}],
+      "usageNotesZh": ["可具体说 the first train to the airport（开往机场的首班列车）。"],
+      "tags": ["public-transit", "trains", "schedules"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "transit-map",
+      "term": "transit map",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "公共交通线路图",
+      "explanationZh": "展示公交、地铁、轻轨或火车线路及换乘关系的地图。它重在线路网络，不一定按真实地理距离绘制。",
+      "examples": [{"en": "Check the transit map to see where the two subway lines connect.", "zh": "查一下公共交通线路图，看看两条地铁线在哪里换乘。", "scenarioZh": "规划跨线路行程"}],
+      "usageNotesZh": ["transit map 可指整个城市的交通网络图；route map 更常指某一条线路的走向。"],
+      "tags": ["public-transit", "navigation", "maps"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "request-stop",
+      "term": "request stop",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "按需停靠站",
+      "explanationZh": "车辆只有在乘客提出下车请求，或站上有人等车时才停靠的站点。乡镇公交、夜间线路或部分火车线路可能采用这种安排。",
+      "examples": [{"en": "This is a request stop, so press the button before we get there.", "zh": "这是按需停靠站，所以到站前要按下车按钮。", "scenarioZh": "提醒同行者提前示意下车"}],
+      "usageNotesZh": ["不要与 stop request 混淆：request stop 是站点类型，stop request 是乘客发出的停车请求。"],
+      "tags": ["public-transit", "stops", "rural-transit"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pull-the-cord",
+      "term": "pull the cord",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "拉下车绳示意下一站下车",
+      "explanationZh": "一些公交车用窗边的拉绳代替停车按钮。乘客在到站前拉绳，车辆就会显示或播放停车请求。",
+      "examples": [{"en": "Pull the cord after we pass the library.", "zh": "过了图书馆以后拉一下下车绳。", "scenarioZh": "告诉朋友何时发出下车请求"}],
+      "usageNotesZh": ["常与 before your stop 连用；如果车上没有拉绳，就按 stop button。"],
+      "tags": ["public-transit", "buses", "stop-requests"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "terminal-station",
+      "term": "terminal station",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "线路终点站；始发终到站",
+      "explanationZh": "位于线路一端、列车或公交在此结束一趟运行并可能折返的车站。它通常有较完整的候车、调度或换乘设施。",
+      "examples": [{"en": "Stay on the train until the terminal station.", "zh": "一直坐到这条线路的终点站。", "scenarioZh": "向游客说明下车地点"}],
+      "usageNotesZh": ["terminal station 强调线路端点；terminal 单独使用也可指大型交通枢纽或候车楼。"],
+      "tags": ["public-transit", "stations", "navigation"],
+      "wordAnalysis": {"textZh": "terminal 与 terminate（终止、结束）同词族，能帮助记住它位于线路尽头。"}
+    },
+    {
+      "id": "final-stop",
+      "term": "final stop",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "最后一站；终点站",
+      "explanationZh": "某趟车当前行程的最后一个停靠点。到达后所有乘客通常都需要下车，即使车辆随后会折返或回车库。",
+      "examples": [{"en": "Everyone must get off at the final stop.", "zh": "所有乘客都必须在最后一站下车。", "scenarioZh": "听到车内终点提示"}],
+      "usageNotesZh": ["常见广播：This is the final stop.（本站是终点站。）"],
+      "tags": ["public-transit", "stops", "announcements"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "accessible-entrance",
+      "term": "accessible entrance",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "无障碍入口",
+      "explanationZh": "配有坡道、电梯、自动门或无台阶通道，方便轮椅、助行器和婴儿车进出的入口。车站不同入口的无障碍条件可能不同。",
+      "examples": [{"en": "The accessible entrance is on the east side of the station.", "zh": "无障碍入口在车站东侧。", "scenarioZh": "寻找可使用电梯的车站入口"}],
+      "usageNotesZh": ["可问 Which entrance is accessible?；accessible 在这里指适合行动不便人士使用。"],
+      "tags": ["public-transit", "accessibility", "stations"],
+      "wordAnalysis": {"textZh": "access 是“进入、使用”，accessible 表示“能够进入或使用的”。"}
+    },
+    {
+      "id": "mobility-device",
+      "term": "mobility device",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "行动辅助设备",
+      "explanationZh": "帮助行动不便人士移动的设备统称，例如轮椅、电动代步车、助行器或手杖。交通无障碍说明中经常使用这个总称。",
+      "examples": [{"en": "The operator secured the passenger's mobility device before the bus moved.", "zh": "公交车开动前，司机固定好了乘客的行动辅助设备。", "scenarioZh": "乘坐无障碍公交"}],
+      "usageNotesZh": ["mobility device 是中性、正式的总称；具体规定可能按设备尺寸和类型有所不同。"],
+      "tags": ["public-transit", "accessibility", "mobility"],
+      "wordAnalysis": {"textZh": "mobility 与 mobile（可移动的）同词族，指移动或行动的能力。"}
+    },
+    {
+      "id": "stroller-space",
+      "term": "stroller space",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "婴儿车停放空间",
+      "explanationZh": "公交或列车上供婴儿车停放的区域。繁忙时段可能需要折叠婴儿车，且轮椅使用者通常享有优先权。",
+      "examples": [{"en": "Is there enough stroller space on this bus?", "zh": "这辆公交车上有足够的婴儿车空间吗？", "scenarioZh": "带孩子乘公交前询问空间"}],
+      "usageNotesZh": ["查看当地运营规定，确认何时需要 fold the stroller（折叠婴儿车）。"],
+      "tags": ["public-transit", "families", "accessibility"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "arrival-board",
+      "term": "arrival board",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "到站信息显示屏",
+      "explanationZh": "车站里显示即将到达班次、预计时间、站台和延误信息的电子屏。机场、火车站和大型公交枢纽都可能有。",
+      "examples": [{"en": "The arrival board shows that our train is ten minutes late.", "zh": "到站信息屏显示我们的列车晚点十分钟。", "scenarioZh": "在火车站确认列车状态"}],
+      "usageNotesZh": ["arrival board 显示到达信息；departure board 显示出发信息。"],
+      "tags": ["public-transit", "stations", "information"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "service-change",
+      "term": "service change",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "交通服务调整",
+      "explanationZh": "线路、停靠站、班次频率或运营时间发生变化的统称。它可能是临时施工安排，也可能是长期调整。",
+      "examples": [{"en": "A weekend service change will affect three subway stations.", "zh": "周末的服务调整会影响三个地铁站。", "scenarioZh": "查看周末地铁公告"}],
+      "usageNotesZh": ["service change 范围较广；公告里通常会进一步说明改线、停运或班次变化。"],
+      "tags": ["public-transit", "service-updates", "planning"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "holiday-service",
+      "term": "holiday service",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "节假日公共交通班次安排",
+      "explanationZh": "法定假日或节日期间采用的特殊运营安排，班次可能比平日少，也可能延长部分线路的服务时间。",
+      "examples": [{"en": "Buses will follow holiday service on Boxing Day.", "zh": "节礼日当天公交车将按节假日班次运行。", "scenarioZh": "节日前确认公交时刻"}],
+      "usageNotesZh": ["常见表达：operate on holiday service（按节假日班次运营）。"],
+      "tags": ["public-transit", "holidays", "schedules"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "boarding-area",
+      "term": "boarding area",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "上车区域；候车上车区",
+      "explanationZh": "乘客排队、等候并登上公交、火车或渡轮的指定区域。大型车站可能按线路或车次划分多个 boarding area。",
+      "examples": [{"en": "Please wait in the boarding area until your bus is called.", "zh": "请在上车区等候，直到广播通知你的班车。", "scenarioZh": "在长途汽车站候车"}],
+      "usageNotesZh": ["与 waiting area 相比，boarding area 更强调靠近登乘位置并准备上车。"],
+      "tags": ["public-transit", "stations", "boarding"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "pickup-point",
+      "term": "pickup point",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "接客点；上车集合点",
+      "explanationZh": "班车、接驳车或预约车辆指定接乘客的位置。大型车站、机场和校园常把接客点与下客点分开。",
+      "examples": [{"en": "The airport shuttle pickup point is outside Door 6.", "zh": "机场接驳车的上车点在六号门外。", "scenarioZh": "寻找机场接驳车"}],
+      "usageNotesZh": ["加拿大英语中也常写作 pick-up point；具体标牌可能使用 passenger pickup。"],
+      "tags": ["public-transit", "shuttles", "navigation"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "fare-validator",
+      "term": "fare validator",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "车票或交通卡验证机",
+      "explanationZh": "用于刷卡、感应车票或确认票证有效的设备。它可能安装在站台、车门旁或检票口附近。",
+      "examples": [{"en": "Tap your card on the fare validator before boarding.", "zh": "上车前请在车费验证机上刷一下交通卡。", "scenarioZh": "在轻轨站台完成付费验证"}],
+      "usageNotesZh": ["看到绿灯或确认提示后再离开；不同系统可能要求上车和下车各刷一次。"],
+      "tags": ["public-transit", "fares", "equipment"],
+      "wordAnalysis": {"textZh": "valid 是“有效的”，validate 是“确认有效”，validator 就是执行验证的设备。"}
+    },
+    {
+      "id": "destination-sign",
+      "term": "destination sign",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "车辆目的地显示牌",
+      "explanationZh": "公交或列车外部显示线路号和开往方向的电子牌或标牌。上车前看清它，可以避免坐上反方向或短线车。",
+      "examples": [{"en": "Check the destination sign before you get on the bus.", "zh": "上公交车前先看清目的地显示牌。", "scenarioZh": "在同一站台辨认不同方向的公交"}],
+      "usageNotesZh": ["destination sign 可能显示终点站、主要方向或 not in service。"],
+      "tags": ["public-transit", "buses", "navigation"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "running-late",
+      "term": "running late",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "运行晚点；比计划时间迟",
+      "explanationZh": "交通工具没有按时到达或出发时，可说 it is running late。日常也能用来表示某个人要迟到了。",
+      "examples": [{"en": "The train is running late because of a signal problem.", "zh": "由于信号故障，这班列车正在晚点运行。", "scenarioZh": "向同事说明通勤延误"}],
+      "usageNotesZh": ["常见表达：The bus is running ten minutes late.（公交车晚点十分钟。）"],
+      "tags": ["public-transit", "delays", "everyday-phrases"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
