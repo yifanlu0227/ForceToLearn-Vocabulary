@@ -16,6 +16,7 @@ access notice
 access permission
 accessibility ramp
 accessibility services
+accessible entrance
 accessible room
 account balance
 account holder
@@ -77,6 +78,7 @@ aquatic centre
 arch support
 area code
 area rug
+arrival board
 artificial flavour
 as needed
 assigned seating
@@ -182,6 +184,7 @@ blown fuse
 blue run
 board
 board game
+boarding area
 boarding gate
 boarding group
 boarding pass
@@ -289,6 +292,7 @@ caseworker
 cash advance
 cash back
 cash deposit
+cash fare
 cash refund
 cash withdrawal
 cashback at checkout
@@ -547,6 +551,7 @@ deposit refund
 deposit slip
 designated driver
 desk rejection
+destination sign
 detour
 device financing
 dice
@@ -673,6 +678,7 @@ equipment rental
 ER
 escalator
 eSIM
+estimated arrival
 estimated bill
 estimated delivery
 ethics approval
@@ -680,6 +686,7 @@ eviction
 eviction notice
 evidence
 exact change
+exact fare
 exchange
 exchange policy
 exchange rate
@@ -716,7 +723,9 @@ family swim
 fare
 fare card
 fare gate
+fare inspection
 fare inspector
+fare validator
 fare zone
 farebox
 faucet
@@ -732,11 +741,13 @@ final boarding call
 final exam
 final grade
 final sale
+final stop
 findings
 fire alarm
 fire drill
 first come, first served
 first month's rent
+first train
 fishtail
 fitness class
 fitted sheet
@@ -906,6 +917,7 @@ hold period
 hold the
 hole in the wall
 holiday pay
+holiday service
 homeroom
 honk
 host
@@ -1133,6 +1145,7 @@ minor
 minor revision
 minutes
 miss a connection
+missed connection
 missed delivery
 missed payment
 mittens
@@ -1142,6 +1155,7 @@ mobile cheque deposit
 mobile deposit
 mobile plan
 mobile wallet
+mobility device
 mocktail
 money order
 month-to-month
@@ -1172,6 +1186,7 @@ net pay
 net weight
 network coverage
 newcomer services
+next departure
 next stop
 nightcap
 nightstand
@@ -1357,6 +1372,7 @@ pick up
 pickup location
 pickup notice
 pickup order
+pickup point
 pickup window
 piece of cake
 pileup
@@ -1469,6 +1485,7 @@ public swim
 public washroom
 publication fee
 pull over
+pull the cord
 pullover
 pumped
 purchase interest
@@ -1563,6 +1580,7 @@ report a problem
 report an outage
 report card
 reproducibility
+request stop
 request time off
 required course
 required reading
@@ -1634,6 +1652,7 @@ rubric
 run late
 run something by someone
 runners
+running late
 running toilet
 runny
 runny nose
@@ -1700,11 +1719,13 @@ sell-by date
 seminar
 send back
 sender
+senior fare
 separate bills
 separate entrance
 server
 service alert
 service call
+service change
 service charge
 service disruption
 service fee
@@ -1889,6 +1910,7 @@ streetlight
 strength training
 stretch
 stroller
+stroller space
 stud
 student fare
 student ID
@@ -1960,6 +1982,7 @@ tenant insurance
 tenant rights
 tenderize
 terminal
+terminal station
 terrain park
 thank-you email
 thaw
@@ -2027,6 +2050,8 @@ transfer point
 transfer recipient
 transfer window
 transferable skills
+transit delay
+transit map
 transit number
 transit operator
 transit pass
