@@ -181,6 +181,7 @@ blocker
 blood work
 blowing snow
 blown fuse
+blue bin
 blue run
 board
 board game
@@ -204,6 +205,7 @@ booster pack
 booster shot
 booth
 borrow
+borrow a book
 bottle brush
 bottle deposit
 bottle return
@@ -337,6 +339,7 @@ circulation desk
 citation style
 cite
 city councillor
+city hall
 claim
 claim form
 claim number
@@ -383,6 +386,7 @@ community centre
 community event
 community garden
 community mailbox
+community program
 commute
 commuter train
 comp
@@ -578,6 +582,7 @@ dive bar
 doctor's note
 donate
 donation bin
+donation centre
 donation drive
 door crasher
 doors open
@@ -611,6 +616,7 @@ drop-in
 drop-in centre
 drop-in fee
 drop-in program
+drop-off depot
 dropped call
 drowsy
 drug interaction
@@ -648,6 +654,7 @@ elevator booking
 elevator outage
 eligibility
 eligibility assessment
+eligibility requirement
 elliptical
 emergency contact
 emergency kit
@@ -730,6 +737,7 @@ fare zone
 farebox
 faucet
 fed up
+fee waiver
 feedback
 fender bender
 fever
@@ -817,6 +825,7 @@ garbage bag
 garbage chute
 garbage collection
 garbage disposal
+garbage pickup
 garnish
 gas bill
 gas mileage
@@ -960,6 +969,7 @@ in-text citation
 incident report
 incidental charge
 income tax deduction
+information desk
 ingredient list
 inhaler
 inseam
@@ -1048,6 +1058,7 @@ level
 liability coverage
 library card
 library database
+library hold
 licence plate
 lifeguard
 lifesaver
@@ -1087,6 +1098,7 @@ low fat
 low stock
 low water pressure
 low-floor bus
+low-income discount
 loyalty card
 loyalty points
 luggage cart
@@ -1175,6 +1187,7 @@ move-out date
 move-out inspection
 movie theatre
 mudroom
+municipal office
 mute
 my bad
 my two cents
@@ -1185,6 +1198,7 @@ neighbourhood association
 net pay
 net weight
 network coverage
+newcomer service
 newcomer services
 next departure
 next stop
@@ -1478,6 +1492,7 @@ proposal
 protein
 provisional credit
 public consultation
+public library
 public notice
 public school
 public skating
@@ -1519,6 +1534,7 @@ recreation centre
 recreation program
 recruiter
 recycling bin
+recycling pickup
 red tape
 redeem points
 reduce
@@ -1554,6 +1570,7 @@ relevant experience
 reload
 remote work
 renew
+renew a book
 renewal date
 renewal limit
 rent arrears
@@ -1592,6 +1609,7 @@ research ethics
 research question
 reservation
 reserve
+residency requirement
 resident
 resident rate
 resistance band
@@ -1603,6 +1621,7 @@ restocking fee
 restoration time
 resubmit
 resume
+return a book
 return address
 return counter
 return label
@@ -1727,6 +1746,7 @@ service alert
 service call
 service change
 service charge
+service counter
 service disruption
 service fee
 service outage
@@ -1738,6 +1758,7 @@ set
 set menu
 setlist
 settle up
+settlement service
 settlement worker
 shallot
 shallow end
@@ -1925,6 +1946,7 @@ submission deadline
 submission portal
 submit
 subsidized housing
+subsidized program
 substituted item
 substitution
 subtitles
@@ -2116,9 +2138,11 @@ visitor pass
 voicemail
 void cheque
 volunteer
+volunteer opportunity
 volunteer orientation
 volunteer shift
 waist size
+waiting list
 waitlist
 waitlist position
 waitlisted
@@ -2135,6 +2159,7 @@ warming hut
 warranty
 washer fluid
 washroom
+waste collection
 water bill
 water damage
 water fountain
