@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-community-and-municipal-services",
+  "title": "加拿大社区服务：图书馆、新移民支持与市政办事",
+  "publishedOn": "2026-12-15",
+  "entries": [
+    {
+      "id": "public-library",
+      "term": "public library",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "公共图书馆",
+      "explanationZh": "由城市或地区公共资金支持、面向居民开放的图书馆。除借书外，通常还提供电脑、打印、学习空间和社区活动。",
+      "examples": [{"en": "The public library offers free computer access and English conversation groups.", "zh": "公共图书馆提供免费电脑和英语会话小组。", "scenarioZh": "了解社区里的免费资源"}],
+      "usageNotesZh": ["办卡时常需要出示身份证件和本地住址证明；具体要求以当地分馆为准。"],
+      "tags": ["community-services", "libraries", "public-resources"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "borrow-a-book",
+      "term": "borrow a book",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "借一本书",
+      "explanationZh": "从图书馆把书借走并在到期日前归还。borrow 的主语是借入者，不要与表示借给别人的 lend 混淆。",
+      "examples": [{"en": "Can I borrow this book with a temporary library card?", "zh": "我可以用临时借书证借这本书吗？", "scenarioZh": "在图书馆借阅柜台询问"}],
+      "usageNotesZh": ["borrow something from a library 表示从图书馆借；lend something to someone 表示借给某人。"],
+      "tags": ["community-services", "libraries", "borrowing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "return-a-book",
+      "term": "return a book",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "归还一本书",
+      "explanationZh": "把借阅的书交还图书馆。可以在柜台、自助还书机或室外还书箱办理，具体方式因分馆而异。",
+      "examples": [{"en": "I returned the book through the after-hours drop box.", "zh": "我通过闭馆后的还书箱归还了这本书。", "scenarioZh": "图书馆闭馆后还书"}],
+      "usageNotesZh": ["return 后直接接物品，不说 return back a book；常见搭配有 return a book on time。"],
+      "tags": ["community-services", "libraries", "returns"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "renew-a-book",
+      "term": "renew a book",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "续借一本书",
+      "explanationZh": "在原借期结束前延长图书的归还期限。若已有其他读者预约，或续借次数已到上限，通常不能继续续借。",
+      "examples": [{"en": "I renewed the book online for another three weeks.", "zh": "我在网上把这本书又续借了三周。", "scenarioZh": "通过图书馆账户办理续借"}],
+      "usageNotesZh": ["renew 在图书馆场景中表示延长借期；可问 Can I renew this item?"],
+      "tags": ["community-services", "libraries", "borrowing"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "library-hold",
+      "term": "library hold",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "图书馆预约借阅",
+      "explanationZh": "读者预约一本当前被借走或位于其他分馆的书，轮到后图书馆会保留一段时间等待领取。",
+      "examples": [{"en": "My library hold is ready for pickup at the downtown branch.", "zh": "我预约的图书已经可以在市中心分馆领取了。", "scenarioZh": "收到预约到馆通知"}],
+      "usageNotesZh": ["place a hold 表示提交预约；a hold is ready 表示预约资料已经可以领取。"],
+      "tags": ["community-services", "libraries", "reservations"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "program-waiting-list",
+      "term": "waiting list",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "候补名单；等候名单",
+      "explanationZh": "课程、托儿服务或社区活动名额已满时，申请人按顺序等待空位的名单。进入名单不等于已经获得名额。",
+      "examples": [{"en": "The swimming class is full, but I can add you to the waiting list.", "zh": "游泳课已经满员，但我可以把你加入候补名单。", "scenarioZh": "报名社区中心课程"}],
+      "usageNotesZh": ["常见搭配：join the waiting list、be on the waiting list、move up the waiting list。"],
+      "tags": ["community-services", "registration", "programs"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "community-program",
+      "term": "community program",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "社区项目；社区活动课程",
+      "explanationZh": "由社区中心、图书馆、非营利机构或市政府面向居民提供的活动或支持项目，例如健身课、亲子活动和就业讲座。",
+      "examples": [{"en": "This community program helps older adults learn basic computer skills.", "zh": "这个社区项目帮助老年人学习基本电脑技能。", "scenarioZh": "查看社区活动介绍"}],
+      "usageNotesZh": ["program 在加拿大英语中常指有组织的课程、活动或服务，不一定是电脑程序。"],
+      "tags": ["community-services", "programs", "local-community"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "settlement-service",
+      "term": "settlement service",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "新移民安置与适应服务",
+      "explanationZh": "帮助新移民适应加拿大生活的服务，可能包括语言课程转介、求职支持、住房信息和政府手续指导。",
+      "examples": [{"en": "A settlement service helped me understand how to apply for provincial health coverage.", "zh": "一家新移民安置服务机构帮助我了解如何申请省级医保。", "scenarioZh": "刚到加拿大时寻求生活指导"}],
+      "usageNotesZh": ["常见提供者包括 settlement agency 和 newcomer centre；部分服务有身份资格限制。"],
+      "tags": ["community-services", "newcomers", "settlement"],
+      "wordAnalysis": {"textZh": "settle 可表示“安顿下来”，settlement service 因而指帮助新移民安顿并适应生活的服务。"}
+    },
+    {
+      "id": "newcomer-service",
+      "term": "newcomer service",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "新移民服务",
+      "explanationZh": "面向刚到加拿大或正在适应本地生活的人提供的综合帮助。这个说法比 settlement service 更直白，常见于机构名称和宣传资料。",
+      "examples": [{"en": "The library has a newcomer service desk every Tuesday afternoon.", "zh": "图书馆每周二下午设有新移民服务台。", "scenarioZh": "查询本地新移民支持"}],
+      "usageNotesZh": ["newcomer 可涵盖不同移民身份，但具体项目的 eligibility 需要单独确认。"],
+      "tags": ["community-services", "newcomers", "support"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "donation-centre",
+      "term": "donation centre",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "捐赠物品接收中心",
+      "explanationZh": "接收衣物、家居用品或其他可再利用物品的地点。不同机构接受的物品、开放时间和捐赠方式可能不同。",
+      "examples": [{"en": "The donation centre accepts clean winter coats and small household items.", "zh": "这个捐赠中心接收干净的冬衣和小型家居用品。", "scenarioZh": "搬家前处理闲置物品"}],
+      "usageNotesZh": ["送去之前先查看 accepted items；破损、受污染或大型物品可能不被接受。"],
+      "tags": ["community-services", "donations", "reuse"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "volunteer-opportunity",
+      "term": "volunteer opportunity",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "志愿服务机会",
+      "explanationZh": "社区机构招募志愿者参与活动、探访、食物分发或行政协助等工作的机会。申请时可能需要面试、培训或背景审查。",
+      "examples": [{"en": "I found a weekend volunteer opportunity at the community kitchen.", "zh": "我在社区厨房找到了一份周末志愿服务机会。", "scenarioZh": "寻找周末社区参与活动"}],
+      "usageNotesZh": ["常见搭配：look for volunteer opportunities、apply for a volunteer position。"],
+      "tags": ["community-services", "volunteering", "local-community"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "municipal-office",
+      "term": "municipal office",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "市政办事处；地方政府办公室",
+      "explanationZh": "办理地方政府事务的办公室，可能提供税费、许可、公共工程或居民咨询服务。小城市和乡镇尤其常用这个称呼。",
+      "examples": [{"en": "You can submit the permit application at the municipal office.", "zh": "你可以到市政办事处提交许可证申请。", "scenarioZh": "线下办理地方政府手续"}],
+      "usageNotesZh": ["municipal office 是泛称；实际地点可能叫 city hall、town hall 或 civic centre。"],
+      "tags": ["community-services", "municipal-government", "public-services"],
+      "wordAnalysis": {"textZh": "municipal 表示“市政的、地方自治体的”，同词族 municipality 指市、镇等地方自治体。"}
+    },
+    {
+      "id": "city-hall",
+      "term": "city hall",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "市政厅",
+      "explanationZh": "城市政府办公和举行市议会会议的主要建筑，也可泛指市政府行政机构。部分居民服务可以在这里现场办理。",
+      "examples": [{"en": "The public meeting will be held at city hall on Thursday evening.", "zh": "公众会议将于周四晚上在市政厅举行。", "scenarioZh": "参加市政公开会议"}],
+      "usageNotesZh": ["说地点时常用 at city hall；说机构决定时也可用 City Hall 作转喻。"],
+      "tags": ["community-services", "municipal-government", "civic-life"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "public-service-counter",
+      "term": "service counter",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "服务柜台；办事窗口",
+      "explanationZh": "居民与工作人员面对面办理手续、提交材料、付款或提问的柜台。市政厅、图书馆和社区中心都可能设有。",
+      "examples": [{"en": "Please take a number and wait for the next available service counter.", "zh": "请取号并等待下一个空闲的服务柜台。", "scenarioZh": "在市政服务中心排队办事"}],
+      "usageNotesZh": ["at the service counter 表示在服务柜台；take a number 表示先取排队号码。"],
+      "tags": ["community-services", "customer-service", "in-person-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "public-information-desk",
+      "term": "information desk",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "问讯处；信息服务台",
+      "explanationZh": "为访客提供方向、开放时间、活动和办事流程信息的服务台。工作人员通常负责引导，而不一定能直接办理所有业务。",
+      "examples": [{"en": "Ask at the information desk which floor handles recreation programs.", "zh": "到问讯处问一下哪一层办理康体项目。", "scenarioZh": "第一次到市政服务大楼"}],
+      "usageNotesZh": ["information desk 偏向提供信息和指路；service counter 更常直接办理业务。"],
+      "tags": ["community-services", "information", "in-person-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "residency-requirement",
+      "term": "residency requirement",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "居住资格要求",
+      "explanationZh": "申请某项本地服务、优惠或项目时，必须住在指定城市、地区或省份的条件。通常需要用账单、租约等材料证明。",
+      "examples": [{"en": "The reduced recreation fee has a residency requirement for city residents.", "zh": "这项康体费用优惠要求申请人是本市居民。", "scenarioZh": "申请居民专享优惠"}],
+      "usageNotesZh": ["meet the residency requirement 表示符合居住要求；它不等同于移民身份中的 permanent residency。"],
+      "tags": ["community-services", "eligibility", "residency"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "eligibility-requirement",
+      "term": "eligibility requirement",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "资格条件",
+      "explanationZh": "参加项目、领取补贴或获得服务必须满足的条件，例如年龄、收入、居住地或身份。提交申请前应逐项确认。",
+      "examples": [{"en": "Income is one of the eligibility requirements for the subsidy.", "zh": "收入是申请这项补贴的资格条件之一。", "scenarioZh": "阅读补贴申请说明"}],
+      "usageNotesZh": ["eligibility requirements 常用复数；meet the requirements 表示符合条件。"],
+      "tags": ["community-services", "eligibility", "applications"],
+      "wordAnalysis": {"textZh": "eligible 是“符合资格的”，eligibility 是“资格、符合条件的状态”。"}
+    },
+    {
+      "id": "fee-waiver",
+      "term": "fee waiver",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "费用豁免；免除收费",
+      "explanationZh": "符合特定条件的人可以申请不支付原本需要缴纳的费用。常见于课程、许可证、申请或公共服务项目。",
+      "examples": [{"en": "Families with low incomes may apply for a program fee waiver.", "zh": "低收入家庭可以申请免除项目费用。", "scenarioZh": "咨询社区课程费用援助"}],
+      "usageNotesZh": ["apply for a fee waiver 表示申请费用豁免；获批前不要假设费用已经免除。"],
+      "tags": ["community-services", "fees", "financial-assistance"],
+      "wordAnalysis": {"textZh": "waive 是“放弃收取或免除”，waiver 是正式的豁免或免除安排。"}
+    },
+    {
+      "id": "subsidized-program",
+      "term": "subsidized program",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "有补贴的项目",
+      "explanationZh": "由政府或机构承担部分费用，让符合条件的参加者以较低价格使用的项目，例如托儿、康体课程或住房支持。",
+      "examples": [{"en": "The city offers a subsidized program for children's swimming lessons.", "zh": "市政府为儿童游泳课提供补贴项目。", "scenarioZh": "寻找价格较低的儿童课程"}],
+      "usageNotesZh": ["subsidized 不一定表示完全免费；申请时通常需要提交收入或家庭情况材料。"],
+      "tags": ["community-services", "subsidies", "programs"],
+      "wordAnalysis": {"textZh": "subsidy 是“补贴”，subsidize 是“提供补贴”，subsidized 表示费用已得到补贴。"}
+    },
+    {
+      "id": "low-income-discount",
+      "term": "low-income discount",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "低收入优惠",
+      "explanationZh": "面向收入低于规定标准的个人或家庭提供的价格减免。交通、康体、能源或其他公共服务都可能设有。",
+      "examples": [{"en": "What documents do I need to apply for the low-income discount?", "zh": "申请低收入优惠需要哪些文件？", "scenarioZh": "向市政服务人员咨询减免"}],
+      "usageNotesZh": ["收入门槛、家庭人数和证明材料因项目而异；常见说法还有 income-based discount。"],
+      "tags": ["community-services", "discounts", "financial-assistance"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "municipal-waste-collection",
+      "term": "waste collection",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "废弃物收集；垃圾清运",
+      "explanationZh": "市政或承包公司按计划收走居民垃圾、回收物和厨余的服务。不同类别通常有不同容器和收集日。",
+      "examples": [{"en": "Waste collection will be one day late because of the holiday.", "zh": "由于节假日，废弃物收集将推迟一天。", "scenarioZh": "查看节假日清运通知"}],
+      "usageNotesZh": ["waste collection 是总称，可以包括 garbage、recycling 和 organics collection。"],
+      "tags": ["community-services", "waste", "municipal-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "garbage-pickup",
+      "term": "garbage pickup",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "生活垃圾上门清运",
+      "explanationZh": "按固定日期从住宅外收走不可回收生活垃圾的服务。居民需要按规定时间、位置和容器要求放出垃圾。",
+      "examples": [{"en": "Garbage pickup is every other Friday on our street.", "zh": "我们这条街每隔一个周五收一次生活垃圾。", "scenarioZh": "向邻居确认垃圾清运日"}],
+      "usageNotesZh": ["pickup 作名词时常连写；garbage pickup day 表示垃圾清运日。"],
+      "tags": ["community-services", "garbage", "municipal-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "recycling-pickup",
+      "term": "recycling pickup",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "可回收物上门收集",
+      "explanationZh": "市政按计划从住宅外收走纸张、包装和其他符合规定的可回收物。允许回收的材料因地区而异。",
+      "examples": [{"en": "Put the boxes out tonight because recycling pickup is tomorrow morning.", "zh": "今晚把纸箱放出去，因为明早收可回收物。", "scenarioZh": "提醒室友准备回收物"}],
+      "usageNotesZh": ["放出前要按当地规则清空、分类或压平材料；污染严重的物品可能被拒收。"],
+      "tags": ["community-services", "recycling", "municipal-services"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "blue-bin-recycling",
+      "term": "blue bin",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "蓝色回收箱",
+      "explanationZh": "许多加拿大城市用来收集可回收包装、纸张或容器的蓝色箱子。具体可放物品必须按当地规则判断。",
+      "examples": [{"en": "Rinse the container before putting it in the blue bin.", "zh": "把容器冲洗干净后再放进蓝色回收箱。", "scenarioZh": "在家分类生活垃圾"}],
+      "usageNotesZh": ["blue bin 的用途不是全国统一；不要只凭颜色判断，应查看所在城市的回收指南。"],
+      "tags": ["community-services", "recycling", "waste-sorting"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "waste-drop-off-depot",
+      "term": "drop-off depot",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "自行送交物品的集中接收站",
+      "explanationZh": "居民自行把回收物、电子废物、特殊垃圾或大件物品送去的指定地点。不同接收站处理的类别和收费标准不同。",
+      "examples": [{"en": "We took the old electronics to the city's drop-off depot.", "zh": "我们把旧电子产品送到了市里的集中接收站。", "scenarioZh": "处理不能放路边清运的物品"}],
+      "usageNotesZh": ["出发前确认营业时间、所需住址证明、费用和 accepted materials。"],
+      "tags": ["community-services", "waste", "drop-off"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
