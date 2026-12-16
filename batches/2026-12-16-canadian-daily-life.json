@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-healthcare-and-pharmacy-basics",
+  "title": "加拿大医疗与药房：就诊、化验和安全用药",
+  "publishedOn": "2026-12-16",
+  "entries": [
+    {
+      "id": "provincial-health-card",
+      "term": "provincial health card",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "省级医保卡",
+      "explanationZh": "由加拿大各省或地区签发、用于证明公共医疗保险资格的卡。看医生、做检查或登记就诊时经常需要出示。",
+      "examples": [{"en": "Please bring your provincial health card to every appointment.", "zh": "每次就诊都请带上省级医保卡。", "scenarioZh": "诊所确认就诊所需证件"}],
+      "usageNotesZh": ["各地卡名不同，例如安省常称 health card；搬省后通常需要按新省规定重新申请。"],
+      "tags": ["healthcare", "insurance", "identification"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "prescription-refill",
+      "term": "prescription refill",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "处方药续配；处方续药",
+      "explanationZh": "在原处方允许的范围内再次领取同一种药，不必每次都取得新处方。剩余续配次数通常印在药品标签或药房记录中。",
+      "examples": [{"en": "I need a prescription refill before I leave town next week.", "zh": "我下周离开本市前需要续配处方药。", "scenarioZh": "提前联系药房续药"}],
+      "usageNotesZh": ["常见表达：request a refill、have two refills left；没有剩余次数时，药房可能需要联系开方者。"],
+      "tags": ["healthcare", "pharmacy", "prescriptions"],
+      "wordAnalysis": {"textZh": "prescribe 是“开具处方”，prescription 是处方；refill 表示再次配取。"}
+    },
+    {
+      "id": "medication-dose",
+      "term": "dose",
+      "partsOfSpeech": ["noun", "verb"],
+      "definitionZh": "一次服用的药量；按剂量给药",
+      "explanationZh": "作为名词时指某次应服或应使用的药量；作为动词时指按规定剂量给药。不要自行把 daily dose 和 single dose 混为一谈。",
+      "examples": [{"en": "The label says to take one dose every eight hours.", "zh": "标签上写着每八小时服用一次。", "scenarioZh": "阅读药品标签上的剂量说明"}],
+      "usageNotesZh": ["常见搭配：a single dose（单次剂量）、the recommended dose（建议剂量）、miss a dose（漏服一次）。"],
+      "tags": ["healthcare", "medication", "dosage"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "medication-side-effect",
+      "term": "side effect",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "副作用",
+      "explanationZh": "药物在预期治疗作用之外可能产生的反应，例如嗜睡或胃部不适。严重程度和发生概率需要结合具体药品说明判断。",
+      "examples": [{"en": "Does this medication have any common side effects?", "zh": "这种药有常见的副作用吗？", "scenarioZh": "取药时向药剂师咨询"}],
+      "usageNotesZh": ["常用复数 side effects；可说 experience a side effect 或 report side effects。"],
+      "tags": ["healthcare", "medication", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "drug-allergy",
+      "term": "drug allergy",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "药物过敏",
+      "explanationZh": "免疫系统对某种药物产生的过敏反应。登记就诊或取药时，应准确告诉医护人员已知的药物过敏情况。",
+      "examples": [{"en": "Please tell the nurse about any drug allergies before treatment.", "zh": "治疗前请把任何药物过敏情况告诉护士。", "scenarioZh": "诊所登记病史"}],
+      "usageNotesZh": ["常见问法：Do you have any drug allergies?；allergy 不等同于所有一般副作用。"],
+      "tags": ["healthcare", "allergies", "medication-safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "patient-medical-history",
+      "term": "medical history",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "病史；既往医疗记录",
+      "explanationZh": "一个人过去和当前的疾病、手术、用药、过敏及相关健康信息。首次看诊时通常需要填写或口头说明。",
+      "examples": [{"en": "The doctor reviewed my medical history before ordering the test.", "zh": "医生在开检查前查看了我的病史。", "scenarioZh": "首次到新诊所就诊"}],
+      "usageNotesZh": ["常见搭配：family medical history（家族病史）、complete a medical history form。"],
+      "tags": ["healthcare", "patient-information", "appointments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "book-medical-appointment",
+      "term": "book an appointment",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "预约时间；预约就诊",
+      "explanationZh": "通过电话、网站或诊所前台安排一个确定的服务时间。医疗场景中通常要说明看诊原因和可接受的日期。",
+      "examples": [{"en": "I'd like to book an appointment with a doctor for next week.", "zh": "我想预约下周看医生。", "scenarioZh": "打电话给诊所预约"}],
+      "usageNotesZh": ["book an appointment with someone 表示预约见某人；也可说 make an appointment。"],
+      "tags": ["healthcare", "appointments", "clinics"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "diagnostic-blood-test",
+      "term": "blood test",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "血液检查；验血",
+      "explanationZh": "采集少量血液送往实验室分析的检查。是否需要空腹、何时采样以及检查项目，应按医护人员或化验单说明执行。",
+      "examples": [{"en": "The clinic asked me to get a blood test before my next visit.", "zh": "诊所让我在下次复诊前去验血。", "scenarioZh": "医生安排后续检查"}],
+      "usageNotesZh": ["常见表达：get/have a blood test、blood test results；抽血可说 have blood drawn。"],
+      "tags": ["healthcare", "laboratory", "tests"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "diagnostic-urine-test",
+      "term": "urine test",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "尿液检查；尿检",
+      "explanationZh": "采集尿液样本进行实验室分析的检查。样本容器、采集方法和提交时间需要按照诊所或化验室指示。",
+      "examples": [{"en": "The nurse gave me a container for the urine test.", "zh": "护士给了我一个做尿检用的容器。", "scenarioZh": "在诊所留取样本"}],
+      "usageNotesZh": ["常见表达：provide a urine sample（提供尿液样本）、urine test result。"],
+      "tags": ["healthcare", "laboratory", "tests"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "laboratory-requisition",
+      "term": "lab requisition",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "化验申请单；实验室检查单",
+      "explanationZh": "由医生或其他获授权医护人员填写，列明需要进行哪些化验的表格。去采血站或实验室时通常要出示。",
+      "examples": [{"en": "The doctor sent my lab requisition to the testing centre electronically.", "zh": "医生把我的化验申请单电子发送到了检测中心。", "scenarioZh": "确认化验单是否已送达"}],
+      "usageNotesZh": ["lab 是 laboratory 的常用缩写；requisition 在这里是正式的检查申请，而不是检查结果。"],
+      "tags": ["healthcare", "laboratory", "forms"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "medical-test-result",
+      "term": "test result",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "检查结果；化验结果",
+      "explanationZh": "血液、影像或其他医疗检查完成后得到的结果。结果可能通过医生、患者门户或电话告知，不应只凭单个数值自行下结论。",
+      "examples": [{"en": "When will my test results be available online?", "zh": "我的检查结果什么时候可以在网上查看？", "scenarioZh": "向化验中心询问出结果时间"}],
+      "usageNotesZh": ["常用复数 test results；review the results 表示由医护人员查看并解释结果。"],
+      "tags": ["healthcare", "tests", "patient-portals"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "annual-medical-checkup",
+      "term": "annual checkup",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "年度健康检查；年度例行检查",
+      "explanationZh": "一年一次的常规健康评估，具体内容会按年龄、病史和医生判断安排，并不一定包含固定的一整套化验。",
+      "examples": [{"en": "I booked my annual checkup for early January.", "zh": "我把年度健康检查预约在一月初。", "scenarioZh": "安排例行家庭医生就诊"}],
+      "usageNotesZh": ["checkup 也写作 check-up；可说 annual physical，但各诊所对服务范围的称呼可能不同。"],
+      "tags": ["healthcare", "preventive-care", "appointments"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "medical-certificate",
+      "term": "medical certificate",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "医疗证明；医生证明",
+      "explanationZh": "由医疗专业人员签发，用于证明健康状况、工作或学习限制等情况的正式文件。开具是否收费取决于诊所和用途。",
+      "examples": [{"en": "My employer asked for a medical certificate confirming the work restriction.", "zh": "雇主要求我提供确认工作限制的医疗证明。", "scenarioZh": "向单位提交医疗文件"}],
+      "usageNotesZh": ["medical certificate 比 sick note 更正式、用途更广；申请时应说明文件接收方的具体要求。"],
+      "tags": ["healthcare", "documents", "workplace"],
+      "wordAnalysis": {"textZh": "certificate 与 certify（正式证明、认证）同词族，表示具有证明作用的文件。"}
+    },
+    {
+      "id": "prescription-pickup",
+      "term": "prescription pickup",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "领取处方药",
+      "explanationZh": "到药房柜台、取药窗口或指定取药点领取已经配好的处方药。领取时可能需要核对姓名、出生日期或付款信息。",
+      "examples": [{"en": "Your prescription pickup will be ready after 3 p.m.", "zh": "你的处方药下午三点后可以领取。", "scenarioZh": "收到药房的取药通知"}],
+      "usageNotesZh": ["pickup 作名词时通常连写；动词表达用 pick up a prescription。"],
+      "tags": ["healthcare", "pharmacy", "prescriptions"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "generic-medication",
+      "term": "generic medication",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "通用名药；仿制药",
+      "explanationZh": "与品牌药含有相同有效成分、剂量和剂型的药品，通常以通用名销售。外观或非活性成分可能不同。",
+      "examples": [{"en": "Is a generic medication available for this prescription?", "zh": "这张处方有通用名药可以选择吗？", "scenarioZh": "在药房询问较经济的选择"}],
+      "usageNotesZh": ["generic medication 与 brand-name medication 相对；能否替换应由药剂师按处方和当地规定确认。"],
+      "tags": ["healthcare", "pharmacy", "medication"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "brand-name-medication",
+      "term": "brand-name medication",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "品牌药；原研品牌药品",
+      "explanationZh": "以特定商品品牌名称销售的药品。它可能有对应的通用名版本，但价格、外观和部分非活性成分可能不同。",
+      "examples": [{"en": "My insurance covers the generic version but not the brand-name medication.", "zh": "我的保险报销通用名版本，但不报销品牌药。", "scenarioZh": "确认药品保险覆盖范围"}],
+      "usageNotesZh": ["brand-name 在名词前作定语时通常带连字符；不要把品牌名当成有效成分名称。"],
+      "tags": ["healthcare", "pharmacy", "insurance"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "take-with-food",
+      "term": "take with food",
+      "partsOfSpeech": ["phrase"],
+      "definitionZh": "随餐服用；与食物同服",
+      "explanationZh": "药品标签上的常见指示，表示应在进食时或进食前后服药。具体时间范围应以该药说明或药剂师指示为准。",
+      "examples": [{"en": "The pharmacist told me to take this medication with food.", "zh": "药剂师告诉我这种药要随餐服用。", "scenarioZh": "确认处方药服用方法"}],
+      "usageNotesZh": ["take 在这里表示服药；若不清楚需要吃多少食物，应直接询问药剂师。"],
+      "tags": ["healthcare", "medication", "directions"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "on-an-empty-stomach",
+      "term": "empty stomach",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "空腹状态",
+      "explanationZh": "胃里没有近期进食食物的状态。药品说明中的 on an empty stomach 是时间要求，具体与餐前餐后间隔应按标签或专业人员指示。",
+      "examples": [{"en": "Should I take this pill on an empty stomach?", "zh": "这片药需要空腹服用吗？", "scenarioZh": "向药剂师确认服药时间"}],
+      "usageNotesZh": ["常见完整表达：take it on an empty stomach；不要仅凭一般经验猜测具体时间间隔。"],
+      "tags": ["healthcare", "medication", "directions"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "missed-medication-dose",
+      "term": "missed dose",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "漏服的一次药；错过的剂量",
+      "explanationZh": "没有在原定时间服用或使用的一次药量。不同药物的补服处理不同，应查看标签或询问药剂师，而不是自行加倍。",
+      "examples": [{"en": "I called the pharmacy to ask what to do about a missed dose.", "zh": "我打电话给药房，询问漏服一次该怎么办。", "scenarioZh": "忘记按时服药后寻求指导"}],
+      "usageNotesZh": ["常见表达：miss a dose、instructions for a missed dose；double dose 表示双倍剂量。"],
+      "tags": ["healthcare", "medication", "safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "digital-thermometer",
+      "term": "thermometer",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "温度计；体温计",
+      "explanationZh": "测量温度的工具。在家庭健康场景中通常指体温计；购买时需要确认测量部位和使用方式。",
+      "examples": [{"en": "Use a thermometer to check whether the child has a fever.", "zh": "用体温计检查孩子是否发烧。", "scenarioZh": "在家观察身体状况"}],
+      "usageNotesZh": ["medical thermometer 或 digital thermometer 可明确指医用或电子体温计。"],
+      "tags": ["healthcare", "home-care", "equipment"],
+      "wordAnalysis": {"textZh": "thermo- 与热有关，-meter 表示测量工具；thermometer 就是测量温度的工具。"}
+    },
+    {
+      "id": "adhesive-bandage",
+      "term": "bandage",
+      "partsOfSpeech": ["noun", "verb"],
+      "definitionZh": "绷带；创可贴；包扎",
+      "explanationZh": "作为名词可泛指覆盖或固定伤口的材料，包括绷带和黏贴式创可贴；作为动词表示给伤口包扎。",
+      "examples": [{"en": "Do you have a bandage for this small cut?", "zh": "你有可以贴这个小伤口的创可贴吗？", "scenarioZh": "在办公室处理轻微割伤"}],
+      "usageNotesZh": ["在加拿大日常口语中，bandage 可泛指创可贴；adhesive bandage 更明确指黏贴式创可贴。"],
+      "tags": ["healthcare", "first-aid", "wounds"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "topical-antiseptic",
+      "term": "antiseptic",
+      "partsOfSpeech": ["noun", "adjective"],
+      "definitionZh": "消毒剂；抗菌消毒的",
+      "explanationZh": "用于皮肤或伤口表面、帮助减少微生物的产品或性质。它与用于桌面等非生命表面的 disinfectant 使用场景不同。",
+      "examples": [{"en": "The first-aid kit includes antiseptic wipes for minor cuts.", "zh": "急救包里有用于小割伤的消毒湿巾。", "scenarioZh": "查看急救包用品"}],
+      "usageNotesZh": ["常见搭配：antiseptic wipe、antiseptic cream；使用前应阅读产品标签和适用部位。"],
+      "tags": ["healthcare", "first-aid", "hygiene"],
+      "wordAnalysis": {"textZh": "anti- 表示“对抗、阻止”，septic 与感染有关；antiseptic 指帮助防止感染的。"}
+    },
+    {
+      "id": "home-first-aid-kit",
+      "term": "first-aid kit",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "急救包",
+      "explanationZh": "集中存放绷带、手套、纱布等基础急救用品的盒子或袋子，常备在家中、汽车或工作场所。",
+      "examples": [{"en": "We keep a first-aid kit in the kitchen cabinet.", "zh": "我们把急救包放在厨房柜子里。", "scenarioZh": "说明家中急救用品的位置"}],
+      "usageNotesZh": ["first-aid 作复合定语时常带连字符；应定期检查用品是否齐全和过期。"],
+      "tags": ["healthcare", "first-aid", "home-safety"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "basic-wound-care",
+      "term": "wound care",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "伤口护理",
+      "explanationZh": "清洁、覆盖、观察和处理伤口的一系列护理。简单伤口与需要专业处理的伤口方式不同，应按医护人员建议执行。",
+      "examples": [{"en": "The nurse gave me written wound care instructions.", "zh": "护士给了我书面的伤口护理说明。", "scenarioZh": "离开诊所前了解后续护理"}],
+      "usageNotesZh": ["常见搭配：wound care instructions、wound care clinic；wound 指伤口。"],
+      "tags": ["healthcare", "first-aid", "aftercare"],
+      "wordAnalysis": {"textZh": ""}
+    },
+    {
+      "id": "after-hours-medical-clinic",
+      "term": "after-hours clinic",
+      "partsOfSpeech": ["noun"],
+      "definitionZh": "非正常办公时间门诊",
+      "explanationZh": "在普通诊所下班后的晚上、周末或节假日提供看诊服务的医疗机构。服务范围和是否需要预约因机构而异。",
+      "examples": [{"en": "The receptionist suggested an after-hours clinic that is open tonight.", "zh": "接待员推荐了一家今晚营业的非正常办公时间门诊。", "scenarioZh": "家庭医生诊所关门后寻找就诊地点"}],
+      "usageNotesZh": ["after-hours 作定语时通常带连字符；它不一定等同于医院急诊或 urgent care centre。"],
+      "tags": ["healthcare", "clinics", "after-hours"],
+      "wordAnalysis": {"textZh": ""}
+    }
+  ]
+}
