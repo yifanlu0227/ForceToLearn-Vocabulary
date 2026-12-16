@@ -35,6 +35,7 @@ admission
 Advil
 advisor
 affiliation
+after-hours clinic
 age group
 age restriction
 agenda
@@ -57,6 +58,7 @@ alteration
 aluminum foil
 amenity
 amortization period
+annual checkup
 annual fee
 annual maximum
 annual salary
@@ -65,6 +67,7 @@ antibiotics
 antifreeze
 antihistamine
 antiperspirant
+antiseptic
 apartment viewing
 appetizer
 appliance repair
@@ -126,6 +129,7 @@ balance transfer
 balcony
 ballpark
 Band-Aid
+bandage
 bandwidth
 banister
 bank branch
@@ -178,6 +182,7 @@ blinker
 blister
 block heater
 blocker
+blood test
 blood work
 blowing snow
 blown fuse
@@ -196,6 +201,7 @@ boil over
 boil water advisory
 bok choy
 bonus
+book an appointment
 book drop
 booking confirmation
 booking fee
@@ -216,6 +222,7 @@ box office
 box spring
 braking distance
 branch number
+brand-name medication
 break time
 bring your own
 broil
@@ -588,6 +595,7 @@ door crasher
 doors open
 doorstop
 dosage
+dose
 double room
 double-bag
 double-blind review
@@ -619,6 +627,7 @@ drop-in program
 drop-off depot
 dropped call
 drowsy
+drug allergy
 drug interaction
 dry air
 dry clean only
@@ -666,6 +675,7 @@ employee benefits
 employee discount
 employee handbook
 employment contract
+empty stomach
 en-suite laundry
 encore
 end cap
@@ -756,6 +766,7 @@ fire drill
 first come, first served
 first month's rent
 first train
+first-aid kit
 fishtail
 fitness class
 fitted sheet
@@ -833,6 +844,7 @@ gate change
 gauze
 general admission
 generic
+generic medication
 get off
 get on
 get some rest
@@ -1022,6 +1034,7 @@ kindergarten
 knead
 lab
 lab meeting
+lab requisition
 lab section
 ladle
 landlord
@@ -1131,6 +1144,8 @@ meal program
 measuring cup
 meat counter
 median
+medical certificate
+medical history
 medical leave
 medication label
 medium rare
@@ -1159,6 +1174,7 @@ minutes
 miss a connection
 missed connection
 missed delivery
+missed dose
 missed payment
 mittens
 mixing bowl
@@ -1451,6 +1467,8 @@ prepaid plan
 preprint
 prerequisite
 prescription medication
+prescription pickup
+prescription refill
 presentation
 preservative
 price adjustment
@@ -1490,6 +1508,7 @@ property manager
 property tax
 proposal
 protein
+provincial health card
 provisional credit
 public consultation
 public library
@@ -1795,6 +1814,7 @@ shuttle bus
 sick day
 sick note
 side dish
+side effect
 side effects
 sidewalk
 sidewalk clearing
@@ -1982,6 +2002,7 @@ tailgate
 take a number
 take out the garbage
 take over
+take with food
 takeout
 takeout container
 tap
@@ -2006,11 +2027,13 @@ tenderize
 terminal
 terminal station
 terrain park
+test result
 thank-you email
 thaw
 the usual
 the works
 thermal underwear
+thermometer
 thermostat
 thesis
 threshold
@@ -2110,6 +2133,7 @@ unpaid leave
 unsweetened
 up in the air
 urgent care
+urine test
 usage charge
 usher
 utilities
@@ -2224,6 +2248,7 @@ work schedule
 workload
 workout
 workplace policy
+wound care
 wrap up
 yard waste
 year-to-date earnings
