@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-meeting-closings-and-argument-evidence",
+  "title": "职场会议与自然收尾｜TOEFL / SAT：证据、论证与限定",
+  "publishedOn": "2026-12-17",
+  "entries": [
+    {
+      "id": "hard-stop",
+      "term": "hard stop",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "必须准时结束的时间点",
+      "explanationZh": "如果下一项安排不能耽误，开会时可以先说好自己最晚几点得走。",
+      "examples": [
+        {
+          "en": "I have a hard stop at three, so could we start with the budget?",
+          "zh": "我三点整就得走，能不能先谈预算？",
+          "scenarioZh": "开会前说明时间限制"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 have a hard stop at 加具体时间。只说 I have to leave at three 也很自然。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "时间管理"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "bring-up",
+      "term": "bring up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "提起（话题）",
+      "explanationZh": "原本聊的是别的事，你想把一个问题拿出来讨论，就可以用这个说法。",
+      "examples": [
+        {
+          "en": "There's one more thing I'd like to bring up before we finish.",
+          "zh": "结束前我还想提一件事。",
+          "scenarioZh": "一对一会谈临近结束时补充议题"
+        }
+      ],
+      "usageNotesZh": [
+        "可以说 bring up a concern；换成代词要说 bring it up。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "议题"
+      ],
+      "wordAnalysis": {
+        "textZh": "bring 的过去式和过去分词都是 brought，如 Who brought it up?（谁提出来的？）"
+      }
+    },
+    {
+      "id": "flag",
+      "term": "flag",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "提醒别人注意；特别指出",
+      "explanationZh": "先把可能影响进度的事点出来，让对方心里有数，不一定要当场解决。",
+      "examples": [
+        {
+          "en": "I just wanted to flag a possible delay with the shipment.",
+          "zh": "我想提醒一下，这批货可能会晚到。",
+          "scenarioZh": "向主管预警到货延迟"
+        }
+      ],
+      "usageNotesZh": [
+        "flag something for someone 表示提请某人注意某事；just wanted to 能让提醒听起来委婉些。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "风险沟通"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "chime-in",
+      "term": "chime in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "插话补充；加入讨论",
+      "explanationZh": "别人正在聊，你也想接着说两句。这个说法常用于邀请别人参与，不一定含有打断人的意思。",
+      "examples": [
+        {
+          "en": "Feel free to chime in if I've missed anything.",
+          "zh": "我要是漏了什么，大家随时补充。",
+          "scenarioZh": "汇报小组进度时邀请同事补充"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 chime in with a suggestion。自己想加入讨论时可以问 Can I chime in?"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "讨论"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "weigh-in",
+      "term": "weigh in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "发表看法；参与评议",
+      "explanationZh": "面对还有争议或尚未拍板的问题，请对方给出自己的判断。",
+      "examples": [
+        {
+          "en": "Could you weigh in on whether we should extend the product trial?",
+          "zh": "你觉得我们该不该延长产品试用期？",
+          "scenarioZh": "向同事征求产品试用安排的意见"
+        }
+      ],
+      "usageNotesZh": [
+        "weigh in on 后接议题；想请人表态时比单纯邀请补充的 chime in 更明确。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "征求意见"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "jot-down",
+      "term": "jot down",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "随手记下",
+      "explanationZh": "听到一个数字、名字或待办事项，先用几个字快速记下来。",
+      "examples": [
+        {
+          "en": "Give me a second to jot down that order number.",
+          "zh": "等我一下，我记一下那个订单号。",
+          "scenarioZh": "电话会议中记录订单号"
+        }
+      ],
+      "usageNotesZh": [
+        "代词放中间，说 jot it down；记完整会议记录一般说 take minutes。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "记录"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "take-this-offline",
+      "term": "take this offline",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "把这件事留到会后单独谈",
+      "explanationZh": "一个细节只涉及少数人，没必要占用所有人的时间，可以提议另找时间聊。",
+      "examples": [
+        {
+          "en": "Can we take this offline and go through the figures after lunch?",
+          "zh": "这事我们能不能留到会后，午饭后再一起过一遍数字？",
+          "scenarioZh": "把预算细节移出全员会议"
+        }
+      ],
+      "usageNotesZh": [
+        "这里的 offline 指离开当前集体讨论，会后仍可以打电话或开视频会。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "会后沟通"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "run-over",
+      "term": "run over",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "超过预定时间；超时",
+      "explanationZh": "会议或活动到了原定结束时间还没结束，拖了几分钟也可以这样说。",
+      "examples": [
+        {
+          "en": "My last meeting ran over by ten minutes. Sorry to keep you waiting.",
+          "zh": "我上一场会超时了十分钟，抱歉让你久等了。",
+          "scenarioZh": "解释迟到原因"
+        }
+      ],
+      "usageNotesZh": [
+        "run over by 后面接超出的时长；run late 也可能指开始得晚。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "时间管理"
+      ],
+      "wordAnalysis": {
+        "textZh": "run 的过去式是 ran，过去分词又是 run，所以说 The meeting has run over（会议超时了）。"
+      }
+    },
+    {
+      "id": "recap",
+      "term": "recap",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "简要回顾；概括要点",
+      "explanationZh": "散会前用几句话把大家刚谈妥的事再说一遍，方便核对各自的理解。",
+      "examples": [
+        {
+          "en": "Let me recap what we agreed on before we go.",
+          "zh": "散会前，我来简单总结一下我们说定的事。",
+          "scenarioZh": "结束项目讨论前核对共识"
+        }
+      ],
+      "usageNotesZh": [
+        "也能作名词：a quick recap of the meeting 指简短的会议回顾。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "总结"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "next-steps",
+      "term": "next steps",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "接下来要做的事；后续安排",
+      "explanationZh": "讨论完方案后，要把谁来做、先做什么、何时完成说清楚，这些就是后续安排。",
+      "examples": [
+        {
+          "en": "Can we agree on the next steps before we end the call?",
+          "zh": "挂电话前，我们能把接下来的安排定下来吗？",
+          "scenarioZh": "在电话会议上确认后续分工"
+        }
+      ],
+      "usageNotesZh": [
+        "询问具体计划可说 What are the next steps? 如果只问眼下第一步，就用 the next step。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "分工"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "that-covers-it",
+      "term": "that covers it",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "要说的就这些了；都谈到了",
+      "explanationZh": "对方问还有没有别的事时，用这句话表示该谈的内容已经谈完，可以收尾了。",
+      "examples": [
+        {
+          "en": "I think that covers it. Thanks for walking me through the changes.",
+          "zh": "我想要谈的都谈到了。谢谢你给我详细讲解这些改动。",
+          "scenarioZh": "一对一沟通结束时回应主管"
+        }
+      ],
+      "usageNotesZh": [
+        "I think that covers it 比直接说 We're done 语气更柔和，也给对方留了补充的余地。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "会议收尾"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "thats-all-on-my-end",
+      "term": "that's all on my end",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "我这边就这些了",
+      "explanationZh": "自己的事项已经说完，但对方可能还有话要说。这句话把发言机会交还给对方。",
+      "examples": [
+        {
+          "en": "That's all on my end. Is there anything you'd like to add?",
+          "zh": "我这边就这些了。你还有什么想补充的吗？",
+          "scenarioZh": "向主管汇报完本周工作"
+        }
+      ],
+      "usageNotesZh": [
+        "只想结束自己的发言时也可以说 That's it from me. 不表示整场会必须结束。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "会议收尾"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "leave-it-there",
+      "term": "leave it there",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "今天先谈到这里",
+      "explanationZh": "话题可能还没聊完，但现在适合暂停，剩下的内容可以改天再谈。",
+      "examples": [
+        {
+          "en": "Let's leave it there for today and come back to the timeline on Friday.",
+          "zh": "今天就先聊到这里吧，周五我们再谈时间安排。",
+          "scenarioZh": "为尚未谈妥的议题安排下次讨论"
+        }
+      ],
+      "usageNotesZh": [
+        "问 Shall we leave it there for today? 是在征求对方意见，语气比直接宣布结束更委婉。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "会议收尾"
+      ],
+      "wordAnalysis": {
+        "textZh": "leave 的过去式和过去分词都是 left。We left it there 在讨论中可以指“我们当时就谈到那儿”。"
+      }
+    },
+    {
+      "id": "give-you-some-time-back",
+      "term": "give you some time back",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "早点结束，把剩下的时间还给你",
+      "explanationZh": "原本约了半小时，事情提前谈完了，主持人可以这样轻松地提议提前散会。",
+      "examples": [
+        {
+          "en": "We're done ten minutes early, so I'll give you some time back.",
+          "zh": "我们提前十分钟谈完了，剩下的时间就还给大家吧。",
+          "scenarioZh": "视频会议提前结束"
+        }
+      ],
+      "usageNotesZh": [
+        "也可以把 some time 换成具体时长，如 give everyone ten minutes back。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "会议收尾"
+      ],
+      "wordAnalysis": {
+        "textZh": "give 的过去式是 gave，过去分词是 given。"
+      }
+    },
+    {
+      "id": "pick-up-where-we-left-off",
+      "term": "pick up where we left off",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "从上次停下的地方接着谈或做",
+      "explanationZh": "上次讨论或工作中途暂停，这次不用从头开始，直接接着往下进行。",
+      "examples": [
+        {
+          "en": "Let's pick up where we left off and look at the second proposal.",
+          "zh": "我们接着上次的进度，来看看第二个方案吧。",
+          "scenarioZh": "重启上周暂停的方案评审"
+        }
+      ],
+      "usageNotesZh": [
+        "想确认上次谈到哪里，可以问 Where did we leave off? 换成自己一个人就说 pick up where I left off。"
+      ],
+      "tags": [
+        "workplace",
+        "meetings",
+        "跟进"
+      ],
+      "wordAnalysis": {
+        "textZh": "left 是 leave 的过去式；这里的 leave off 指停下，pick up 则指重新接着做。"
+      }
+    },
+    {
+      "id": "corroborate",
+      "term": "corroborate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "为……提供佐证；印证",
+      "explanationZh": "已有一种说法，又有来自其他渠道的证据与它吻合，让这套说法更可信。",
+      "examples": [
+        {
+          "en": "Newly discovered letters corroborate the historian's account of the strike.",
+          "zh": "新发现的信件印证了这位历史学家对那场罢工的记述。",
+          "scenarioZh": "用私人信件核对劳工史记载"
+        }
+      ],
+      "usageNotesZh": [
+        "常接 an account、a claim 或 testimony。提供佐证不等于把每个细节都证明了。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "历史研究"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 corroboration 指佐证。independent corroboration 强调佐证来自独立来源。"
+      }
+    },
+    {
+      "id": "qualify",
+      "term": "qualify",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "给（说法或结论）加上限定条件",
+      "explanationZh": "不是推翻原来的说法，而是补上一句，说明它只在什么范围内成立。",
+      "examples": [
+        {
+          "en": "The researchers qualify their conclusion by noting that the study covered only urban schools.",
+          "zh": "研究人员指出研究只涵盖了城市学校，以此限定了结论的适用范围。",
+          "scenarioZh": "辨认教育研究中的结论限制"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 qualify a claim 或 qualify a statement。这个用法直接接被限定的说法，区别于 qualify for（有资格获得）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "论证"
+      ],
+      "wordAnalysis": {
+        "textZh": "读到 with one qualification 时，qualification 可能指一项保留意见，而非资历。"
+      }
+    },
+    {
+      "id": "concede",
+      "term": "concede",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "让步承认；承认对方说得有道理",
+      "explanationZh": "在争论中承认对自己不利的一点，但不代表你接受对方的整个结论。",
+      "examples": [
+        {
+          "en": "The critic concedes that the plot is predictable but praises the dialogue.",
+          "zh": "这位评论家承认情节不难猜，却很欣赏剧中的对白。",
+          "scenarioZh": "辨认剧评中先让步再转折的写法"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 concede that 引出承认的事实。I concede your point. 表示“我承认你这点说得有道理”。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "文学评论"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 concession 可指让步；make a concession 表示作出让步。"
+      }
+    },
+    {
+      "id": "tenuous",
+      "term": "tenuous",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "（联系、依据等）薄弱的；牵强的",
+      "explanationZh": "两件事看似有关，但支撑这种联系的线索太少，难以据此下结论。",
+      "examples": [
+        {
+          "en": "The link between the poem and the author's childhood is tenuous at best.",
+          "zh": "这首诗和作者童年经历之间的联系，往好了说也很牵强。",
+          "scenarioZh": "评价传记材料对诗歌解读的支持力度"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 link、connection 和 evidence。at best 在这里强调即使最乐观地看，依据也不强。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "文学评论"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "preclude",
+      "term": "preclude",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "使……不可能；排除……的可能性",
+      "explanationZh": "某个条件让一种选择或解释不再可行，语气比“增加难度”强得多。",
+      "examples": [
+        {
+          "en": "The lack of rainfall data precludes a direct comparison between the two valleys.",
+          "zh": "由于缺少降雨数据，无法直接比较这两个山谷。",
+          "scenarioZh": "解释野外研究为何不能直接对比"
+        }
+      ],
+      "usageNotesZh": [
+        "可接名词或动名词，如 preclude drawing a firm conclusion；does not preclude 表示“并不排除”。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "自然科学"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "conflate",
+      "term": "conflate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "把不同的事物混为一谈",
+      "explanationZh": "两个概念确实相关，却被当成了同一回事，导致推理出现偏差。",
+      "examples": [
+        {
+          "en": "The report conflates access to the internet with the ability to use it effectively.",
+          "zh": "这份报告把能否上网和能否有效利用互联网混为一谈。",
+          "scenarioZh": "评议数字教育报告中的概念混淆"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 conflate A with B 或 conflate A and B，通常带有批评意味。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "社会科学"
+      ],
+      "wordAnalysis": {
+        "textZh": "conflation 是名词，如 the conflation of income and wealth 指把收入和财富混为一谈。"
+      }
+    },
+    {
+      "id": "belie",
+      "term": "belie",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "与……不符；掩盖……的真相",
+      "explanationZh": "看得见的表象让人产生一种印象，真实情况却恰好相反。",
+      "examples": [
+        {
+          "en": "The calm surface of the river belies the strength of the current below.",
+          "zh": "平静的河面让人看不出水下的暗流有多强。",
+          "scenarioZh": "自然随笔中描写水面与水下的反差"
+        }
+      ],
+      "usageNotesZh": [
+        "这个用法常把表象放在主语位置，把被掩盖的事实放在动词后面。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "自然写作"
+      ],
+      "wordAnalysis": {
+        "textZh": "写现在分词时，词尾 ie 变为 y 再加 ing，拼作 belying。"
+      }
+    },
+    {
+      "id": "discrepancy",
+      "term": "discrepancy",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "（本应相符的数据或说法之间的）出入",
+      "explanationZh": "两份记录说的是同一件事，按理应该对得上，实际却有差别。",
+      "examples": [
+        {
+          "en": "The archivist found a discrepancy between the ship's log and the passenger list.",
+          "zh": "档案员发现航海日志和乘客名单的记载有出入。",
+          "scenarioZh": "比对移民史档案中的航行记录"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a discrepancy between A and B；explain the discrepancy 是解释为什么对不上。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "历史研究"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "at-odds-with",
+      "term": "at odds with",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "与……不一致；与……相冲突",
+      "explanationZh": "新证据和原先的判断对不上，或两个人在某个问题上意见相左。",
+      "examples": [
+        {
+          "en": "The satellite images are at odds with earlier estimates of forest loss.",
+          "zh": "卫星图像显示的情况与此前对森林损失的估计不符。",
+          "scenarioZh": "用遥感影像核对森林面积变化"
+        }
+      ],
+      "usageNotesZh": [
+        "常接在 be 后。说人时可用 be at odds with someone over something，表示双方在某事上有分歧。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "自然科学"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "insofar-as",
+      "term": "insofar as",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "在……的范围内；就……而言",
+      "explanationZh": "作者只认可一个观点的某一部分，用后面的条件划出认可的范围。",
+      "examples": [
+        {
+          "en": "The analogy works only insofar as both systems store energy.",
+          "zh": "这个类比只在两个系统都能储存能量这一点上成立。",
+          "scenarioZh": "限定物理课上类比的适用范围"
+        }
+      ],
+      "usageNotesZh": [
+        "后接完整分句，常见于正式论述。only insofar as 特别强调超出这个范围就不成立。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "论证"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
