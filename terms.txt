@@ -87,6 +87,7 @@ as needed
 assigned seating
 assignment
 assignment deadline
+at odds with
 ATM
 ATM fee
 attendance
@@ -153,6 +154,7 @@ bedbugs
 beginner class
 beginner slope
 behind schedule
+belie
 bell pepper
 beneficiary
 benefits
@@ -224,6 +226,7 @@ braking distance
 branch number
 brand-name medication
 break time
+bring up
 bring your own
 broil
 broke
@@ -335,6 +338,7 @@ cheque hold
 chequing account
 childproof cap
 chills
+chime in
 chip and PIN
 chip in
 chipped tooth
@@ -400,12 +404,14 @@ comp
 complimentary breakfast
 compost bin
 compromised card
+concede
 concession stand
 concierge
 conditioner
 conference
 confirmation email
 confirmation number
+conflate
 conflict of interest
 connect service
 connecting bus
@@ -426,6 +432,7 @@ core
 corequisite
 corkage fee
 corresponding author
+corroborate
 cortisone cream
 cost an arm and a leg
 cottage
@@ -576,6 +583,7 @@ direct deposit
 direct deposit alert
 disconnect service
 discount code
+discrepancy
 dish rack
 dish soap
 dish towel
@@ -773,6 +781,7 @@ fitted sheet
 fitting room
 fixed interest rate
 fixed-term lease
+flag
 flag down
 flapper
 flare-up
@@ -856,6 +865,7 @@ give it a shot
 give or take
 give someone a shout
 give up your seat
+give you some time back
 glass cleaner
 glove compartment
 gloves
@@ -911,6 +921,7 @@ hang in there
 hangry
 happy hour
 hard inquiry
+hard stop
 hard water
 have a lot on your plate
 hazard lights
@@ -985,6 +996,7 @@ information desk
 ingredient list
 inhaler
 inseam
+insofar as
 institution number
 instructor
 insufficient funds
@@ -1017,6 +1029,7 @@ job posting
 join a call
 join the waitlist
 joint account
+jot down
 journal
 jug
 julienne
@@ -1059,6 +1072,7 @@ learning management system
 lease
 lease assignment
 lease renewal
+leave it there
 leave of absence
 leave request
 lecture
@@ -1217,6 +1231,7 @@ network coverage
 newcomer service
 newcomer services
 next departure
+next steps
 next stop
 nightcap
 nightstand
@@ -1399,6 +1414,7 @@ phone screening
 photocopy
 physical
 pick up
+pick up where we left off
 pickup location
 pickup notice
 pickup order
@@ -1458,6 +1474,7 @@ pre-authorized debit
 pre-authorized payment
 pre-order
 pre-washed
+preclude
 preheat
 preliminary results
 premiere
@@ -1526,6 +1543,7 @@ purchase interest
 put your name down
 putty knife
 qualifications
+qualify
 quantity limit
 queasy
 quiet floor
@@ -1544,6 +1562,7 @@ rear defroster
 rear-end
 rebate
 rebuttal
+recap
 receipt
 receipt number
 recess
@@ -1688,6 +1707,7 @@ rubber gloves
 rubberneck
 rubric
 run late
+run over
 run something by someone
 runners
 running late
@@ -2002,6 +2022,7 @@ tailgate
 take a number
 take out the garbage
 take over
+take this offline
 take with food
 takeout
 takeout container
@@ -2024,11 +2045,14 @@ tenant
 tenant insurance
 tenant rights
 tenderize
+tenuous
 terminal
 terminal station
 terrain park
 test result
 thank-you email
+that covers it
+that's all on my end
 thaw
 the usual
 the works
@@ -2204,6 +2228,7 @@ weatherstripping
 weekend service
 weekly special
 weigh
+weigh in
 weigh produce
 weight room
 well done
