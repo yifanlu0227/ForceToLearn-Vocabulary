@@ -56,6 +56,7 @@ Allen key
 allergen statement
 alteration
 aluminum foil
+ambivalent
 amenity
 amortization period
 annual checkup
@@ -84,10 +85,12 @@ area rug
 arrival board
 artificial flavour
 as needed
+assigned parking
 assigned seating
 assignment
 assignment deadline
 at odds with
+at the expense of
 ATM
 ATM fee
 attendance
@@ -108,8 +111,10 @@ available balance
 available credit
 available to start
 bachelor apartment
+back in
 back in stock
 back order
+back out
 background check
 backorder
 backseat driver
@@ -139,6 +144,7 @@ bank statement
 bank teller
 barbell
 barcode
+barrier arm
 base layer
 baseboard
 baseboard heater
@@ -183,6 +189,7 @@ blinds
 blinker
 blister
 block heater
+block in
 blocker
 blood test
 blood work
@@ -549,6 +556,7 @@ delivery estimate
 delivery fee
 delivery instructions
 delivery window
+dent
 dental appointment
 dental benefits
 dental clinic
@@ -593,7 +601,9 @@ disinfect
 disinfectant
 dispute a charge
 dissertation
+distort
 dive bar
+diverge
 doctor's note
 donate
 donation bin
@@ -669,6 +679,7 @@ elementary school
 elevator access
 elevator booking
 elevator outage
+elicit
 eligibility
 eligibility assessment
 eligibility requirement
@@ -710,6 +721,7 @@ ethics approval
 eviction
 eviction notice
 evidence
+evoke
 exact change
 exact fare
 exchange
@@ -934,6 +946,7 @@ health card
 heartburn
 heating
 heating outage
+height restriction
 helpline
 hem
 high beams
@@ -1037,6 +1050,7 @@ jump-start
 jump-start a car
 jumper cables
 junk drawer
+juxtapose
 keener
 keep someone in the loop
 key card
@@ -1302,6 +1316,7 @@ orientation
 original document
 original packaging
 original payment method
+ostensibly
 ottoman
 out of office
 out of stock
@@ -1325,6 +1340,7 @@ overdue fine
 overdue rent
 overhead bin
 overnight parking
+overshadow
 overtime
 overtime hours
 overtime pay
@@ -1358,6 +1374,7 @@ parking garage
 parking meter
 parking permit
 parking spot
+parking stall
 parking ticket
 part-time
 part-time position
@@ -1377,6 +1394,7 @@ pay date
 pay period
 pay raise
 pay rent
+pay station
 pay stub
 payday
 payee
@@ -1551,6 +1569,7 @@ quiet hours
 radiator
 rain check
 rain date
+ramp
 random screening
 rash
 raw meat
@@ -1744,6 +1763,7 @@ school council
 school registration
 scope
 scramble
+scrape
 scrape the windshield
 screen door
 screen share
@@ -1836,6 +1856,7 @@ sick note
 side dish
 side effect
 side effects
+side mirror
 sidewalk
 sidewalk clearing
 sift
@@ -1931,6 +1952,7 @@ stain
 stain remover
 stall
 stamp
+stark
 start a tab
 start date
 statement balance
@@ -2066,6 +2088,7 @@ throw blanket
 ticket machine
 ticket transfer
 tied up
+tight squeeze
 time-of-use rate
 timeline
 timesheet
@@ -2145,6 +2168,7 @@ U-turn
 unauthorized transaction
 under the weather
 undergraduate
+underground parking
 unfurnished
 union dues
 unit number
@@ -2174,6 +2198,7 @@ vacation request
 vacuum
 valance
 valid
+validate
 variable interest rate
 vegan
 vegetarian
