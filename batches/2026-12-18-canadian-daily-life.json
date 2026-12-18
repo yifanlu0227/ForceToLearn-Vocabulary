@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-parking-and-academic-contrasts",
+  "title": "公寓停车与车库通行｜TOEFL / SAT：描写、对比与观点表达",
+  "publishedOn": "2026-12-18",
+  "entries": [
+    {
+      "id": "assigned-parking",
+      "term": "assigned parking",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "固定车位安排",
+      "explanationZh": "物业给住户指定了车位，不是进车库后看哪儿空就停哪儿。",
+      "examples": [
+        {
+          "en": "Does the rent include assigned parking, or do I have to pay extra?",
+          "zh": "房租包含固定车位吗，还是得另付钱？",
+          "scenarioZh": "看房时确认停车条件"
+        }
+      ],
+      "usageNotesZh": [
+        "问具体是哪一格时用 Which spot is assigned to my unit? 这里的 unit 指你住的那套房。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "parking-stall",
+      "term": "parking stall",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "停车位",
+      "explanationZh": "停车场里划线分出的一格。公寓的车位分配表上常用编号标明是哪一格。",
+      "examples": [
+        {
+          "en": "The lease lists parking stall 42 on level P2.",
+          "zh": "租约上写的是地下二层的 42 号车位。",
+          "scenarioZh": "核对租约中的车位编号"
+        }
+      ],
+      "usageNotesZh": [
+        "stall number 指车位编号，日常交谈中也常说 parking spot。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": "stall 还可以指隔间或摊位，几种用法都有“单独划出的一小块地方”这层意思。"
+      }
+    },
+    {
+      "id": "underground-parking",
+      "term": "underground parking",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "地下停车设施；地下停车位",
+      "explanationZh": "房源介绍里看到这个说法，就知道车能停在地下，但还得另问是否收费。",
+      "examples": [
+        {
+          "en": "Is there underground parking for visitors in this building?",
+          "zh": "这栋楼有给访客用的地下车位吗？",
+          "scenarioZh": "朋友来访前询问前台"
+        }
+      ],
+      "usageNotesZh": [
+        "parking 在这里不可数；要说一个具体车位，用 an underground parking space。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ramp",
+      "term": "ramp",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "坡道",
+      "explanationZh": "车库里连接不同楼层的斜坡。指路时常用它来说明车该往上开还是往下开。",
+      "examples": [
+        {
+          "en": "Take the ramp down to P2 and turn left at the bottom.",
+          "zh": "沿坡道开到地下二层，到了坡底左转。",
+          "scenarioZh": "给第一次来车库的朋友指路"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 go up the ramp 或 go down the ramp；入口坡道可以说 entrance ramp。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "height-restriction",
+      "term": "height restriction",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "限高",
+      "explanationZh": "车库对进入车辆总高度的上限。车顶装了行李箱时尤其要留意入口标牌。",
+      "examples": [
+        {
+          "en": "What's the height restriction for the underground garage?",
+          "zh": "地下车库限高多少？",
+          "scenarioZh": "开厢式货车搬家前询问物业"
+        }
+      ],
+      "usageNotesZh": [
+        "说具体限高可用 a height restriction of two metres。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": "restriction 是 restrict（限制）的名词形式；restricted access 指出入受限。"
+      }
+    },
+    {
+      "id": "barrier-arm",
+      "term": "barrier arm",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "道闸杆",
+      "explanationZh": "车库出入口那根能抬起、落下的横杆，和整扇车库门不同。",
+      "examples": [
+        {
+          "en": "I tapped my fob, but the barrier arm didn't go up.",
+          "zh": "我刷了门禁扣，但道闸杆没抬起来。",
+          "scenarioZh": "在车库入口用对讲机求助"
+        }
+      ],
+      "usageNotesZh": [
+        "说杆子升起或落下用 go up 或 come down；请工作人员抬杆可说 Could you raise the barrier arm?"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "pay-station",
+      "term": "pay station",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "自助缴费机；缴费处",
+      "explanationZh": "停车场里集中交停车费的地方，有些机器要输入车牌号，有些要先扫停车票。",
+      "examples": [
+        {
+          "en": "The pay station by the elevators wouldn't accept my card.",
+          "zh": "电梯旁的缴费机刷不了我的卡。",
+          "scenarioZh": "离开停车场前向工作人员求助"
+        }
+      ],
+      "usageNotesZh": [
+        "在缴费机上付款用 pay at the pay station；按车牌缴费的机器上常见 pay by plate。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "validate",
+      "term": "validate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "确认停车优惠资格",
+      "explanationZh": "到商家或诊所登记停车信息，让停车费减免。具体能减多少要看对方的安排。",
+      "examples": [
+        {
+          "en": "Do you validate parking for patients who use the lot next door?",
+          "zh": "病人停在隔壁停车场，你们能帮忙减免停车费吗？",
+          "scenarioZh": "看完牙后询问前台"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 validate parking 或 validate a parking ticket。这里的 ticket 是停车凭条，不是罚单。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "facilities"
+      ],
+      "wordAnalysis": {
+        "textZh": "告示上的 parking validation 指办理停车费减免的手续，不保证全免。"
+      }
+    },
+    {
+      "id": "back-in",
+      "term": "back in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "倒车入位",
+      "explanationZh": "车尾先进车位，停好后车头朝外，离开时可以直接往前开。",
+      "examples": [
+        {
+          "en": "It's easier to back in when the spot across from mine is empty.",
+          "zh": "我对面的车位空着时，倒车入位就容易多了。",
+          "scenarioZh": "和邻居聊车库腾挪空间"
+        }
+      ],
+      "usageNotesZh": [
+        "后面说具体车位时用 back into a spot；不说地点时直接用 back in。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "back-out",
+      "term": "back out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "倒车退出",
+      "explanationZh": "车头朝里停好后，离开车位时要先向后倒。",
+      "examples": [
+        {
+          "en": "I had to wait for a delivery van to move before I could back out.",
+          "zh": "我得等一辆送货车挪开，才能倒车出去。",
+          "scenarioZh": "解释为什么没能马上驶离车位"
+        }
+      ],
+      "usageNotesZh": [
+        "说从哪里倒出来用 back out of a spot 或 back out of a driveway。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": "back out of a deal 是退出交易、反悔；区别要看 of 后面接的是地点还是约定。"
+      }
+    },
+    {
+      "id": "block-in",
+      "term": "block in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "把车堵在里面",
+      "explanationZh": "另一辆车停在出口方向，让本来停好的车没法开出来。",
+      "examples": [
+        {
+          "en": "Could you move your car? You're blocking me in.",
+          "zh": "能挪一下车吗？你的车挡住我了，我开不出去。",
+          "scenarioZh": "在共用车道请邻居挪车"
+        }
+      ],
+      "usageNotesZh": [
+        "说自己被堵住了用 I'm blocked in. 代词放中间，如 block someone in。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "tight-squeeze",
+      "term": "tight squeeze",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "空间刚够挤过去的情况",
+      "explanationZh": "两边几乎没有余地，车能过，人也能挤出去，但都很勉强。",
+      "examples": [
+        {
+          "en": "It's a tight squeeze between that pillar and the SUV.",
+          "zh": "那根柱子和那辆 SUV之间只够勉强挤过去。",
+          "scenarioZh": "判断能否从柱子和车之间通过"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 It's a tight squeeze. 也能形容一张小桌勉强坐下一群人。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "side-mirror",
+      "term": "side mirror",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "车外后视镜",
+      "explanationZh": "车身左右两侧的镜子，进窄车库时可能比车身更先碰到墙。",
+      "examples": [
+        {
+          "en": "I folded in the side mirrors after I parked so the neighbours could get by.",
+          "zh": "我停好车后把两侧的后视镜收了起来，方便邻居通过。",
+          "scenarioZh": "在狭窄的停车位给邻居留出通道"
+        }
+      ],
+      "usageNotesZh": [
+        "驾驶座一侧的镜子可以说 the driver's side mirror；车内正中那面通常叫 rear-view mirror。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "scrape",
+      "term": "scrape",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "蹭到；刮擦",
+      "explanationZh": "车身紧贴墙或柱子擦过去，表面可能留下一道长痕。",
+      "examples": [
+        {
+          "en": "I scraped the passenger door against a pillar in the garage.",
+          "zh": "我在车库里把副驾驶那侧的车门蹭到柱子上了。",
+          "scenarioZh": "向修车店描述刮擦经过"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 scrape A against B，A 是被刮擦的部位，B 是擦到的物体。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "dent",
+      "term": "dent",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "凹痕；瘪进去的一块",
+      "explanationZh": "车门被撞后表面陷了下去，即使漆没掉也可能看得出来。",
+      "examples": [
+        {
+          "en": "There's a small dent in the rear door, just below the handle.",
+          "zh": "后车门把手正下方有个小凹痕。",
+          "scenarioZh": "还租车前检查车身"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a dent in the door；如果只是表面有划痕，没有凹进去，用 scratch 更准确。"
+      ],
+      "tags": [
+        "parking",
+        "canadian-life",
+        "driving"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "evoke",
+      "term": "evoke",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "唤起（记忆、情感或意象）",
+      "explanationZh": "一个声音、一种气味或几行文字，让人脑海里浮现某个画面，或重新感受到某种情绪。",
+      "examples": [
+        {
+          "en": "The smell of woodsmoke evokes memories of winters at my grandparents' cabin.",
+          "zh": "柴火的烟味勾起了我在祖父母的小木屋过冬的回忆。",
+          "scenarioZh": "回忆录中用气味引出往事"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 evoke memories of 或 evoke a sense of，主语往往是引发感受的事物。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "memoir"
+      ],
+      "wordAnalysis": {
+        "textZh": "evocative 是形容词。an evocative description 指能让人产生丰富联想的描写。"
+      }
+    },
+    {
+      "id": "elicit",
+      "term": "elicit",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "引出；激起（回应或反应）",
+      "explanationZh": "通过提问、刺激或某种做法，让对方给出反应。重点在于实际引出了什么。",
+      "examples": [
+        {
+          "en": "Open-ended questions elicited longer responses from the children.",
+          "zh": "开放式问题让孩子们给出了更长的回答。",
+          "scenarioZh": "比较两种访谈提问方式"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 elicit a response from someone。引出可观察的回应常用 elicit，唤起回忆则常用 evoke。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "juxtapose",
+      "term": "juxtapose",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "把……并置以形成对照",
+      "explanationZh": "把原本分开的事物摆在一起，让读者或观众自己看出其中的差异或联系。",
+      "examples": [
+        {
+          "en": "The exhibition juxtaposes factory owners' portraits with photographs of the workers' homes.",
+          "zh": "展览把工厂主的肖像与工人住所的照片并置，形成对照。",
+          "scenarioZh": "评论工业史展览的布展方式"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 juxtapose A with B。分析文章时，A 和 B 也可以是前后相邻的两个场景。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 juxtaposition 表示并置，常用 the juxtaposition of A and B。"
+      }
+    },
+    {
+      "id": "stark",
+      "term": "stark",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "（对比或差异）鲜明的；显著的",
+      "explanationZh": "两种情况一放在一起，差别大得让人没法忽视，常带有令人不安的意味。",
+      "examples": [
+        {
+          "en": "Satellite images show a stark contrast between the two sides of the border.",
+          "zh": "卫星图像显示，边界两侧形成了鲜明的对比。",
+          "scenarioZh": "描述边界两侧植被覆盖的差异"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a stark contrast between A and B；说某事与另一事物截然不同，可用 stand in stark contrast to。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "geography"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ambivalent",
+      "term": "ambivalent",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "心情矛盾的；同时有相反感受的",
+      "explanationZh": "对一件事既看到让自己心动的地方，又有实在的顾虑，两种感受同时存在。",
+      "examples": [
+        {
+          "en": "Residents were ambivalent about the new rail line: they wanted faster commutes but feared rising rents.",
+          "zh": "居民对新铁路线心情矛盾：既希望通勤更快，又担心房租上涨。",
+          "scenarioZh": "分析居民对交通建设的态度"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 be ambivalent about 或 feel ambivalent about，后面可接名词或动名词。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "urban-studies"
+      ],
+      "wordAnalysis": {
+        "textZh": "ambivalent 是有相互冲突的感受，indifferent 则是觉得怎样都无所谓。"
+      }
+    },
+    {
+      "id": "ostensibly",
+      "term": "ostensibly",
+      "partsOfSpeech": [
+        "adverb"
+      ],
+      "definitionZh": "表面上；按公开的说法",
+      "explanationZh": "作者先交代别人给出的理由，同时暗示背后可能还有别的目的。",
+      "examples": [
+        {
+          "en": "The road was built ostensibly to connect villages, but it mainly served the mines.",
+          "zh": "修这条路名义上是为了连接各村庄，实际却主要为矿场服务。",
+          "scenarioZh": "分析历史上修建道路的动机"
+        }
+      ],
+      "usageNotesZh": [
+        "ostensibly to do something 常引出公开宣称的目的。这个词透露怀疑，但本身不能证明有人撒谎。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "overshadow",
+      "term": "overshadow",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "使相形失色；使得不到应有的关注",
+      "explanationZh": "一件事太抢眼，结果人们几乎没注意到另一件同样值得关心的事。",
+      "examples": [
+        {
+          "en": "The debate over the museum's cost overshadowed its educational value.",
+          "zh": "围绕博物馆造价的争论让人忽略了它的教育价值。",
+          "scenarioZh": "评论公共文化项目的新闻报道"
+        }
+      ],
+      "usageNotesZh": [
+        "A overshadows B 中，抢走注意力的是 A；强调被忽视的一方可说 B is overshadowed by A。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "media"
+      ],
+      "wordAnalysis": {
+        "textZh": "可以联想一棵大树把旁边的小树罩在阴影（shadow）里，小树就不那么显眼了。"
+      }
+    },
+    {
+      "id": "distort",
+      "term": "distort",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "歪曲；使失真",
+      "explanationZh": "材料本身可能没错，但取样、展示或转述的方式让人形成了偏离实际的印象。",
+      "examples": [
+        {
+          "en": "Leaving small farms out of the survey distorted the picture of rural incomes.",
+          "zh": "调查没有纳入小农场，导致对农村收入状况的描述失真。",
+          "scenarioZh": "讨论抽样偏差对调查结论的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "distort the facts 指歪曲事实；a distorted picture of 指对某事失真的呈现，不一定是故意的。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "social-science"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "diverge",
+      "term": "diverge",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "出现分歧；逐渐偏离",
+      "explanationZh": "原本接近的两条曲线、两种看法或两套预测，后来开始走向不同的方向。",
+      "examples": [
+        {
+          "en": "The two models give similar forecasts for the first week, but their predictions diverge after that.",
+          "zh": "两个模型对第一周的预测相近，之后的预测却出现了分歧。",
+          "scenarioZh": "比较两种气象模型的预测结果"
+        }
+      ],
+      "usageNotesZh": [
+        "说某个结果偏离另一个结果时用 diverge from；说人们在某问题上看法不同可用 views diverge on。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "natural-science"
+      ],
+      "wordAnalysis": {
+        "textZh": "diverge 强调越走越远，converge 则表示逐渐靠拢或趋于一致。"
+      }
+    },
+    {
+      "id": "at-the-expense-of",
+      "term": "at the expense of",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "以牺牲……为代价",
+      "explanationZh": "一方面获得了好处，另一方面却因此受损。这个说法把注意力放在被牺牲的部分。",
+      "examples": [
+        {
+          "en": "The film gains momentum at the expense of character development.",
+          "zh": "电影的节奏紧凑起来了，代价却是人物刻画不够充分。",
+          "scenarioZh": "影评中评价叙事速度与人物塑造的取舍"
+        }
+      ],
+      "usageNotesZh": [
+        "of 后接受损的一方，如 speed at the expense of accuracy，意思是为求速度而牺牲准确性。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "academic-reading",
+        "film"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
