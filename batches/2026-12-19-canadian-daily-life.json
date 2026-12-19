@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-office-lunch-and-causal-reasoning",
+  "title": "办公室带饭与简餐｜TOEFL / SAT：因果关系与影响程度",
+  "publishedOn": "2026-12-19",
+  "entries": [
+    {
+      "id": "meal-prep",
+      "term": "meal prep",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "提前备餐",
+      "explanationZh": "一次做好几顿饭，或先把食材洗切分好，工作日就能省下准备每餐的时间。",
+      "examples": [
+        {
+          "en": "I do my meal prep on Sundays so I can grab lunch on my way out.",
+          "zh": "我每周日提前备餐，这样出门时就能顺手带上午饭。",
+          "scenarioZh": "和同事聊工作日怎么解决午饭"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 do some meal prep；备餐用的分装盒叫 meal prep containers。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "meal-prep"
+      ],
+      "wordAnalysis": {
+        "textZh": "prep 是 preparation 的简写，也能作动词，如 prep the vegetables（准备蔬菜）。"
+      }
+    },
+    {
+      "id": "portion-out",
+      "term": "portion out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "把……分成若干份",
+      "explanationZh": "做好一大锅食物后，按每顿或每人需要的量分开装。",
+      "examples": [
+        {
+          "en": "I portioned out the chili into four containers for the week.",
+          "zh": "我把辣肉酱分装进四个盒子，留着这周吃。",
+          "scenarioZh": "把一锅饭菜分成几顿"
+        }
+      ],
+      "usageNotesZh": [
+        "代词放在中间，说 portion it out；分成等份可说 portion it out evenly。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "meal-prep"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "pack-a-lunch",
+      "term": "pack a lunch",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "准备好带出门的午饭",
+      "explanationZh": "把午饭装好带去上班、上学或郊游，不一定是自己做的热菜。",
+      "examples": [
+        {
+          "en": "Should I pack a lunch, or is the team going out to eat?",
+          "zh": "我要自己带午饭吗，还是大家一起出去吃？",
+          "scenarioZh": "入职前向同事打听午餐安排"
+        }
+      ],
+      "usageNotesZh": [
+        "pack my lunch 强调给自己准备；bring my lunch 则侧重把饭带来。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "meal-prep"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "leakproof",
+      "term": "leakproof",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "防漏的",
+      "explanationZh": "装汤或酱汁的盒子盖好后，即使在包里歪了，液体也不容易漏出来。",
+      "examples": [
+        {
+          "en": "Is this container leakproof enough for soup?",
+          "zh": "这个盒子装汤会不会漏？",
+          "scenarioZh": "在超市挑选带汤用的饭盒"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 a leakproof lid。airtight 强调不透气，买来装汤时要特别看是否防漏。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "meal-prep"
+      ],
+      "wordAnalysis": {
+        "textZh": "leak 是渗漏，-proof 在这里表示能防住某种东西，如 waterproof（防水的）。"
+      }
+    },
+    {
+      "id": "ice-pack",
+      "term": "ice pack",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "冰袋；冷藏用冰盒",
+      "explanationZh": "可以和饭盒一起放进午餐包里、帮食物保持低温的小冰袋或冷冻块。",
+      "examples": [
+        {
+          "en": "I forgot to put the ice pack back in the freezer last night.",
+          "zh": "我昨晚忘了把冰袋放回冷冻室。",
+          "scenarioZh": "早上收拾午餐包"
+        }
+      ],
+      "usageNotesZh": [
+        "可反复用的叫 a reusable ice pack；a bag of ice 通常指一袋散装冰块。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "meal-prep"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "break-room",
+      "term": "break room",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "员工休息室",
+      "explanationZh": "工作间隙可以坐下来喝咖啡、热饭或聊天的公共房间。",
+      "examples": [
+        {
+          "en": "There's a microwave in the break room across from reception.",
+          "zh": "前台对面的员工休息室里有台微波炉。",
+          "scenarioZh": "给新同事指热饭的地方"
+        }
+      ],
+      "usageNotesZh": [
+        "说人在休息室里用 in the break room。学校等单位也常说 staff room。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "cutlery",
+      "term": "cutlery",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "刀叉勺等餐具",
+      "explanationZh": "吃饭用的刀、叉、勺的统称。外卖结账页问你要不要餐具时常会看到这个词。",
+      "examples": [
+        {
+          "en": "Could you include some cutlery with my order? I'm eating at work.",
+          "zh": "能给我的订单配份餐具吗？我在公司吃。",
+          "scenarioZh": "取外卖时向店员要餐具"
+        }
+      ],
+      "usageNotesZh": [
+        "通常作不可数名词，说 some cutlery 或 a set of cutlery。只缺叉子就直接要 a fork。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "microwave-safe",
+      "term": "microwave-safe",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "可用于微波炉的",
+      "explanationZh": "饭盒、碗或盖子上的标识，说明该物件适合按说明放进微波炉使用。",
+      "examples": [
+        {
+          "en": "The bowl is microwave-safe, but what about the lid?",
+          "zh": "碗能放进微波炉，盖子也行吗？",
+          "scenarioZh": "热饭前核对容器标识"
+        }
+      ],
+      "usageNotesZh": [
+        "既能说 a microwave-safe bowl，也能问 Is this microwave-safe? 这个标识不代表能放进普通烤箱。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "heat-up",
+      "term": "heat up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "加热；热一热",
+      "explanationZh": "把冷的东西弄热，日常说热汤、热午饭时很常用。",
+      "examples": [
+        {
+          "en": "Can I heat up my lunch before you put yours in?",
+          "zh": "你把饭放进去之前，我能先热一下我的午饭吗？",
+          "scenarioZh": "午休时排队用微波炉"
+        }
+      ],
+      "usageNotesZh": [
+        "代词要放中间，说 heat it up。reheat 明确表示再加热一次，heat up 不要求之前热过。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "splatter",
+      "term": "splatter",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "飞溅；溅得到处都是",
+      "explanationZh": "浓汤或酱汁受热冒泡时，小液滴四处飞出去，常在周围留下斑点。",
+      "examples": [
+        {
+          "en": "The tomato sauce splattered all over the inside of the microwave.",
+          "zh": "番茄酱溅得微波炉里到处都是。",
+          "scenarioZh": "解释微波炉内壁上的污点"
+        }
+      ],
+      "usageNotesZh": [
+        "液体作主语时常用 splatter onto 或 splatter all over，后面接被溅到的地方。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "stir-in",
+      "term": "stir in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "加入并搅匀",
+      "explanationZh": "把一种配料加进已有的食物里，边搅边让它分布均匀。",
+      "examples": [
+        {
+          "en": "I stir in a spoonful of peanut butter while the oatmeal is still warm.",
+          "zh": "我趁燕麦粥还热乎时拌进一勺花生酱。",
+          "scenarioZh": "在茶水间准备早餐"
+        }
+      ],
+      "usageNotesZh": [
+        "stir in 后接新加的配料。要把两样都说出来，用 stir the peanut butter into the oatmeal。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "toaster-oven",
+      "term": "toaster oven",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "台式小烤箱",
+      "explanationZh": "有小烤架和前开门，能烤面包，也能把三明治表面的奶酪烤化。",
+      "examples": [
+        {
+          "en": "I warmed up a slice of pizza in the toaster oven at work.",
+          "zh": "我用公司的小烤箱热了一片披萨。",
+          "scenarioZh": "和同事聊怎么热披萨"
+        }
+      ],
+      "usageNotesZh": [
+        "用小烤箱说 in a toaster oven；普通插槽式烤面包机一般叫 toaster。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "wrap",
+      "term": "wrap",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "薄饼卷",
+      "explanationZh": "用一张软薄饼把肉、蔬菜和酱料卷起来，咖啡店或熟食柜台常把它和三明治摆在一起。",
+      "examples": [
+        {
+          "en": "Could you cut the chicken wrap in half for me?",
+          "zh": "能帮我把这个鸡肉卷切成两半吗？",
+          "scenarioZh": "在咖啡店买简餐"
+        }
+      ],
+      "usageNotesZh": [
+        "点一个说 a wrap，里面的馅放在前面，如 a veggie wrap（蔬菜卷）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": "wrap 作动词是“包起来”。菜单上的 wrap 指包好馅的成品，tortilla 则可以只是一张饼皮。"
+      }
+    },
+    {
+      "id": "stale",
+      "term": "stale",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "不新鲜的；放久了口感变差的",
+      "explanationZh": "面包搁久了发干变硬，或饼干开袋后失去酥脆感，都可以这样形容。",
+      "examples": [
+        {
+          "en": "The bagels in the break room have gone stale.",
+          "zh": "休息室里的贝果放久了，已经发干了。",
+          "scenarioZh": "提醒同事桌上的贝果不新鲜了"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 go stale。这个词强调失去新鲜口感，不等于已经发霉；发霉可以说 mouldy。"
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": "go 的过去式是 went，过去分词是 gone，所以说 went stale 或 has gone stale。"
+      }
+    },
+    {
+      "id": "clean-up-after-yourself",
+      "term": "clean up after yourself",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "自己用完后收拾干净",
+      "explanationZh": "在共用厨房或休息室里，把自己弄脏的地方擦净，餐具和垃圾也自己处理好。",
+      "examples": [
+        {
+          "en": "Please clean up after yourself and put your mug away.",
+          "zh": "请用完后自己收拾干净，把杯子放回去。",
+          "scenarioZh": "员工厨房的温馨提示"
+        }
+      ],
+      "usageNotesZh": [
+        "对一群人说时用 yourselves。说自己会收拾可以用 I'll clean up after myself."
+      ],
+      "tags": [
+        "canadian-life",
+        "office-kitchen",
+        "lunch"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "stem-from",
+      "term": "stem from",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "源于；由……引起",
+      "explanationZh": "先说观察到的结果，再往回追溯它的起因。",
+      "examples": [
+        {
+          "en": "Much of the disagreement stems from different definitions of poverty.",
+          "zh": "争议很大程度上源于各方对贫困的定义不同。",
+          "scenarioZh": "解释两份社会调查为何结论不一"
+        }
+      ],
+      "usageNotesZh": [
+        "A stems from B 表示 B 是原因，A 是结果。主语是单数时别漏掉 stems 里的 s。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "sociology"
+      ],
+      "wordAnalysis": {
+        "textZh": "可把问题想成一片叶子，沿着茎（stem）往回找，from 后面就是它的来处。"
+      }
+    },
+    {
+      "id": "give-rise-to",
+      "term": "give rise to",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "引发；使……产生",
+      "explanationZh": "某种条件或变化带来了新的现象、问题或做法，常用于正式论述。",
+      "examples": [
+        {
+          "en": "The expansion of the railways gave rise to new towns along the routes.",
+          "zh": "铁路网的扩张催生了沿线的新城镇。",
+          "scenarioZh": "描述交通发展对聚落的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "起因放在前面，结果放在 to 后面，如 give rise to concerns（引发担忧）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "这里变形的是 give，过去式是 gave，过去分词是 given；rise 是名词。"
+      }
+    },
+    {
+      "id": "spur",
+      "term": "spur",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "推动；激发",
+      "explanationZh": "一件事给了人们行动的动力，让原本进展缓慢的事情加快，或促使人开始行动。",
+      "examples": [
+        {
+          "en": "The drought spurred farmers to try less water-intensive crops.",
+          "zh": "干旱促使农民试种耗水量较低的作物。",
+          "scenarioZh": "讨论农业如何应对干旱"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 spur someone to do something，也可以直接接名词，如 spur innovation（推动创新）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "agriculture"
+      ],
+      "wordAnalysis": {
+        "textZh": "spur 作名词可指马刺。可以联想骑手用马刺催马向前，记住动词“促使”的意思。"
+      }
+    },
+    {
+      "id": "impede",
+      "term": "impede",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "妨碍；阻碍",
+      "explanationZh": "给行动或过程添了阻力，使它更难进行，但未必让它完全停下来。",
+      "examples": [
+        {
+          "en": "Thick sea ice impeded the expedition's progress along the coast.",
+          "zh": "厚厚的海冰阻碍了考察队沿海岸前进。",
+          "scenarioZh": "阅读极地考察日记"
+        }
+      ],
+      "usageNotesZh": [
+        "直接接受阻的事物，如 impede progress 或 impede access to a site，动词后不加 from。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "exploration"
+      ],
+      "wordAnalysis": {
+        "textZh": "相关名词 impediment 指障碍，常用 an impediment to growth（增长的障碍）。"
+      }
+    },
+    {
+      "id": "exacerbate",
+      "term": "exacerbate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "使（问题）加剧；使恶化",
+      "explanationZh": "原本就存在一个问题，另一个因素又让情况变得更糟。",
+      "examples": [
+        {
+          "en": "The closure of two bus routes exacerbated overcrowding on the subway.",
+          "zh": "两条公交线路停运，让地铁本已拥挤的情况更加严重。",
+          "scenarioZh": "分析交通调整带来的连锁反应"
+        }
+      ],
+      "usageNotesZh": [
+        "常接 an existing problem、tensions 或 inequality。若只是首次造成问题，用 cause 更贴切。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "transit"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "mitigate",
+      "term": "mitigate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "减轻（不利影响）；缓和",
+      "explanationZh": "问题可能依然存在，但采取一些措施后，它造成的损害没那么严重了。",
+      "examples": [
+        {
+          "en": "Trees planted along the street helped mitigate the effects of extreme heat.",
+          "zh": "沿街种下的树有助于减轻酷热带来的影响。",
+          "scenarioZh": "说明城市绿化的作用"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 mitigate the impact of 或 mitigate the risk of，不表示彻底消除。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "urban-studies"
+      ],
+      "wordAnalysis": {
+        "textZh": "mitigation 是相应的名词，如 flood mitigation 指减轻洪涝危害的措施或过程。"
+      }
+    },
+    {
+      "id": "offset",
+      "term": "offset",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "抵消；弥补",
+      "explanationZh": "一个因素带来的增减，被方向相反的另一种变化抵掉了一部分或全部。",
+      "examples": [
+        {
+          "en": "Lower heating bills partly offset the increase in rent.",
+          "zh": "暖气费下降，抵消了一部分房租上涨带来的额外开支。",
+          "scenarioZh": "比较两年的住房成本"
+        }
+      ],
+      "usageNotesZh": [
+        "partly offset 是部分抵消，fully offset 才是完全抵消；被动式常用 be offset by。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "economics"
+      ],
+      "wordAnalysis": {
+        "textZh": "offset 的过去式和过去分词通常仍是 offset，和 set 的变化一样。"
+      }
+    },
+    {
+      "id": "cumulative",
+      "term": "cumulative",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "累积的；逐步叠加的",
+      "explanationZh": "单次影响可能不大，但多次作用会叠加，最终要看合起来有多大。",
+      "examples": [
+        {
+          "en": "The study tracked the cumulative effect of repeated noise exposure on birdsong.",
+          "zh": "这项研究追踪了反复接触噪声对鸟鸣的累积影响。",
+          "scenarioZh": "介绍长期生态研究"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配是 cumulative effect 和 cumulative total。读图时要分清累计值和单期新增量。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 accumulation 表示积累，动词 accumulate 表示逐渐积累。"
+      }
+    },
+    {
+      "id": "contingent-on",
+      "term": "contingent on",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "取决于；以……为条件",
+      "explanationZh": "一件事能否发生还没定，要看某个条件能不能满足。",
+      "examples": [
+        {
+          "en": "The museum's expansion is contingent on securing a second grant.",
+          "zh": "博物馆能否扩建，取决于能否拿到第二笔资助。",
+          "scenarioZh": "说明文化项目的资金条件"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 be contingent on 加名词或动名词；正式文本中也会用 upon 代替 on。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "arts"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "disproportionately",
+      "term": "disproportionately",
+      "partsOfSpeech": [
+        "adverb"
+      ],
+      "definitionZh": "不成比例地；相对而言格外地",
+      "explanationZh": "某一群体所占的份额或承受的影响，和它的人数、资源等参照基准相比明显不相称。",
+      "examples": [
+        {
+          "en": "Small towns accounted for just 15% of the population but received a disproportionately large share of the funding.",
+          "zh": "小城镇人口只占总人口的 15%，得到的资金份额却远高于这一比例。",
+          "scenarioZh": "对比人口占比和拨款占比"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 disproportionately large 和 disproportionately affected。阅读时要找出用来比较的基准。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "cause-and-effect",
+        "statistics"
+      ],
+      "wordAnalysis": {
+        "textZh": "proportion 是比例，proportionate 表示相称，前缀 dis- 在这里表示不相称，-ly 构成副词。"
+      }
+    }
+  ]
+}
