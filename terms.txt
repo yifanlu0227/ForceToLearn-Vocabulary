@@ -232,6 +232,7 @@ box spring
 braking distance
 branch number
 brand-name medication
+break room
 break time
 bring up
 bring your own
@@ -365,6 +366,7 @@ clamshell
 class participation
 class schedule
 clean up a spill
+clean up after yourself
 cleaning fee
 cleaning supplies
 clearance
@@ -429,6 +431,7 @@ consent form
 construction notice
 contactless payment
 contaminated
+contingent on
 contract position
 contract term
 conveyor belt
@@ -492,6 +495,7 @@ crosswalk
 cruise control
 crutches
 cul-de-sac
+cumulative
 curb
 curbside pickup
 curdle
@@ -502,6 +506,7 @@ customs declaration
 customs duties
 cut someone off
 cut to the chase
+cutlery
 cutting board
 CVV
 daily limit
@@ -599,6 +604,7 @@ dishwasher detergent
 dishwasher-safe
 disinfect
 disinfectant
+disproportionately
 dispute a charge
 dissertation
 distort
@@ -722,6 +728,7 @@ eviction
 eviction notice
 evidence
 evoke
+exacerbate
 exact change
 exact fare
 exchange
@@ -875,6 +882,7 @@ ghost
 gift receipt
 give it a shot
 give or take
+give rise to
 give someone a shout
 give up your seat
 give you some time back
@@ -944,6 +952,7 @@ heads-up
 health benefits
 health card
 heartburn
+heat up
 heating
 heating outage
 height restriction
@@ -983,6 +992,7 @@ hypothermia
 hypothesis
 ice cleats
 ice melt
+ice pack
 ice pellets
 ice scraper
 Iced Capp
@@ -990,6 +1000,7 @@ icy
 icy conditions
 identity verification
 idle
+impede
 impulse buy
 in bulk
 in over your head
@@ -1081,6 +1092,7 @@ laundry pods
 laundry room
 layer up
 leak
+leakproof
 lean ground beef
 learning management system
 lease
@@ -1168,6 +1180,7 @@ matinee
 mattress topper
 may contain
 meal break
+meal prep
 meal program
 measuring cup
 meat counter
@@ -1188,6 +1201,7 @@ merge
 meter reading
 methodology
 microfiber cloth
+microwave-safe
 mid-peak hours
 midterm
 mildew
@@ -1204,6 +1218,7 @@ missed connection
 missed delivery
 missed dose
 missed payment
+mitigate
 mittens
 mixing bowl
 mobile banking
@@ -1283,6 +1298,7 @@ off-peak
 off-peak hours
 off-ramp
 office hours
+offset
 oil change
 ointment
 on sale
@@ -1347,6 +1363,7 @@ overtime pay
 overweight baggage
 P-trap
 PA day
+pack a lunch
 package room
 packed
 packed lunch
@@ -1472,6 +1489,7 @@ pool schedule
 pop
 port a number
 portfolio
+portion out
 post-credit scene
 postage
 postal code
@@ -1939,6 +1957,7 @@ spending limit
 spill the beans
 spin out
 splash pad
+splatter
 splinter
 split the bill
 split the check
@@ -1946,10 +1965,12 @@ spoiled
 sponge
 spotter
 sprain
+spur
 squeegee
 stacks
 stain
 stain remover
+stale
 stall
 stamp
 stark
@@ -1967,10 +1988,12 @@ status update
 statutory holiday
 stay hydrated
 steep
+stem from
 step stool
 stepladder
 stick shift
 still or sparkling
+stir in
 stir-fry
 stitches
 stock up
@@ -2099,6 +2122,7 @@ tire pressure
 tire tread
 tissue
 to-go box
+toaster oven
 toilet brush
 toilet cleaner
 toilet paper
@@ -2299,6 +2323,7 @@ workload
 workout
 workplace policy
 wound care
+wrap
 wrap up
 yard waste
 year-to-date earnings
