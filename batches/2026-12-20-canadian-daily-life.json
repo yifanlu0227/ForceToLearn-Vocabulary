@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "canadian-theatre-and-data-interpretation",
+  "title": "剧院观演｜TOEFL / SAT：数据解读",
+  "publishedOn": "2026-12-20",
+  "entries": [
+    {
+      "id": "seat-map",
+      "term": "seat map",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "座位图",
+      "explanationZh": "买票时用来查看座位分布、过道和舞台位置的图。",
+      "examples": [
+        {
+          "en": "The seat map shows a gap between seats 12 and 14.",
+          "zh": "座位图上显示，12 号和 14 号座位之间有空隙。",
+          "scenarioZh": "网上确认两个座位是否相邻"
+        }
+      ],
+      "usageNotesZh": [
+        "说某个位置在图上，用 on the seat map。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "row",
+      "term": "row",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "一排座位",
+      "explanationZh": "票面上用字母或数字标出你坐第几排，再看座号找位置。",
+      "examples": [
+        {
+          "en": "We're in row G, seats 8 and 9.",
+          "zh": "我们坐在 G 排的 8 号和 9 号。",
+          "scenarioZh": "进场后和朋友核对座位"
+        }
+      ],
+      "usageNotesZh": [
+        "说坐在某一排用 in，问第几排可以说 Which row are we in?"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "obstructed-view",
+      "term": "obstructed view",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "受遮挡的视野",
+      "explanationZh": "买票时看到这个提示，表示从那个座位看过去，有一部分舞台可能被挡住。",
+      "examples": [
+        {
+          "en": "These seats have an obstructed view because of the railing.",
+          "zh": "这几个座位的视线会被栏杆挡住。",
+          "scenarioZh": "比较票价不同的楼座"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 have an obstructed view of the stage，表示看舞台时视线受阻。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "obstruct 是“挡住”，obstruction 指挡在中间的障碍物或阻碍。"
+      }
+    },
+    {
+      "id": "rush-tickets",
+      "term": "rush tickets",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "演出当天限量发售的优惠票",
+      "explanationZh": "剧院有时会在演出当天放出一批便宜票，可能要排队，也可能在网上抢。",
+      "examples": [
+        {
+          "en": "Do you sell rush tickets online or only at the box office?",
+          "zh": "你们的当日优惠票网上也卖，还是只能到售票处买？",
+          "scenarioZh": "询问当日购票渠道"
+        }
+      ],
+      "usageNotesZh": [
+        "问开售时间可以说 What time do rush tickets go on sale?"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "sell-out",
+      "term": "sell out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "售罄；卖光",
+      "explanationZh": "说一场演出的票全卖完了，常直接拿那场演出作主语。",
+      "examples": [
+        {
+          "en": "The Saturday show sold out in ten minutes.",
+          "zh": "周六那场的票十分钟就卖光了。",
+          "scenarioZh": "解释为什么改看周日场"
+        }
+      ],
+      "usageNotesZh": [
+        "sell out 强调卖完的过程，be sold out 说的是已经没票的状态。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "sell 的过去式和过去分词都是 sold。"
+      }
+    },
+    {
+      "id": "will-call",
+      "term": "will call",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "预订票现场领取处",
+      "explanationZh": "票已经订好，到了剧院再去指定窗口领实体票。",
+      "examples": [
+        {
+          "en": "I left two tickets under your name at will call.",
+          "zh": "我在取票处给你留了两张票，报你的名字就能取。",
+          "scenarioZh": "告诉晚到的朋友去哪儿领票"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 pick up tickets at will call，也能看到 will call window 的标牌。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "late-seating",
+      "term": "late seating",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "迟到观众入场安排",
+      "explanationZh": "开演后才到，剧院可能要等到合适的场景转换时才放人进去。",
+      "examples": [
+        {
+          "en": "There's no late seating until the first scene ends.",
+          "zh": "第一场戏结束后，迟到的观众才能入座。",
+          "scenarioZh": "在门口询问何时可以进场"
+        }
+      ],
+      "usageNotesZh": [
+        "No late seating 表示开演后不再安排迟到观众入座。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "lobby",
+      "term": "lobby",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "门厅；大堂",
+      "explanationZh": "进了剧院大门、还没进观众席的公共区域，适合约人碰头。",
+      "examples": [
+        {
+          "en": "I'll meet you in the lobby by the stairs.",
+          "zh": "我在大堂楼梯旁等你。",
+          "scenarioZh": "约朋友在剧院里会合"
+        }
+      ],
+      "usageNotesZh": [
+        "说在大堂里用 in the lobby，具体位置可以接 by the entrance 等。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "playbill",
+      "term": "playbill",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "戏剧演出节目单",
+      "explanationZh": "拿到手可以查演员名单，看看某个角色是谁演的。",
+      "examples": [
+        {
+          "en": "I found the actor's name in the playbill.",
+          "zh": "我在节目单里找到了那位演员的名字。",
+          "scenarioZh": "散场后查演员姓名"
+        }
+      ],
+      "usageNotesZh": [
+        "查节目单上的文字用 in the playbill。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "bill 除了指账单，还能指演出阵容，top the bill 就是领衔演出。"
+      }
+    },
+    {
+      "id": "understudy",
+      "term": "understudy",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "替补演员",
+      "explanationZh": "平时就要排练某个角色，在原定演员不能上场时顶上。",
+      "examples": [
+        {
+          "en": "The understudy went on as Hamlet last night.",
+          "zh": "昨晚是替补演员上场演的哈姆雷特。",
+          "scenarioZh": "聊起昨晚的临时换角"
+        }
+      ],
+      "usageNotesZh": [
+        "说某个角色的替补可用 the understudy for 加角色名。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "dress-rehearsal",
+      "term": "dress rehearsal",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "带妆彩排",
+      "explanationZh": "正式演出前，演员穿上戏服，尽量按正式演出的流程排一遍。",
+      "examples": [
+        {
+          "en": "Parents can watch the dress rehearsal on Thursday.",
+          "zh": "家长可以观看周四的带妆彩排。",
+          "scenarioZh": "学校通知家长彩排安排"
+        }
+      ],
+      "usageNotesZh": [
+        "也能比喻正式行动前的演练，常搭配 a dress rehearsal for。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "rehearse 是“排练”，对应的名词是 rehearsal。"
+      }
+    },
+    {
+      "id": "stage-door",
+      "term": "stage door",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "剧院后台出入口",
+      "explanationZh": "演员和工作人员进出后台的门，通常和观众入口分开。",
+      "examples": [
+        {
+          "en": "The stage door is in the alley behind the theatre.",
+          "zh": "后台入口在剧院后面的小巷里。",
+          "scenarioZh": "给参加演出的朋友指路"
+        }
+      ],
+      "usageNotesZh": [
+        "在后台门口等人可以说 wait at the stage door。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "curtain-call",
+      "term": "curtain call",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "谢幕",
+      "explanationZh": "剧情已经结束，演员再走到台前向观众鞠躬致意。",
+      "examples": [
+        {
+          "en": "The director joined the cast for the curtain call.",
+          "zh": "导演和演员们一起上台谢幕。",
+          "scenarioZh": "回忆演出结束时的场面"
+        }
+      ],
+      "usageNotesZh": [
+        "演员出来谢幕常说 take a curtain call。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "可想成大幕（curtain）落下，掌声又把演员叫（call）了回来。"
+      }
+    },
+    {
+      "id": "standing-ovation",
+      "term": "standing ovation",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "起立鼓掌致意",
+      "explanationZh": "观众特别喜欢一场表演，纷纷站起来用掌声表达赞赏。",
+      "examples": [
+        {
+          "en": "The audience gave the pianist a standing ovation.",
+          "zh": "观众起立为钢琴家鼓掌。",
+          "scenarioZh": "描述音乐会现场反响"
+        }
+      ],
+      "usageNotesZh": [
+        "观众的角度用 give someone a standing ovation，表演者的角度用 receive one。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "backstage",
+      "term": "backstage",
+      "partsOfSpeech": [
+        "adverb"
+      ],
+      "definitionZh": "在后台；到后台",
+      "explanationZh": "说人在哪里候场，或演出后去了哪里，可以直接用这个词。",
+      "examples": [
+        {
+          "en": "We went backstage to thank the crew after the show.",
+          "zh": "演出结束后，我们到后台向工作人员道谢。",
+          "scenarioZh": "演出团队向幕后人员致谢"
+        }
+      ],
+      "usageNotesZh": [
+        "直接说 go backstage 或 wait backstage，前面不用加 to 或 at。"
+      ],
+      "tags": [
+        "canadian-life",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "outlier",
+      "term": "outlier",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "离群值；明显偏离群体的个例",
+      "explanationZh": "一组数据里有一个点离其他点特别远，值得单独看看原因，但不一定是错的。",
+      "examples": [
+        {
+          "en": "At 94 minutes, one commute was a clear outlier; the others took under 30 minutes.",
+          "zh": "有一次通勤用时94分钟，这个数值明显偏离了其他记录；其余几次都不到30分钟。",
+          "scenarioZh": "分析通勤时间记录"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 identify an outlier；要说明是否排除了离群值，可用 with or without outliers。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "skew",
+      "term": "skew",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "使结果偏向一边；扭曲",
+      "explanationZh": "样本里某一类人占比过高，调查结果就可能偏离整体情况。",
+      "examples": [
+        {
+          "en": "Surveying only weekday visitors could skew the results.",
+          "zh": "只调查工作日来访的人可能会使结果出现偏差。",
+          "scenarioZh": "评估博物馆问卷的取样方式"
+        }
+      ],
+      "usageNotesZh": [
+        "常接 results 或 figures；说明偏向哪一群体可用 be skewed towards。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "plateau",
+      "term": "plateau",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "趋于平稳；进入平台期",
+      "explanationZh": "一项指标走高之后，一段时间内几乎不再往上涨。",
+      "examples": [
+        {
+          "en": "After doubling in June, daily visits plateaued at about 800.",
+          "zh": "日访问量在六月翻了一番，之后稳定在约800次。",
+          "scenarioZh": "解读网站流量趋势"
+        }
+      ],
+      "usageNotesZh": [
+        "plateau at 后接稳定下来的数值，不是增加的幅度。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": "plateau 作名词也指高原。可把曲线先升高再走平的那一段想成高原的顶部。"
+      }
+    },
+    {
+      "id": "fluctuate",
+      "term": "fluctuate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "上下波动",
+      "explanationZh": "数值一会儿高一会儿低，单看起点和终点很容易漏掉中间的变化。",
+      "examples": [
+        {
+          "en": "Lake levels fluctuated by nearly a metre over the summer.",
+          "zh": "整个夏天，湖面水位上下波动了近一米。",
+          "scenarioZh": "描述湖泊监测记录"
+        }
+      ],
+      "usageNotesZh": [
+        "说波动幅度用 by，说上下限用 between A and B。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 fluctuation 常用于 price fluctuations，指价格波动。"
+      }
+    },
+    {
+      "id": "converge",
+      "term": "converge",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "逐渐趋同；趋于一致",
+      "explanationZh": "原本有差距的两组数值越靠越近，不一定已经相等。",
+      "examples": [
+        {
+          "en": "Graduation rates in the two districts began to converge after 2015.",
+          "zh": "2015年后，这两个学区的毕业率开始趋同。",
+          "scenarioZh": "比较教育统计图中的两条曲线"
+        }
+      ],
+      "usageNotesZh": [
+        "说多个估计值趋近同一个数，可用 converge on 加数值。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": "相反的趋势是 diverge，表示差距逐渐拉大。"
+      }
+    },
+    {
+      "id": "negligible",
+      "term": "negligible",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "小到可以忽略的",
+      "explanationZh": "差异确实存在，但小到不足以影响眼前的判断。",
+      "examples": [
+        {
+          "en": "The two routes differ in length, but the difference in fuel use is negligible.",
+          "zh": "两条路线长短不同，但油耗差异可以忽略不计。",
+          "scenarioZh": "对比运输路线的实测油耗"
+        }
+      ],
+      "usageNotesZh": [
+        "常修饰 difference、effect 或 cost；不能据此断言数值为零。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": "别和 negligent 混淆：后者形容人或行为疏忽大意。"
+      }
+    },
+    {
+      "id": "pronounced",
+      "term": "pronounced",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "显著的；很明显的",
+      "explanationZh": "某种差异或趋势特别突出，一看就能察觉。",
+      "examples": [
+        {
+          "en": "The drop in attendance was most pronounced among teenagers.",
+          "zh": "青少年群体的到场人数降幅最明显。",
+          "scenarioZh": "比较不同年龄段的参与情况"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a pronounced decline；这里强调变化明显，不表示做过统计显著性检验。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "mask",
+      "term": "mask",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "掩盖；使不易察觉",
+      "explanationZh": "看整体似乎没变化，拆开看才发现内部发生了很大的变化。",
+      "examples": [
+        {
+          "en": "Stable citywide rents masked sharp increases in several neighbourhoods.",
+          "zh": "全市租金总体平稳，掩盖了几个街区租金大幅上涨的情况。",
+          "scenarioZh": "解读全市与分区租金数据"
+        }
+      ],
+      "usageNotesZh": [
+        "常用总体指标作主语，后接被掩盖的变化，如 mask a decline。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "extrapolate",
+      "term": "extrapolate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "外推；根据已有数据推算",
+      "explanationZh": "把已观察到的规律延伸到还没观察过的时间或范围。",
+      "examples": [
+        {
+          "en": "It's risky to extrapolate from one summer's sales to the entire year.",
+          "zh": "只凭一个夏季的销售数据推算全年销量，风险很大。",
+          "scenarioZh": "评估季节性商品的销售预测"
+        }
+      ],
+      "usageNotesZh": [
+        "用 extrapolate from A to B 交代依据和推算范围。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": "interpolate 是在已知数据点之间估算，extrapolate 则推到已知范围以外。"
+      }
+    },
+    {
+      "id": "on-a-par-with",
+      "term": "on a par with",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "与……处于同一水平",
+      "explanationZh": "拿一个熟悉的对象当标尺，说明另一方在某方面与它相当。",
+      "examples": [
+        {
+          "en": "By 1920, literacy rates in the region were on a par with the national average.",
+          "zh": "到1920年，这一地区的识字率已与全国平均水平相当。",
+          "scenarioZh": "对照地方史料和全国统计数据"
+        }
+      ],
+      "usageNotesZh": [
+        "常接在 be 后面；比较时要让两边的指标对应，例如用当地工资对比全国平均工资。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "data-interpretation"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
