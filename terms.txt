@@ -119,6 +119,7 @@ background check
 backorder
 backseat driver
 backsplash
+backstage
 bag fee
 bag of milk
 baggage allowance
@@ -434,6 +435,7 @@ contaminated
 contingent on
 contract position
 contract term
+converge
 conveyor belt
 cool down
 cooling centre
@@ -500,6 +502,7 @@ curb
 curbside pickup
 curdle
 current balance
+curtain call
 curtain rod
 customer service desk
 customs declaration
@@ -634,6 +637,7 @@ drain
 drain snake
 drapes
 dredge
+dress rehearsal
 dressing on the side
 dripping faucet
 drive-thru
@@ -751,6 +755,7 @@ extension cord
 extension request
 exterminator
 extra blanket
+extrapolate
 extreme cold warning
 eye drops
 fabric softener
@@ -812,6 +817,7 @@ flip
 floss
 flu
 flu shot
+fluctuate
 flurries
 flyer
 fob access
@@ -1084,6 +1090,7 @@ late check-out
 late fee
 late payment
 late payment fee
+late seating
 late slip
 late submission
 laundry card
@@ -1135,6 +1142,7 @@ loan agreement
 loan payment
 loan period
 loan term
+lobby
 local anesthetic
 local bus
 local charity
@@ -1176,6 +1184,7 @@ markdown
 marked down
 marking scheme
 mash
+mask
 matinee
 mattress topper
 may contain
@@ -1253,6 +1262,7 @@ my two cents
 nasal congestion
 nasal spray
 neat
+negligible
 neighbourhood association
 net pay
 net weight
@@ -1291,6 +1301,7 @@ nurse practitioner
 nut-free
 Nutrition Facts table
 oat milk
+obstructed view
 occupant
 off the top of my head
 off-leash area
@@ -1301,6 +1312,7 @@ office hours
 offset
 oil change
 ointment
+on a par with
 on sale
 on the ball
 on the fence
@@ -1341,6 +1353,7 @@ out-of-pocket
 out-of-pocket expense
 outage map
 outlet
+outlier
 outreach program
 outstanding balance
 oven mitt
@@ -1468,10 +1481,12 @@ pitcher
 place a hold
 plagiarism
 plastic wrap
+plateau
 platform change
 platform edge
 platform number
 play it by ear
+playbill
 playground
 PLU sticker
 plumber
@@ -1550,6 +1565,7 @@ program requirements
 progress update
 promo code
 promotional rate
+pronounced
 proof of address
 proof of income
 proof of insurance
@@ -1739,6 +1755,7 @@ route diversion
 route map
 route number
 routing number
+row
 rowing machine
 rubber gloves
 rubberneck
@@ -1755,6 +1772,7 @@ runs large
 runs small
 runtime
 rush hour
+rush tickets
 salary
 salary expectations
 salary range
@@ -1796,6 +1814,7 @@ season
 season pass
 seat assignment
 seat available
+seat map
 seat number
 seat selection
 seat yourself
@@ -1811,6 +1830,7 @@ security tray
 seedless
 self-checkout
 self-service kiosk
+sell out
 sell-by date
 seminar
 send back
@@ -1892,6 +1912,7 @@ skate rental
 skate sharpening
 skating session
 sketchy
+skew
 ski goggles
 ski helmet
 ski hill
@@ -1968,11 +1989,13 @@ sprain
 spur
 squeegee
 stacks
+stage door
 stain
 stain remover
 stale
 stall
 stamp
+standing ovation
 stark
 start a tab
 start date
@@ -2193,6 +2216,7 @@ unauthorized transaction
 under the weather
 undergraduate
 underground parking
+understudy
 unfurnished
 union dues
 unit number
@@ -2290,6 +2314,7 @@ whiteout
 whole grain
 wide fit
 wide leg
+will call
 wilted
 wind chill
 window screen
