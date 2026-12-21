@@ -54,11 +54,14 @@ all-weather tires
 all-you-can-eat
 Allen key
 allergen statement
+allude to
 alteration
 aluminum foil
+ambiguity
 ambivalent
 amenity
 amortization period
+ankle
 annual checkup
 annual fee
 annual maximum
@@ -205,6 +208,7 @@ boarding gate
 boarding group
 boarding pass
 boarding time
+boards
 body aches
 body wash
 boil over
@@ -454,6 +458,7 @@ cough
 cough drop
 cough syrup
 counter service
+counterclockwise
 coupon
 course credit
 course enrolment
@@ -785,6 +790,7 @@ fender bender
 fever
 fever reducer
 field trip
+figure skates
 file a claim
 fill up
 final boarding call
@@ -838,6 +844,7 @@ for here or to go
 for sure
 foreign currency
 foreign transaction fee
+foreshadow
 formatting requirements
 fortified
 forwarding address
@@ -893,6 +900,7 @@ give someone a shout
 give up your seat
 give you some time back
 glass cleaner
+glide
 glove compartment
 gloves
 gluten-free
@@ -972,6 +980,7 @@ hit the road
 hit the sack
 hit the spot
 hit up
+hockey skates
 hold mail
 hold period
 hold the
@@ -1080,9 +1089,11 @@ lab
 lab meeting
 lab requisition
 lab section
+lace up
 ladle
 landlord
 lane swim
+lap
 last call
 last month's rent
 last train
@@ -1153,6 +1164,7 @@ long shot
 long story short
 long-distance call
 loonie
+lose your balance
 lost and found
 low balance alert
 low fat
@@ -1244,6 +1256,7 @@ monthly pass
 monthly statement
 mop
 mortgage pre-approval
+motif
 mould
 mould inspection
 mouldy
@@ -1505,6 +1518,7 @@ pop
 port a number
 portfolio
 portion out
+portray
 post-credit scene
 postage
 postal code
@@ -1592,6 +1606,7 @@ pull the cord
 pullover
 pumped
 purchase interest
+push off
 put your name down
 putty knife
 qualifications
@@ -1704,6 +1719,7 @@ residency requirement
 resident
 resident rate
 resistance band
+resonate with
 response letter
 rest break
 rest stop
@@ -1712,6 +1728,7 @@ restocking fee
 restoration time
 resubmit
 resume
+resurface
 return a book
 return address
 return counter
@@ -1757,6 +1774,7 @@ route number
 routing number
 row
 rowing machine
+rub
 rubber gloves
 rubberneck
 rubric
@@ -1908,6 +1926,7 @@ single room
 size chart
 size down
 size up
+skate guards
 skate rental
 skate sharpening
 skating session
@@ -1951,6 +1970,7 @@ snowfall warning
 snowmaking
 snowplow
 snowstorm
+snug
 soak
 soap scum
 social worker
@@ -2214,8 +2234,11 @@ Tylenol
 U-turn
 unauthorized transaction
 under the weather
+undercut
 undergraduate
 underground parking
+underscore
+understated
 understudy
 unfurnished
 union dues
@@ -2226,6 +2249,7 @@ unmute
 unofficial transcript
 unopened
 unpaid leave
+unreliable narrator
 unsweetened
 up in the air
 urgent care
@@ -2339,6 +2363,7 @@ withdraw from a program
 withdrawal alert
 withdrawal deadline
 withdrawal limit
+wobble
 wok
 word limit
 work order
