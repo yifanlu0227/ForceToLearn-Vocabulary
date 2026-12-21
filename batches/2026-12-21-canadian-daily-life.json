@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "community-skating-and-arts-criticism",
+  "title": "社区滑冰｜TOEFL / SAT：文学与艺术评论",
+  "publishedOn": "2026-12-21",
+  "entries": [
+    {
+      "id": "figure-skates",
+      "term": "figure skates",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "花样滑冰鞋",
+      "explanationZh": "在冰场租鞋时，想要冰刀前端带一排小齿的花滑鞋，可以这样说。",
+      "examples": [
+        {
+          "en": "Do you have figure skates in a size seven?",
+          "zh": "你们有七码的花滑鞋吗？",
+          "scenarioZh": "在租鞋柜台询问尺码"
+        }
+      ],
+      "usageNotesZh": [
+        "一双说 a pair of figure skates，单只才用 a figure skate。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "hockey-skates",
+      "term": "hockey skates",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "冰球鞋",
+      "explanationZh": "打冰球穿的冰鞋，刀刃前端不像花滑鞋那样带齿。",
+      "examples": [
+        {
+          "en": "Can I swap these figure skates for hockey skates?",
+          "zh": "我能把这双花滑鞋换成冰球鞋吗？",
+          "scenarioZh": "在柜台更换冰鞋类型"
+        }
+      ],
+      "usageNotesZh": [
+        "换装备常用 swap A for B，B 是想换到的那种。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "skate-guards",
+      "term": "skate guards",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "冰刀保护套",
+      "explanationZh": "套在冰刀上保护刀刃，冰场里常见的是走路时用的硬质刀套。",
+      "examples": [
+        {
+          "en": "I left my skate guards on the bench by the rink.",
+          "zh": "我把冰刀保护套落在冰场边的长椅上了。",
+          "scenarioZh": "向工作人员描述遗失物品"
+        }
+      ],
+      "usageNotesZh": [
+        "硬质刀套常叫 hard guards，吸水的软套常叫 soakers。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "lace-up",
+      "term": "lace up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "系好鞋带",
+      "explanationZh": "把鞋带拉紧系好，准备穿着鞋活动。",
+      "examples": [
+        {
+          "en": "Give me a minute to lace up my skates.",
+          "zh": "等我一分钟，我系一下冰鞋的鞋带。",
+          "scenarioZh": "朋友催促上冰"
+        }
+      ],
+      "usageNotesZh": [
+        "接代词时放在中间，说 lace them up。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": "lace 作名词可以指鞋带，如 My laces came undone. 表示鞋带松开了。"
+      }
+    },
+    {
+      "id": "snug",
+      "term": "snug",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "贴合的；松紧合适的",
+      "explanationZh": "形容鞋袜包住脚，没多少空隙，但也没有挤得难受。",
+      "examples": [
+        {
+          "en": "The boots feel snug around my heels, but my toes can still move.",
+          "zh": "这双靴子在脚跟处很合脚，脚趾也还能动。",
+          "scenarioZh": "试穿冰鞋时描述脚感"
+        }
+      ],
+      "usageNotesZh": [
+        "a snug fit 通常是正面评价；too tight 才明确表示过紧。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ankle",
+      "term": "ankle",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "脚踝",
+      "explanationZh": "小腿和脚相接的部位，试鞋时可以用它说清楚哪里不舒服。",
+      "examples": [
+        {
+          "en": "The top of the boot digs into my ankle when I bend my knees.",
+          "zh": "我一屈膝，靴口就硌脚踝。",
+          "scenarioZh": "向店员说明冰鞋哪里硌脚"
+        }
+      ],
+      "usageNotesZh": [
+        "说脚踝周围用 around the ankle，脚踝内侧用 the inside of the ankle。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "rub",
+      "term": "rub",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "摩擦；磨脚",
+      "explanationZh": "鞋里某个地方反复蹭皮肤，穿久了不舒服。",
+      "examples": [
+        {
+          "en": "The left skate rubs against my heel every time I push off.",
+          "zh": "我每次蹬冰，左脚的冰鞋都会磨脚跟。",
+          "scenarioZh": "解释为什么想换双冰鞋"
+        }
+      ],
+      "usageNotesZh": [
+        "可以说 The shoe rubs my heel，也可以用 rub against 指出摩擦的位置。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "boards",
+      "term": "boards",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "冰场围板",
+      "explanationZh": "冰面边缘的一圈挡板，初学者常沿着它慢慢滑。",
+      "examples": [
+        {
+          "en": "I stayed close to the boards for the first few minutes.",
+          "zh": "头几分钟我一直贴着围板滑。",
+          "scenarioZh": "初次上冰后和朋友聊天"
+        }
+      ],
+      "usageNotesZh": [
+        "指冰场四周的围板时通常用复数 the boards。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "push-off",
+      "term": "push off",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "蹬地或借力起步",
+      "explanationZh": "靠脚下一蹬或用手一推，让身体从静止开始移动。",
+      "examples": [
+        {
+          "en": "She pushed off with her left foot and glided across the ice.",
+          "zh": "她用左脚蹬了一下，滑过了冰面。",
+          "scenarioZh": "观察教练示范起步"
+        }
+      ],
+      "usageNotesZh": [
+        "with 后接发力的部位，from 后接借力的地方，如 push off from the wall。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "glide",
+      "term": "glide",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "平稳滑行",
+      "explanationZh": "靠已有的速度顺畅地往前滑，不用一直蹬冰。",
+      "examples": [
+        {
+          "en": "How far can you glide on one foot?",
+          "zh": "你能单脚滑多远？",
+          "scenarioZh": "和朋友练习单脚滑行"
+        }
+      ],
+      "usageNotesZh": [
+        "glide across the ice 强调滑过冰面，glide backwards 表示向后滑。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "wobble",
+      "term": "wobble",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "摇摇晃晃；晃动",
+      "explanationZh": "还没站稳，身体或脚左右晃，但不一定会摔倒。",
+      "examples": [
+        {
+          "en": "My legs started to wobble halfway around the rink.",
+          "zh": "滑到半圈时，我的腿开始打晃。",
+          "scenarioZh": "描述第一次绕场滑行"
+        }
+      ],
+      "usageNotesZh": [
+        "也能形容物件不稳，如 This table wobbles. 表示桌子晃。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "lose-your-balance",
+      "term": "lose your balance",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "失去平衡",
+      "explanationZh": "滑行或走路时身体突然不稳，可能得扶一下才能站住。",
+      "examples": [
+        {
+          "en": "I lost my balance on the turn but caught myself before I fell.",
+          "zh": "我转弯时失去了平衡，好在摔倒前稳住了。",
+          "scenarioZh": "讲述险些摔倒的经历"
+        }
+      ],
+      "usageNotesZh": [
+        "物主代词跟人变，如 she lost her balance；重新站稳可说 regain your balance。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": "lose 的过去式和过去分词都是 lost；别和表示“松的”的 loose 混淆。"
+      }
+    },
+    {
+      "id": "lap",
+      "term": "lap",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "绕场一圈",
+      "explanationZh": "沿着场地转一整圈，回到起点就算一圈。",
+      "examples": [
+        {
+          "en": "Let's do one more lap before we head home.",
+          "zh": "回家前我们再滑一圈吧。",
+          "scenarioZh": "和朋友商量什么时候收工"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 do a lap 或 skate a few laps；半圈是 half a lap。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "counterclockwise",
+      "term": "counterclockwise",
+      "partsOfSpeech": [
+        "adverb"
+      ],
+      "definitionZh": "逆时针方向地",
+      "explanationZh": "绕场滑行时，方向跟钟表指针转动的方向相反。",
+      "examples": [
+        {
+          "en": "Everyone was skating counterclockwise when we got there.",
+          "zh": "我们到的时候，大家都在逆时针滑。",
+          "scenarioZh": "确认冰场的滑行方向"
+        }
+      ],
+      "usageNotesZh": [
+        "直接接在动作后面，如 go counterclockwise；也可说 in a counterclockwise direction。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": "counter- 在这里表示“相反”，去掉它就是 clockwise（顺时针）。"
+      }
+    },
+    {
+      "id": "resurface",
+      "term": "resurface",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "重新整修表面；在冰场指整冰",
+      "explanationZh": "冰面滑久了会留下划痕和碎冰，工作人员会把表面重新处理平整。",
+      "examples": [
+        {
+          "en": "They'll resurface the ice between sessions.",
+          "zh": "他们会在两场之间整冰。",
+          "scenarioZh": "询问清场的原因"
+        }
+      ],
+      "usageNotesZh": [
+        "冰场时间表上的 ice resurfacing 指整冰时段。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skating"
+      ],
+      "wordAnalysis": {
+        "textZh": "不接宾语时还可表示“重新出现”，如 an old problem resurfaced（老问题又出现了）。"
+      }
+    },
+    {
+      "id": "allude-to",
+      "term": "allude to",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "暗指；间接提及",
+      "explanationZh": "作者没有直接点名，而是留下一点线索，让熟悉背景的读者自己认出来。",
+      "examples": [
+        {
+          "en": "The poem alludes to the flood without naming the river or the year.",
+          "zh": "这首诗暗指那场洪水，却没有写出河名或年份。",
+          "scenarioZh": "分析诗歌中的历史线索"
+        }
+      ],
+      "usageNotesZh": [
+        "to 后接暗指的对象，如 allude to a myth。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词是 allusion（暗指、典故），别和 illusion（错觉）混淆。"
+      }
+    },
+    {
+      "id": "foreshadow",
+      "term": "foreshadow",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "预示；为后文埋下伏笔",
+      "explanationZh": "故事前面一个不起眼的细节，提前暗示了后面会发生的事。",
+      "examples": [
+        {
+          "en": "The cracked window in the opening scene foreshadows the family's breakup.",
+          "zh": "开场时那扇有裂纹的窗户预示着这个家庭的破裂。",
+          "scenarioZh": "分析电影开头的镜头"
+        }
+      ],
+      "usageNotesZh": [
+        "用早先的线索作主语，后面直接接它预示的事件。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "可想成后面的事提前（fore-）投下了影子（shadow），让人先看见一点端倪。"
+      }
+    },
+    {
+      "id": "motif",
+      "term": "motif",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "反复出现的意象或元素",
+      "explanationZh": "同一种画面、声音或细节多次出现，把作品的不同部分联系起来。",
+      "examples": [
+        {
+          "en": "The motif of locked doors links the three stories.",
+          "zh": "紧锁的门这一反复出现的意象把三个故事串了起来。",
+          "scenarioZh": "比较短篇小说集中的意象"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 the motif of 加具体事物，指出重复出现的是什么。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "与之不同，theme 指作品探讨的主题，比如孤独。"
+      }
+    },
+    {
+      "id": "understated",
+      "term": "understated",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "含蓄的；克制的",
+      "explanationZh": "表演或设计没有刻意吸引注意，却能让人感受到其中的分量。",
+      "examples": [
+        {
+          "en": "Her understated performance makes the brief pause before the verdict especially moving.",
+          "zh": "她克制的表演让宣判前短暂的停顿格外动人。",
+          "scenarioZh": "评价演员处理情绪的方式"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 performance、humour 或 elegance，语气往往带有赞赏。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "undercut",
+      "term": "undercut",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "削弱；冲淡",
+      "explanationZh": "一个细节让原本有说服力的话或已经营造出的效果打了折扣。",
+      "examples": [
+        {
+          "en": "The cheerful music undercuts the tension of the chase.",
+          "zh": "轻快的音乐冲淡了追逐场面的紧张感。",
+          "scenarioZh": "评价电影配乐与画面的关系"
+        }
+      ],
+      "usageNotesZh": [
+        "除了气氛，也能削弱论证，如 undercut an argument。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "过去式和过去分词都写作 undercut，和 cut 的变化一样。"
+      }
+    },
+    {
+      "id": "ambiguity",
+      "term": "ambiguity",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "歧义；含义不明确之处",
+      "explanationZh": "一句话或一个结局有不止一种合理解读，作者没有把答案说死。",
+      "examples": [
+        {
+          "en": "The ambiguity of the final line leaves us unsure who is speaking.",
+          "zh": "最后一句含义不明，让我们无法确定说话的是谁。",
+          "scenarioZh": "讨论诗歌结尾的说话人"
+        }
+      ],
+      "usageNotesZh": [
+        "泛指含糊性时通常不可数；指出某一处歧义可说 an ambiguity。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容词是 ambiguous（有多种解释的）；ambivalent 则指对同一件事抱有矛盾心情。"
+      }
+    },
+    {
+      "id": "portray",
+      "term": "portray",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "刻画；描绘",
+      "explanationZh": "看作品怎样呈现一个人或群体，尤其是让读者觉得对方是什么样的人。",
+      "examples": [
+        {
+          "en": "The biography portrays the inventor as a skilled organizer rather than a lone genius.",
+          "zh": "这本传记把发明家刻画成一位出色的组织者，而非单打独斗的天才。",
+          "scenarioZh": "比较传记与流行说法"
+        }
+      ],
+      "usageNotesZh": [
+        "portray A as B 表示把 A 描绘成 B，不代表作者的描写一定符合事实。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 portrayal 常用于书评和影评，如 a vivid portrayal of village life（对乡村生活的生动描绘）。"
+      }
+    },
+    {
+      "id": "resonate-with",
+      "term": "resonate with",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "引起……的共鸣",
+      "explanationZh": "读者或观众在作品里认出了自己的经历或感受，因而被打动。",
+      "examples": [
+        {
+          "en": "The scene resonated with viewers who had grown up speaking two languages.",
+          "zh": "这一幕引起了从小就说两种语言的观众的共鸣。",
+          "scenarioZh": "分析观众对影片的反应"
+        }
+      ],
+      "usageNotesZh": [
+        "让打动人的内容作主语，with 后接产生共鸣的人。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "underscore",
+      "term": "underscore",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "凸显；强调",
+      "explanationZh": "某个具体细节让一个观点或差异变得更突出。",
+      "examples": [
+        {
+          "en": "The map underscores the gap in rail access between the coast and the interior.",
+          "zh": "这张地图凸显了沿海和内陆地区在铁路通达性上的差距。",
+          "scenarioZh": "解读历史展览中的交通地图"
+        }
+      ],
+      "usageNotesZh": [
+        "可直接接名词，也可接 how 引导的从句，如 underscore how quickly things changed。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "underscore 作名词是下划线符号（_），报邮箱地址时常用。"
+      }
+    },
+    {
+      "id": "unreliable-narrator",
+      "term": "unreliable narrator",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "不可靠的叙述者",
+      "explanationZh": "讲故事的人可能记错、误解或刻意隐瞒，读者不能把他的话全当事实。",
+      "examples": [
+        {
+          "en": "The diary reveals that the novel's unreliable narrator has left out an entire year.",
+          "zh": "日记揭示了这部小说中不可靠的叙述者漏讲了整整一年的事。",
+          "scenarioZh": "根据日记判断叙述是否可信"
+        }
+      ],
+      "usageNotesZh": [
+        "叙述者不一定是作者；讨论可信度时可问 What makes the narrator unreliable?"
+      ],
+      "tags": [
+        "toefl-sat",
+        "arts-criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
