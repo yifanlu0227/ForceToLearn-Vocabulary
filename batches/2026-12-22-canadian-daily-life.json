@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "restaurant-bookings-and-ecological-change",
+  "title": "餐厅订位与点餐｜TOEFL / SAT：生态变化",
+  "publishedOn": "2026-12-22",
+  "entries": [
+    {
+      "id": "book-a-table",
+      "term": "book a table",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "在餐厅订位",
+      "explanationZh": "提前请餐厅给你留一桌，通常要说清人数、日期和时间。",
+      "examples": [
+        {
+          "en": "Could I book a table for two for Christmas Eve?",
+          "zh": "我能订一张平安夜的两人桌吗？",
+          "scenarioZh": "打电话预订节日晚餐"
+        }
+      ],
+      "usageNotesZh": [
+        "两个 for 可以连用：for two 说人数，for Christmas Eve 说日期。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "dietary-restrictions",
+      "term": "dietary restrictions",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "饮食限制；忌口",
+      "explanationZh": "订位时餐厅想知道客人有哪些食物不能吃，以便提前安排。",
+      "examples": [
+        {
+          "en": "Does anyone in your group have any dietary restrictions?",
+          "zh": "你们当中有人需要忌口吗？",
+          "scenarioZh": "餐厅致电确认团体订位"
+        }
+      ],
+      "usageNotesZh": [
+        "回答时最好说清具体原因；如果是过敏，可以直接说 I’m allergic to 后接食物名。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": "diet 在这里指日常饮食，不是特指减肥；dietary 表示与饮食有关的。"
+      }
+    },
+    {
+      "id": "seating",
+      "term": "seating",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "餐厅安排的一轮用餐场次",
+      "explanationZh": "节日晚餐可能分几轮接待客人，订位时要选其中一个时段。",
+      "examples": [
+        {
+          "en": "The first seating is full, but we have room at eight.",
+          "zh": "第一轮已经订满了，不过八点那场还有位。",
+          "scenarioZh": "餐厅回复晚餐订位请求"
+        }
+      ],
+      "usageNotesZh": [
+        "这个意思可数，如 two seatings；outdoor seating 说的则是户外座位。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "bar-seating",
+      "term": "bar seating",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "吧台座位",
+      "explanationZh": "订位页面上选这种座位，通常是坐在吧台边，而不是单独占一张餐桌。",
+      "examples": [
+        {
+          "en": "Is the full dinner menu available with bar seating?",
+          "zh": "坐吧台也能点晚餐菜单上所有的菜吗？",
+          "scenarioZh": "确认吧台的点餐范围"
+        }
+      ],
+      "usageNotesZh": [
+        "口头问能否坐吧台，可以说 Can we sit at the bar?"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "high-top-table",
+      "term": "high-top table",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "高脚餐桌",
+      "explanationZh": "比普通餐桌高，通常配高脚凳，订位时可能单列为一种桌型。",
+      "examples": [
+        {
+          "en": "Could we have a regular table instead of a high-top table?",
+          "zh": "能给我们换张普通餐桌，不坐高脚桌吗？",
+          "scenarioZh": "入座前询问能否换桌"
+        }
+      ],
+      "usageNotesZh": [
+        "餐厅里常把桌子简称为 a high-top，复数是 high-tops。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "cancellation-fee",
+      "term": "cancellation fee",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "取消预订的手续费",
+      "explanationZh": "订好位又临时取消，餐厅可能会按预订条款收一笔钱。",
+      "examples": [
+        {
+          "en": "Is there a cancellation fee if we cancel the morning of our reservation?",
+          "zh": "如果我们在用餐当天早上取消，要收手续费吗？",
+          "scenarioZh": "订位前确认取消条款"
+        }
+      ],
+      "usageNotesZh": [
+        "餐厅收费说 charge a cancellation fee，免收则说 waive the fee。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": "cancellation 是 cancel 的名词形式，拼写时注意中间有两个 l。"
+      }
+    },
+    {
+      "id": "minimum-spend",
+      "term": "minimum spend",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "最低消费额",
+      "explanationZh": "订某些桌位或包间时，餐厅要求消费至少达到一个金额。",
+      "examples": [
+        {
+          "en": "Is the $100 minimum spend per table or per person?",
+          "zh": "这100加元的最低消费是每桌算还是每人算？",
+          "scenarioZh": "确认节日订位的消费门槛"
+        }
+      ],
+      "usageNotesZh": [
+        "常见写法是 a minimum spend of 加金额；它指消费门槛，不一定是额外费用。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "tasting-menu",
+      "term": "tasting menu",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "品鉴菜单",
+      "explanationZh": "厨师安排一连串分量较小的菜，让客人一顿饭尝到多种风味。",
+      "examples": [
+        {
+          "en": "How long does the six-course tasting menu usually take?",
+          "zh": "六道菜的品鉴套餐一般要吃多久？",
+          "scenarioZh": "估算晚餐后能否赶上演出"
+        }
+      ],
+      "usageNotesZh": [
+        "想问能否只让一人点品鉴套餐，可以问 Does the whole table have to order it?"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "course",
+      "term": "course",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "一道菜；一轮上菜",
+      "explanationZh": "正式用餐时，前菜、主菜、甜点可以各算一轮，一轮也可能端上好几盘。",
+      "examples": [
+        {
+          "en": "The soup and salad came together as one course.",
+          "zh": "汤和沙拉是一起上的，算一道。",
+          "scenarioZh": "确认套餐的上菜顺序"
+        }
+      ],
+      "usageNotesZh": [
+        "说有几道菜用 three courses；放在 meal 前作定语则写 a three-course meal。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "starter",
+      "term": "starter",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "前菜；开胃菜",
+      "explanationZh": "正餐开始时先上的小份菜，比如一小碗汤。",
+      "examples": [
+        {
+          "en": "Could we share the crab cakes as a starter?",
+          "zh": "我们能点一份蟹饼当作前菜分着吃吗？",
+          "scenarioZh": "两人商量合点前菜"
+        }
+      ],
+      "usageNotesZh": [
+        "菜单上的 starters 和 appetizers 通常都指前菜。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "main-course",
+      "term": "main course",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "主菜",
+      "explanationZh": "一顿饭里最主要的一道，通常在前菜后、甜点前上。",
+      "examples": [
+        {
+          "en": "For my main course, I'll have the trout.",
+          "zh": "我的主菜要鳟鱼。",
+          "scenarioZh": "服务员记录套餐选择"
+        }
+      ],
+      "usageNotesZh": [
+        "加拿大英语菜单上的 entrée 通常指主菜，别把它当成前菜。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "a-la-carte",
+      "term": "à la carte",
+      "partsOfSpeech": [
+        "adverb"
+      ],
+      "definitionZh": "按单品点餐；单点",
+      "explanationZh": "不选固定套餐，而是自己挑菜，每样按各自的价格算。",
+      "examples": [
+        {
+          "en": "Can we order à la carte tonight, or is it just the holiday menu?",
+          "zh": "今晚能单点吗，还是只有节日套餐？",
+          "scenarioZh": "确认平安夜的点餐方式"
+        }
+      ],
+      "usageNotesZh": [
+        "也可放在名词前，如 an à la carte menu（单点菜单）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "still-water",
+      "term": "still water",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "无气水",
+      "explanationZh": "服务员问喝哪种水时，这个选项表示不带气泡，并不说明水是瓶装的还是免费的。",
+      "examples": [
+        {
+          "en": "Could we get a bottle of still water for the table?",
+          "zh": "能给我们这桌来一瓶无气水吗？",
+          "scenarioZh": "为同桌客人点水"
+        }
+      ],
+      "usageNotesZh": [
+        "想要自来水可以明确说 tap water；想要气泡水则说 sparkling water。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": "still 作形容词有“静止的”意思，在这里不是表示“仍然”的副词。"
+      }
+    },
+    {
+      "id": "complimentary",
+      "term": "complimentary",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "免费赠送的",
+      "explanationZh": "餐厅提供某样东西但不另收钱，比如餐前的面包。",
+      "examples": [
+        {
+          "en": "Is the bread complimentary, or is there a charge for it?",
+          "zh": "面包是免费送的，还是要另外收费？",
+          "scenarioZh": "确认餐前面包是否收费"
+        }
+      ],
+      "usageNotesZh": [
+        "常放在名词前，如 complimentary breakfast（免费早餐）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": "别和 complementary 混淆：后者表示“互补的”，例如 complementary flavours 指相得益彰的风味。"
+      }
+    },
+    {
+      "id": "box-up",
+      "term": "box up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "把食物装盒打包",
+      "explanationZh": "在餐厅没吃完，想请服务员把剩下的菜装进盒子带走。",
+      "examples": [
+        {
+          "en": "Could you box up the rest of the pasta for me?",
+          "zh": "能帮我把剩下的意面打包吗？",
+          "scenarioZh": "吃完晚餐准备离店"
+        }
+      ],
+      "usageNotesZh": [
+        "宾语是代词时放在中间，说 Could you box it up?"
+      ],
+      "tags": [
+        "canadian-life",
+        "dining"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "dwindle",
+      "term": "dwindle",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "逐渐减少；日渐缩小",
+      "explanationZh": "原本还有不少的东西一点点变少，往往已经所剩不多。",
+      "examples": [
+        {
+          "en": "By late summer, the caribou herd had dwindled to just twelve animals.",
+          "zh": "到了夏末，这群驯鹿已经减少到只剩十二只。",
+          "scenarioZh": "比较不同季节的野外观察记录"
+        }
+      ],
+      "usageNotesZh": [
+        "dwindle to 后接最后剩下的数量；dwindling supplies 指越来越少的物资。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "deplete",
+      "term": "deplete",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "大量消耗；使储量锐减",
+      "explanationZh": "资源被持续取用，剩下的量明显变少，但不一定完全用光。",
+      "examples": [
+        {
+          "en": "Decades of irrigation have depleted the region's groundwater reserves.",
+          "zh": "几十年的灌溉使这一地区的地下水储量大幅减少。",
+          "scenarioZh": "解释农业用水对地下水的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "主语通常是消耗资源的活动，宾语常是 reserves、stocks 或 supplies。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 depletion 常见于 resource depletion（资源消耗）和 ozone depletion（臭氧损耗）。"
+      }
+    },
+    {
+      "id": "replenish",
+      "term": "replenish",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "补充消耗掉的东西；补给",
+      "explanationZh": "原来的储备少了，又有新的来源把它补回来。",
+      "examples": [
+        {
+          "en": "Spring floods replenish the shallow ponds where frogs breed.",
+          "zh": "春季洪水为青蛙繁殖的浅塘补充了水源。",
+          "scenarioZh": "描述湿地的季节性水量变化"
+        }
+      ],
+      "usageNotesZh": [
+        "可说 replenish A with B，A 是要补充的储备或容器，B 是补进去的东西。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "withstand",
+      "term": "withstand",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "经受住；抵挡住",
+      "explanationZh": "面对压力、冲击或恶劣条件，仍能保持完整或继续运作。",
+      "examples": [
+        {
+          "en": "The older trees withstood the storm, but several saplings snapped.",
+          "zh": "老树经受住了风暴，几棵小树却折断了。",
+          "scenarioZh": "记录风暴过后的林地状况"
+        }
+      ],
+      "usageNotesZh": [
+        "直接接承受的事物，如 withstand pressure，不需要另加介词。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "与 stand 变成 stood 一样，withstand 的过去式和过去分词都是 withstood。"
+      }
+    },
+    {
+      "id": "dormant",
+      "term": "dormant",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "休眠的；暂时不活跃的",
+      "explanationZh": "一段时间里看不出生长或活动，但条件合适时仍可能恢复。",
+      "examples": [
+        {
+          "en": "The seeds can lie dormant in the soil for years before they sprout.",
+          "zh": "这些种子可以在土里休眠多年才发芽。",
+          "scenarioZh": "解释雨后突然长出的野花"
+        }
+      ],
+      "usageNotesZh": [
+        "常与 lie、remain 连用，也能形容暂时搁置的计划。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 dormancy 表示休眠状态，break dormancy 指结束休眠。"
+      }
+    },
+    {
+      "id": "encroach-on",
+      "term": "encroach on",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "逐步侵占；蚕食",
+      "explanationZh": "一种活动慢慢越过原有边界，挤占别的生物或人所需要的空间。",
+      "examples": [
+        {
+          "en": "New housing developments are encroaching on the wetland.",
+          "zh": "新建住宅区正逐步侵占这片湿地。",
+          "scenarioZh": "比较历年城市边界地图"
+        }
+      ],
+      "usageNotesZh": [
+        "也可以指时间被挤占，如 work encroaches on family time。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 encroachment 也常接 on，如 urban encroachment on farmland（城市对农田的侵占）。"
+      }
+    },
+    {
+      "id": "displace",
+      "term": "displace",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "挤走；取代",
+      "explanationZh": "新来的种类占据有限空间或资源，使原来的种类失去位置。",
+      "examples": [
+        {
+          "en": "Along the river, a fast-growing vine has displaced several native plants.",
+          "zh": "在河岸边，一种生长迅速的藤蔓已经挤走了好几种本地植物。",
+          "scenarioZh": "分析河岸植被变化"
+        }
+      ],
+      "usageNotesZh": [
+        "用 A displaces B 时，A 是占据位置的一方，B 是被挤走的一方。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "别和 misplace 混淆：misplace 通常指把东西放错地方，一时找不到。"
+      }
+    },
+    {
+      "id": "susceptible-to",
+      "term": "susceptible to",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "容易受……影响的；易遭受……的",
+      "explanationZh": "同样的外部条件下，有些对象更容易受到不利影响。",
+      "examples": [
+        {
+          "en": "Young trees are especially susceptible to frost damage.",
+          "zh": "幼树尤其容易遭受冻害。",
+          "scenarioZh": "说明苗圃春季受损的原因"
+        }
+      ],
+      "usageNotesZh": [
+        "to 是介词，可接名词或动名词，如 susceptible to flooding。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "对应的名词是 susceptibility，表示易受影响的程度。"
+      }
+    },
+    {
+      "id": "resilient",
+      "term": "resilient",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "受冲击后能恢复的；有韧性的",
+      "explanationZh": "一个人、群体或生态系统受到冲击后，仍能恢复正常状态或功能。",
+      "examples": [
+        {
+          "en": "The reef proved surprisingly resilient, recovering within five years of the storm.",
+          "zh": "这片珊瑚礁的恢复能力出人意料，风暴过后五年内就恢复了。",
+          "scenarioZh": "讨论风暴后的珊瑚礁监测结果"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 resilient to 加干扰因素，如 resilient to drought。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "resistance 偏重受冲击时能顶住，resilience 则常强调受冲击后能恢复。"
+      }
+    },
+    {
+      "id": "give-way-to",
+      "term": "give way to",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "逐渐被……取代；让位于",
+      "explanationZh": "沿路观察或按时间描述时，用它把先出现的景象自然过渡到后面的景象。",
+      "examples": [
+        {
+          "en": "As we climbed, dense forest gave way to open grassland.",
+          "zh": "随着我们往上爬，茂密的森林逐渐变成了开阔的草地。",
+          "scenarioZh": "记录不同海拔的植被分布"
+        }
+      ],
+      "usageNotesZh": [
+        "A gives way to B 表示从 A 过渡到 B；可以写空间变化，也可以写季节更替。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "短语里变化的是 give，过去式是 gave，过去分词是 given。"
+      }
+    }
+  ]
+}
