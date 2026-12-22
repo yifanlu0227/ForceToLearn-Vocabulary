@@ -146,6 +146,7 @@ bank branch
 bank draft
 bank statement
 bank teller
+bar seating
 barbell
 barcode
 barrier arm
@@ -215,6 +216,7 @@ boil over
 boil water advisory
 bok choy
 bonus
+book a table
 book an appointment
 book drop
 booking confirmation
@@ -234,6 +236,7 @@ bounced cheque
 bowling
 box office
 box spring
+box up
 braking distance
 branch number
 brand-name medication
@@ -294,6 +297,7 @@ camera-ready
 campus
 campus card
 cancel a transfer
+cancellation fee
 cancellation policy
 cancelled
 candidate
@@ -415,6 +419,7 @@ community program
 commute
 commuter train
 comp
+complimentary
 complimentary breakfast
 compost bin
 compromised card
@@ -460,6 +465,7 @@ cough syrup
 counter service
 counterclockwise
 coupon
+course
 course credit
 course enrolment
 course instructor
@@ -584,6 +590,7 @@ deodorant
 department
 departure board
 dependency
+deplete
 deposit
 deposit limit
 deposit refund
@@ -596,6 +603,7 @@ device financing
 dice
 dietary fibre
 dietary restriction
+dietary restrictions
 dig out
 dimmer switch
 dine-in
@@ -612,6 +620,7 @@ dishwasher detergent
 dishwasher-safe
 disinfect
 disinfectant
+displace
 disproportionately
 dispute a charge
 dissertation
@@ -626,6 +635,7 @@ donation drive
 door crasher
 doors open
 doorstop
+dormant
 dosage
 dose
 double room
@@ -676,6 +686,7 @@ dust
 dustpan
 Dutch oven
 duvet
+dwindle
 e-ticket
 e-transfer
 early cancellation fee
@@ -712,6 +723,7 @@ employment contract
 empty stomach
 en-suite laundry
 encore
+encroach on
 end cap
 end credits
 endorsement
@@ -898,6 +910,7 @@ give or take
 give rise to
 give someone a shout
 give up your seat
+give way to
 give you some time back
 glass cleaner
 glide
@@ -973,6 +986,7 @@ height restriction
 helpline
 hem
 high beams
+high-top table
 hinge
 hiring manager
 hit it off
@@ -1183,6 +1197,7 @@ mail forwarding
 mail in
 mailbox
 mailroom
+main course
 maintenance request
 maintenance staff
 major
@@ -1231,6 +1246,7 @@ mince
 minimum balance
 minimum payment
 minimum purchase
+minimum spend
 minor
 minor revision
 minutes
@@ -1698,6 +1714,7 @@ replacement bus
 replacement card
 replacement cost
 replacement stop
+replenish
 replication study
 report a problem
 report an outage
@@ -1718,6 +1735,7 @@ reserve
 residency requirement
 resident
 resident rate
+resilient
 resistance band
 resonate with
 response letter
@@ -1836,6 +1854,7 @@ seat map
 seat number
 seat selection
 seat yourself
+seating
 second interview
 secondary school
 secondary source
@@ -2019,6 +2038,7 @@ standing ovation
 stark
 start a tab
 start date
+starter
 statement balance
 statement date
 statement period
@@ -2036,6 +2056,7 @@ step stool
 stepladder
 stick shift
 still or sparkling
+still water
 stir in
 stir-fry
 stitches
@@ -2091,6 +2112,7 @@ supply teacher
 support group
 supporting documents
 surcharge
+susceptible to
 suspicious transaction
 swab
 swamped
@@ -2122,6 +2144,7 @@ tap water
 tapered leg
 tarp
 task owner
+tasting menu
 taxable benefit
 tea towel
 teaching assistant
@@ -2363,6 +2386,7 @@ withdraw from a program
 withdrawal alert
 withdrawal deadline
 withdrawal limit
+withstand
 wobble
 wok
 word limit
@@ -2385,3 +2409,4 @@ zip up
 zip-up
 zone out
 zucchini
+à la carte
