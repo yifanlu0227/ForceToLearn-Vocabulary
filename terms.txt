@@ -96,6 +96,7 @@ at odds with
 at the expense of
 ATM
 ATM fee
+attach
 attendance
 attendance policy
 audio description
@@ -242,6 +243,7 @@ branch number
 brand-name medication
 break room
 break time
+breakdown
 bring up
 bring your own
 broil
@@ -275,6 +277,7 @@ bus bay
 bus shelter
 bus stop
 business day
+business purpose
 butcher
 buy one get one
 buy one get one free
@@ -428,6 +431,7 @@ concession stand
 concierge
 conditioner
 conference
+conference rate
 confirmation email
 confirmation number
 conflate
@@ -456,6 +460,7 @@ corresponding author
 corroborate
 cortisone cream
 cost an arm and a leg
+cost centre
 cottage
 cottage cheese
 cotton swab
@@ -513,6 +518,7 @@ curb
 curbside pickup
 curdle
 current balance
+curtail
 curtain call
 curtain rod
 customer service desk
@@ -598,6 +604,7 @@ deposit slip
 designated driver
 desk rejection
 destination sign
+deter
 detour
 device financing
 dice
@@ -620,6 +627,7 @@ dishwasher detergent
 dishwasher-safe
 disinfect
 disinfectant
+disparity
 displace
 disproportionately
 dispute a charge
@@ -692,6 +700,7 @@ e-transfer
 early cancellation fee
 early check-in
 early dismissal
+earmark
 earmuffs
 eastbound
 eavestrough
@@ -738,6 +747,7 @@ EOB
 equal billing
 equipment included
 equipment rental
+equitable
 ER
 escalator
 eSIM
@@ -828,6 +838,7 @@ flag down
 flapper
 flare-up
 flash sale
+flat rate
 flat tire
 flat white
 fleece
@@ -1042,8 +1053,10 @@ in-person class
 in-room safe
 in-store pickup
 in-text citation
+incentive
 incident report
 incidental charge
+incidentals
 income tax deduction
 information desk
 ingredient list
@@ -1073,6 +1086,7 @@ interview
 interview panel
 introductory rate
 it's on me
+itemized receipt
 jaywalk
 job application
 job interview
@@ -1241,6 +1255,7 @@ microwave-safe
 mid-peak hours
 midterm
 mildew
+mileage
 milestone
 mince
 minimum balance
@@ -1302,6 +1317,7 @@ next departure
 next steps
 next stop
 nightcap
+nightly rate
 nightstand
 no added sugar
 no biggie
@@ -1468,9 +1484,11 @@ peeler
 peeling paint
 peephole
 peer review
+pending approval
 pending transaction
 pension plan
 per customer
+per diem
 percent daily value
 performance review
 permanent position
@@ -1486,6 +1504,7 @@ pest infestation
 pet policy
 pharmacist
 pharmacy counter
+phase out
 phone screen
 phone screening
 photocopy
@@ -1685,6 +1704,7 @@ regular hours
 regular mail
 regular price
 reheat
+reimbursable
 reimburse
 reimbursement
 relaxed fit
@@ -1935,6 +1955,7 @@ side mirror
 sidewalk
 sidewalk clearing
 sift
+sign off on
 sign up
 signature required
 SIM card
@@ -2094,6 +2115,7 @@ sublet
 submission deadline
 submission portal
 submit
+subsidize
 subsidized housing
 subsidized program
 substituted item
@@ -2215,6 +2237,7 @@ tracking number
 tracking status
 traction
 traction control
+trade-off
 trail map
 trailer
 trailhead
@@ -2237,6 +2260,7 @@ transit map
 transit number
 transit operator
 transit pass
+travel advance
 treadmill
 treatment plan
 triage
@@ -2300,6 +2324,7 @@ vegetarian
 vent
 venue
 verification code
+viable
 video call
 visitor parking
 visitor pass
