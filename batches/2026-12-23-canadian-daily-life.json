@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "travel-expenses-and-public-policy",
+  "title": "差旅报销｜TOEFL / SAT：公共政策与资源分配",
+  "publishedOn": "2026-12-23",
+  "entries": [
+    {
+      "id": "travel-advance",
+      "term": "travel advance",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "差旅预支款",
+      "explanationZh": "出差前先从单位领一笔钱支付旅途开销，回来后再按实际花费结算。",
+      "examples": [
+        {
+          "en": "Can I request a travel advance before I book my flight?",
+          "zh": "我能在订机票前申请一笔差旅预支款吗？",
+          "scenarioZh": "向系里咨询预支差旅费"
+        }
+      ],
+      "usageNotesZh": [
+        "申请预支款用 request a travel advance，结清预支款可说 settle a travel advance。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "per-diem",
+      "term": "per diem",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "每日定额津贴",
+      "explanationZh": "出差时按天计算的一笔补贴，具体涵盖哪些开销要看单位规定。",
+      "examples": [
+        {
+          "en": "Does the per diem cover meals only, or does it include incidentals too?",
+          "zh": "这笔每日津贴只管餐费，还是也包括杂费？",
+          "scenarioZh": "核对差旅津贴的适用范围"
+        }
+      ],
+      "usageNotesZh": [
+        "问每天的标准是多少，可以说 What's the per diem rate?"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "incidentals",
+      "term": "incidentals",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "杂费；零星开销",
+      "explanationZh": "出门时除了机票和住宿，还可能有寄存行李之类的小额支出。",
+      "examples": [
+        {
+          "en": "I set aside $30 for incidentals like luggage storage.",
+          "zh": "我留了30加元，用于行李寄存之类的零星开销。",
+          "scenarioZh": "估算出差预算"
+        }
+      ],
+      "usageNotesZh": [
+        "表示这类杂费通常用复数，常见搭配是 meals and incidentals。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "incidental 作形容词指附带的；别和 accidental（意外的）混淆。"
+      }
+    },
+    {
+      "id": "conference-rate",
+      "term": "conference rate",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "会议协议价；参会优惠价",
+      "explanationZh": "主办方和酒店谈好的参会者房价，通常要通过指定渠道或凭代码预订。",
+      "examples": [
+        {
+          "en": "By the time I booked, there were no rooms left at the conference rate.",
+          "zh": "等我订房时，会议协议价的房间已经订完了。",
+          "scenarioZh": "说明为什么没订到协议价客房"
+        }
+      ],
+      "usageNotesZh": [
+        "说按某个价格订房用 book a room at the conference rate。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "nightly-rate",
+      "term": "nightly rate",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "每晚房价",
+      "explanationZh": "酒店按一晚标出的价格，不一定包含税费，也不是整个入住期间的总价。",
+      "examples": [
+        {
+          "en": "Does the nightly rate include breakfast for two?",
+          "zh": "这个每晚的房价包含双人早餐吗？",
+          "scenarioZh": "预订酒店前核对早餐安排"
+        }
+      ],
+      "usageNotesZh": [
+        "比较报价时可问 Is that before or after tax? 确认是税前价还是含税价。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "itemized-receipt",
+      "term": "itemized receipt",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "列明各项费用的收据",
+      "explanationZh": "能看出具体买了什么、每项多少钱的收据，只有刷卡总额的小票通常看不出这些。",
+      "examples": [
+        {
+          "en": "Could you email me an itemized receipt for last night's dinner?",
+          "zh": "能把昨晚那顿饭的明细收据发到我邮箱吗？",
+          "scenarioZh": "向餐厅补要报销凭证"
+        }
+      ],
+      "usageNotesZh": [
+        "可用 an itemized receipt showing the tax 单独说明要列出税额。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "itemize 是把各项逐条列出，itemized 说明明细已经列好了。"
+      }
+    },
+    {
+      "id": "mileage",
+      "term": "mileage",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "行驶里程",
+      "explanationZh": "出差开自己的车时，表格里可能要填为了工作一共开了多远。",
+      "examples": [
+        {
+          "en": "I logged my mileage for the drive from Toronto to Ottawa.",
+          "zh": "我记下了从多伦多开车到渥太华的行驶里程。",
+          "scenarioZh": "记录公务出行距离"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 track your mileage；在加拿大填表时注意单位，mileage 也可以用公里记录。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "flat-rate",
+      "term": "flat rate",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "固定收费标准；统一费率",
+      "explanationZh": "同一种服务按事先说好的价格收费，比如机场到市中心一口价。",
+      "examples": [
+        {
+          "en": "Is there a flat rate from the airport to downtown, or do you use the meter?",
+          "zh": "从机场到市中心是一口价，还是打表？",
+          "scenarioZh": "上出租车前询价"
+        }
+      ],
+      "usageNotesZh": [
+        "说具体金额用 a flat rate of 加金额。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "flat 在价格里表示固定不变；flat fee 也指固定费用。"
+      }
+    },
+    {
+      "id": "breakdown",
+      "term": "breakdown",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "费用明细；分项说明",
+      "explanationZh": "只看到总数还不够时，可以请对方把各部分分别列出来。",
+      "examples": [
+        {
+          "en": "Could you send me a breakdown of the taxes and fees on my hotel bill?",
+          "zh": "能把酒店账单上各项税费的明细发给我吗？",
+          "scenarioZh": "核对退房账单"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a breakdown by category，表示按类别列出的明细。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 breakdown 连写；请人拆开来说明用两个词，如 break down the costs。"
+      }
+    },
+    {
+      "id": "reimbursable",
+      "term": "reimbursable",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "可报销的",
+      "explanationZh": "一笔钱符合单位的报销条件，并不表示款项已经到账。",
+      "examples": [
+        {
+          "en": "Is the shuttle fare reimbursable if I arrive after midnight?",
+          "zh": "如果我半夜十二点后抵达，接驳车费能报销吗？",
+          "scenarioZh": "出发前确认地面交通费用"
+        }
+      ],
+      "usageNotesZh": [
+        "常放在名词前，如 reimbursable expenses；也可直接问 Is this reimbursable?"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "reimburse 是报销垫款，去掉末尾的 e 再加 -able，表示可以报销。"
+      }
+    },
+    {
+      "id": "attach",
+      "term": "attach",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "附上；添加为附件",
+      "explanationZh": "把收据或其他文件随邮件、申请表一起交上去。",
+      "examples": [
+        {
+          "en": "I've attached the hotel invoice to my expense claim.",
+          "zh": "我已把酒店发票附在报销申请里了。",
+          "scenarioZh": "回复财务人员的补件邮件"
+        }
+      ],
+      "usageNotesZh": [
+        "用 attach A to B，A 是附件，B 是邮件或表单。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 attachment 指附件；see attached 表示请查看随附的文件。"
+      }
+    },
+    {
+      "id": "business-purpose",
+      "term": "business purpose",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "公务事由；业务目的",
+      "explanationZh": "报销表里要说明这笔开支和工作有什么关系，不只是写花了多少钱。",
+      "examples": [
+        {
+          "en": "For the business purpose, I wrote “Presenting a paper at a conference.”",
+          "zh": "在公务事由一栏，我写的是“在学术会议上报告论文”。",
+          "scenarioZh": "填写差旅报销表"
+        }
+      ],
+      "usageNotesZh": [
+        "询问某项支出的用途可说 What's the business purpose of this expense?"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "cost-centre",
+      "term": "cost centre",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "成本中心；费用归属单位",
+      "explanationZh": "财务系统用它区分一笔支出记在哪个部门或团队名下，填表时常要选对应代码。",
+      "examples": [
+        {
+          "en": "Which cost centre should I charge the train fare to?",
+          "zh": "这笔火车票费用该记到哪个成本中心？",
+          "scenarioZh": "向部门助理核对费用归属"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配是 cost centre code。加拿大常写 centre，美国常写 center。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "sign-off-on",
+      "term": "sign off on",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "正式批准；签字同意",
+      "explanationZh": "负责人看过材料后表示同意，让申请能进入下一步，不一定真的要手写签名。",
+      "examples": [
+        {
+          "en": "My supervisor needs to sign off on the travel request before I book.",
+          "zh": "我得先让导师批准出差申请才能预订。",
+          "scenarioZh": "解释为什么还没买机票"
+        }
+      ],
+      "usageNotesZh": [
+        "on 后接批准的事项，如 sign off on a budget。"
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 sign-off 指正式批准，常说 get sign-off from someone。"
+      }
+    },
+    {
+      "id": "pending-approval",
+      "term": "pending approval",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "等待审批；尚待批准",
+      "explanationZh": "申请已经交上去，还没等到审批结果。",
+      "examples": [
+        {
+          "en": "My claim is still marked as pending approval in the portal.",
+          "zh": "系统里我的报销申请仍显示为待审批。",
+          "scenarioZh": "向财务部门查询进度"
+        }
+      ],
+      "usageNotesZh": [
+        "状态栏常直接写 Pending approval；口头也可以说 I'm still waiting for approval."
+      ],
+      "tags": [
+        "canadian-life",
+        "travel-expenses"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "incentive",
+      "term": "incentive",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "激励因素；诱因",
+      "explanationZh": "某个好处让人更愿意采取一种行动，不一定非得是金钱奖励。",
+      "examples": [
+        {
+          "en": "Lower fares gave commuters an incentive to leave their cars at home.",
+          "zh": "票价降低后，通勤者更愿意把车留在家里了。",
+          "scenarioZh": "分析票价与通勤选择"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 give someone an incentive to do something，说明鼓励谁做什么。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "deter",
+      "term": "deter",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "使却步；阻止",
+      "explanationZh": "成本、风险或不便让人打消原来的念头，不必靠明令禁止。",
+      "examples": [
+        {
+          "en": "High application fees may deter qualified students from applying.",
+          "zh": "高昂的申请费可能让符合条件的学生放弃申请。",
+          "scenarioZh": "讨论大学申请门槛"
+        }
+      ],
+      "usageNotesZh": [
+        "用 deter someone from doing something，from 后接动名词。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 deterrent 指让人却步的因素，常说 a deterrent to theft（对盗窃的威慑）。"
+      }
+    },
+    {
+      "id": "subsidize",
+      "term": "subsidize",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "补贴；资助部分费用",
+      "explanationZh": "政府或机构承担一部分成本，让使用者付得起，或让服务能继续运营。",
+      "examples": [
+        {
+          "en": "The city subsidizes bus routes that serve remote neighbourhoods.",
+          "zh": "市政府为服务偏远社区的公交线路提供补贴。",
+          "scenarioZh": "解释低客流线路如何维持运营"
+        }
+      ],
+      "usageNotesZh": [
+        "可以直接接服务或行业，如 subsidize childcare；也可说 subsidize the cost of childcare。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "一笔补贴叫 a subsidy，获得补贴的住房叫 subsidized housing。"
+      }
+    },
+    {
+      "id": "earmark",
+      "term": "earmark",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "指定款项专用于某个用途",
+      "explanationZh": "预算里先划出一部分钱，规定它要用在哪里，并不表示已经花掉。",
+      "examples": [
+        {
+          "en": "The province earmarked two million dollars for school repairs.",
+          "zh": "省政府在预算中为学校修缮专项预留了两百万加元。",
+          "scenarioZh": "解读教育预算"
+        }
+      ],
+      "usageNotesZh": [
+        "用 earmark funds for 加用途；被动形式是 funds earmarked for schools。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "disparity",
+      "term": "disparity",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "明显差距；悬殊",
+      "explanationZh": "比较群体或地区时，用它指出资源或结果上值得关注的差别。",
+      "examples": [
+        {
+          "en": "The report found a large disparity in library funding between the two districts.",
+          "zh": "报告发现两个区的图书馆经费相差很大。",
+          "scenarioZh": "比较公共服务投入"
+        }
+      ],
+      "usageNotesZh": [
+        "用 in 指明差在哪方面，用 between 引出比较对象。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "equitable",
+      "term": "equitable",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "公平合理的",
+      "explanationZh": "分配资源时考虑各方的实际需要，而不是只看每人拿到的数目。",
+      "examples": [
+        {
+          "en": "The board argued that funding schools according to need would be more equitable.",
+          "zh": "教育局认为，按需要给学校拨款会更公平。",
+          "scenarioZh": "讨论学校拨款方案"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 access、distribution 或 allocation，表示获取机会或分配方式公平。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "equal 强调数量或待遇相同，equitable 强调安排是否公道，两者有时一致。"
+      }
+    },
+    {
+      "id": "trade-off",
+      "term": "trade-off",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "权衡取舍",
+      "explanationZh": "一种方案在某方面有好处，却要牺牲另一方面，很难两头都占。",
+      "examples": [
+        {
+          "en": "Extending the bus route involves a trade-off between wider coverage and longer travel times.",
+          "zh": "延长公交线路需要在覆盖范围更广和乘车时间更长之间作取舍。",
+          "scenarioZh": "分析公交改线方案"
+        }
+      ],
+      "usageNotesZh": [
+        "最常用的结构是 a trade-off between A and B。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词常带连字符；动词写成 trade off，如 trade off speed against accuracy（在速度和准确度之间取舍）。"
+      }
+    },
+    {
+      "id": "viable",
+      "term": "viable",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "切实可行的；能维持下去的",
+      "explanationZh": "一个方案在现实条件下行得通，有足够的资源支撑它运作。",
+      "examples": [
+        {
+          "en": "Without weekend service, the train isn't a viable alternative for shift workers.",
+          "zh": "如果周末没有班次，对轮班工人来说，火车就不是可行的替代选择。",
+          "scenarioZh": "评估通勤方案"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a viable alternative to 加原来的方案。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "feasible 常着眼于能否做到，viable 还常考虑做成后能否持续运行。"
+      }
+    },
+    {
+      "id": "curtail",
+      "term": "curtail",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "削减；限制",
+      "explanationZh": "让某项活动的规模、时长或范围缩小，不一定完全停止。",
+      "examples": [
+        {
+          "en": "Budget cuts forced the museum to curtail its outreach programs.",
+          "zh": "预算削减迫使博物馆缩减面向社区的推广项目。",
+          "scenarioZh": "说明公共文化经费减少的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "后面直接接活动或权利，如 curtail spending 或 curtail freedom of movement。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "phase-out",
+      "term": "phase out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "逐步淘汰；分阶段取消",
+      "explanationZh": "让旧制度或产品在一段时间内逐渐退出，而不是马上全部停止。",
+      "examples": [
+        {
+          "en": "The city plans to phase out paper tickets over three years.",
+          "zh": "市政府计划用三年时间逐步取消纸质车票。",
+          "scenarioZh": "介绍公共交通票务改革"
+        }
+      ],
+      "usageNotesZh": [
+        "宾语是代词时放在中间，如 phase them out。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "方向相反的是 phase in，指分阶段引入新制度或新产品。"
+      }
+    }
+  ]
+}
