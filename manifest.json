@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 81,
+  "contentVersion": 82,
   "minAppVersionCode": 3,
-  "publishedOn": "2026-12-23",
+  "publishedOn": "2026-12-24",
   "catalog": {
-    "path": "releases/v81-835f27a3953f.json",
-    "sha256": "835f27a3953fe9ff0995cb3dcb25af1fd919068faba9b00b3fa366208c00f385",
-    "byteLength": 3207137,
-    "entryCount": 2437
+    "path": "releases/v82-c239dc792d1b.json",
+    "sha256": "c239dc792d1bd93fe10ded1bcd486a34f21dab5374462e8728c91e584fc39aac",
+    "byteLength": 3236762,
+    "entryCount": 2462
   }
 }

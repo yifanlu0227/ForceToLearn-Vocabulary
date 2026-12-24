@@ -22,6 +22,7 @@ account balance
 account holder
 account number
 account statement
+accumulate
 acknowledgement
 action item
 activate a card
@@ -152,6 +153,7 @@ barbell
 barcode
 barrier arm
 base layer
+base lodge
 baseboard
 baseboard heater
 baseline
@@ -183,10 +185,12 @@ billing address
 billing cycle
 billing dispute
 billing period
+bindings
 birth certificate
 bite the bullet
 black diamond
 black ice
+blackout dates
 blanch
 bleach
 bleeding gums
@@ -320,6 +324,7 @@ carry-on bag
 carsick
 cart corral
 carton
+carve out
 caseworker
 cash advance
 cash back
@@ -553,6 +558,7 @@ deadline
 deadline extension
 debit card
 debit machine
+debris
 decaf
 decision letter
 declined transaction
@@ -749,6 +755,7 @@ equipment included
 equipment rental
 equitable
 ER
+erode
 escalator
 eSIM
 estimated arrival
@@ -906,6 +913,7 @@ gas bill
 gas mileage
 gate change
 gauze
+gear
 general admission
 generic
 generic medication
@@ -923,6 +931,7 @@ give someone a shout
 give up your seat
 give way to
 give you some time back
+glacier
 glass cleaner
 glide
 glove compartment
@@ -1123,6 +1132,7 @@ landlord
 lane swim
 lap
 last call
+last chair
 last month's rent
 last train
 late check-out
@@ -1161,6 +1171,7 @@ library hold
 licence plate
 lifeguard
 lifesaver
+lift line
 lift ticket
 light fixture
 light rail
@@ -1280,6 +1291,7 @@ mobile plan
 mobile wallet
 mobility device
 mocktail
+moguls
 money order
 month-to-month
 monthly fee
@@ -1316,6 +1328,7 @@ newcomer services
 next departure
 next steps
 next stop
+night skiing
 nightcap
 nightly rate
 nightstand
@@ -1565,6 +1578,7 @@ pot lights
 pothole
 potluck
 pour-over
+powder
 power bar
 power outage
 power outlet
@@ -1666,6 +1680,7 @@ rear-end
 rebate
 rebuttal
 recap
+recede
 receipt
 receipt number
 recess
@@ -1710,6 +1725,7 @@ reimbursement
 relaxed fit
 relevant experience
 reload
+remnant
 remote work
 renew
 renew a book
@@ -1723,6 +1739,7 @@ rent-geared-to-income
 rental application
 rental history
 rental listing
+rental package
 rental scam
 rental shop
 rental unit
@@ -1884,6 +1901,7 @@ security deposit
 security question
 security screening
 security tray
+sediment
 seedless
 self-checkout
 self-service kiosk
@@ -1977,6 +1995,7 @@ ski helmet
 ski hill
 ski lesson
 ski patrol
+ski poles
 ski resort
 ski run
 skid
@@ -1986,6 +2005,7 @@ sleet
 slim fit
 sling
 slippery roads
+slope
 slotted spoon
 slush
 small plates
@@ -2095,6 +2115,7 @@ store credit
 store flyer
 storm drain
 straight leg
+strap in
 streetcar
 streetcar stop
 streetlight
@@ -2112,6 +2133,7 @@ study room
 stuffy nose
 sub
 sublet
+submerge
 submission deadline
 submission portal
 submit
@@ -2196,6 +2218,7 @@ thesis
 threshold
 throat lozenge
 throw blanket
+ticket kiosk
 ticket machine
 ticket transfer
 tied up
@@ -2326,6 +2349,7 @@ venue
 verification code
 viable
 video call
+visibility
 visitor parking
 visitor pass
 voicemail
@@ -2369,6 +2393,7 @@ wear and tear
 weather advisory
 weather forecast
 weather stripping
+weathering
 weatherstripping
 weekend service
 weekly special
