@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "ski-area-and-landform-change",
+  "title": "雪场购票、装备与雪况｜TOEFL / SAT：地貌变化",
+  "publishedOn": "2026-12-24",
+  "entries": [
+    {
+      "id": "blackout-dates",
+      "term": "blackout dates",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "优惠票或通票不可使用的日期",
+      "explanationZh": "有些雪票能用好几次，但碰上指定的节假日就不能用，并不代表雪场关门。",
+      "examples": [
+        {
+          "en": "Are there any blackout dates on this pass over the holidays?",
+          "zh": "这张通票在假期里有哪几天不能用吗？",
+          "scenarioZh": "买多次滑雪票前确认限制"
+        }
+      ],
+      "usageNotesZh": [
+        "票面写 no blackout dates，表示没有特别排除的日期，仍要看有效期。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ticket-kiosk",
+      "term": "ticket kiosk",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "自助售票机；自助取票机",
+      "explanationZh": "在雪场可以用来买票或凭订单取票的自助设备，具体功能看现场提示。",
+      "examples": [
+        {
+          "en": "Can I scan this code at the ticket kiosk to pick up my pass?",
+          "zh": "我可以在自助取票机上扫这个码领通票吗？",
+          "scenarioZh": "抵达雪场后向工作人员问路"
+        }
+      ],
+      "usageNotesZh": [
+        "说在机器上办理用 at the ticket kiosk；有人值守的售票窗口常叫 ticket window。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "rental-package",
+      "term": "rental package",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "装备租赁套餐",
+      "explanationZh": "把几件装备放在一起按一个价格出租，订之前可以问清包含哪些东西。",
+      "examples": [
+        {
+          "en": "Does the rental package include a helmet, or is that extra?",
+          "zh": "租赁套餐里含头盔吗，还是得另外付钱？",
+          "scenarioZh": "比较雪场租赁价格"
+        }
+      ],
+      "usageNotesZh": [
+        "说清租哪种装备可以用 ski rental package 或 snowboard rental package。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "gear",
+      "term": "gear",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "装备；用具",
+      "explanationZh": "把雪板、靴子、头盔等一整套东西统称为装备，不用一件件列出来。",
+      "examples": [
+        {
+          "en": "Can we leave our gear here while we grab lunch?",
+          "zh": "我们去吃个午饭，能把装备放在这里吗？",
+          "scenarioZh": "询问午休时能否寄放装备"
+        }
+      ],
+      "usageNotesZh": [
+        "表示装备时通常不可数，一件装备用 a piece of gear。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": "gears 通常指齿轮或挡位，不是把多件装备放在一起的说法。"
+      }
+    },
+    {
+      "id": "bindings",
+      "term": "bindings",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "滑雪板固定器",
+      "explanationZh": "装在雪板上、把雪靴和板连接起来的部件，租板时常需要工作人员帮忙调。",
+      "examples": [
+        {
+          "en": "Could you adjust the bindings to fit my boots?",
+          "zh": "能帮我把固定器调到适合我这双雪靴的尺寸吗？",
+          "scenarioZh": "在租赁柜台试装雪靴"
+        }
+      ],
+      "usageNotesZh": [
+        "说一套固定器常用 a pair of bindings；单个用 a binding。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "base-lodge",
+      "term": "base lodge",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "雪场山脚的游客休息楼",
+      "explanationZh": "雪道下方供游客进屋取暖、吃饭或会合的建筑，不一定提供住宿。",
+      "examples": [
+        {
+          "en": "Let's meet inside the base lodge by the fireplace.",
+          "zh": "我们在山脚休息楼里面的壁炉旁见吧。",
+          "scenarioZh": "约滑不同雪道的朋友碰头"
+        }
+      ],
+      "usageNotesZh": [
+        "约在楼里用 inside the base lodge；约在门外用 outside the base lodge。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ski-poles",
+      "term": "ski poles",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "滑雪杖",
+      "explanationZh": "滑双板时两手握着的杆子，在平地上可以用来撑着往前走。",
+      "examples": [
+        {
+          "en": "Do you have a shorter pair of ski poles?",
+          "zh": "你们有短一点的滑雪杖吗？",
+          "scenarioZh": "在雪场换租装备"
+        }
+      ],
+      "usageNotesZh": [
+        "说一对用 a pair of ski poles；只丢了一根可以说 I lost one of my poles."
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "lift-line",
+      "term": "lift line",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "等缆车的队伍",
+      "explanationZh": "到缆车入口看到的那列等着上车的人，周末常要排一阵。",
+      "examples": [
+        {
+          "en": "How long is the wait in the lift line right now?",
+          "zh": "现在排队上缆车要等多久？",
+          "scenarioZh": "和朋友商量要不要再滑一趟"
+        }
+      ],
+      "usageNotesZh": [
+        "排队等缆车可以说 wait in the lift line，插队则说 cut in line。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "last-chair",
+      "term": "last chair",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "当天末班吊椅缆车",
+      "explanationZh": "雪场快结束运营时，最后一次坐吊椅上山的机会。",
+      "examples": [
+        {
+          "en": "What time is last chair on this lift today?",
+          "zh": "这条吊椅缆车今天最后一班几点上山？",
+          "scenarioZh": "规划回程前的最后一趟滑行"
+        }
+      ],
+      "usageNotesZh": [
+        "赶上末班吊椅说 catch last chair；不同缆车的收班时间可能不同。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "night-skiing",
+      "term": "night skiing",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "夜场滑雪",
+      "explanationZh": "天黑后在有照明的雪道上滑雪，开放范围和白天可能不同。",
+      "examples": [
+        {
+          "en": "Which runs are open for night skiing tonight?",
+          "zh": "今晚哪些雪道开夜场？",
+          "scenarioZh": "向售票员确认夜场范围"
+        }
+      ],
+      "usageNotesZh": [
+        "去滑夜场常说 go night skiing；夜场票可说 a night skiing ticket。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "slope",
+      "term": "slope",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "斜坡；滑雪坡",
+      "explanationZh": "从高处往低处倾斜的一片地面，在雪场也常泛指滑雪的地方。",
+      "examples": [
+        {
+          "en": "Is there a gentler slope near the lodge?",
+          "zh": "休息楼附近有没有坡度缓一点的雪坡？",
+          "scenarioZh": "陪初学者找练习场地"
+        }
+      ],
+      "usageNotesZh": [
+        "缓坡是 a gentle slope，陡坡是 a steep slope；hit the slopes 是口语里的“去滑雪”。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "powder",
+      "term": "powder",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "粉雪",
+      "explanationZh": "新下的雪又干又松，滑过去时容易扬起来，和压实的雪面感觉不同。",
+      "examples": [
+        {
+          "en": "We found some fresh powder at the edge of the run.",
+          "zh": "我们在雪道边上找到了一片新下的粉雪。",
+          "scenarioZh": "分享早上滑雪时的雪况"
+        }
+      ],
+      "usageNotesZh": [
+        "这种雪通常用不可数名词 powder，常说 fresh powder 或 deep powder。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "moguls",
+      "term": "moguls",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "雪道上连续的雪包",
+      "explanationZh": "滑雪时看到的一个个隆起的雪堆，雪包之间通常有凹槽。",
+      "examples": [
+        {
+          "en": "Are there moguls on the lower half of this run?",
+          "zh": "这条雪道的下半段有雪包吗？",
+          "scenarioZh": "出发前向刚滑下来的人打听路况"
+        }
+      ],
+      "usageNotesZh": [
+        "一个雪包叫 a mogul，布满雪包的雪道常叫 a mogul run。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "strap-in",
+      "term": "strap in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "扣好固定带",
+      "explanationZh": "滑单板时把雪靴放进固定器，再把带子扣好，准备出发。",
+      "examples": [
+        {
+          "en": "Give me a minute to strap in before we head down.",
+          "zh": "等我一分钟，扣好固定带咱们再往下滑。",
+          "scenarioZh": "在坡顶请同伴稍等"
+        }
+      ],
+      "usageNotesZh": [
+        "想说清把脚固定到哪儿，可以说 strap into my snowboard。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": "strap 作名词是带子，作动词则表示用带子固定。"
+      }
+    },
+    {
+      "id": "visibility",
+      "term": "visibility",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "能见度",
+      "explanationZh": "雪场起雾或下大雪时，这个指标告诉你往前还能看清多远。",
+      "examples": [
+        {
+          "en": "Visibility was so poor that I could barely see the next trail sign.",
+          "zh": "能见度太低了，我几乎看不清下一个雪道标牌。",
+          "scenarioZh": "描述山上的雾有多大"
+        }
+      ],
+      "usageNotesZh": [
+        "说能见度差常用 poor visibility；能见度下降可以说 visibility dropped。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing"
+      ],
+      "wordAnalysis": {
+        "textZh": "visible 表示“看得见的”，反义词 invisible 表示“看不见的”。"
+      }
+    },
+    {
+      "id": "glacier",
+      "term": "glacier",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "冰川",
+      "explanationZh": "陆地上由积雪长期压实形成、在自身重力作用下缓慢移动的巨大冰体。",
+      "examples": [
+        {
+          "en": "The glacier carried boulders far from the valley where they originated.",
+          "zh": "冰川把巨石从原来的山谷搬运到了很远的地方。",
+          "scenarioZh": "解释平原上巨石的来源"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a glacier advances 或 a glacier retreats，描述冰川末端的推进或后退。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容词 glacial 除了表示“冰川的”，还可形容速度极慢，如 at a glacial pace。"
+      }
+    },
+    {
+      "id": "recede",
+      "term": "recede",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "退去；向后缩",
+      "explanationZh": "水位下降或冰雪覆盖范围缩小时，原先被盖住的地方会露出来。",
+      "examples": [
+        {
+          "en": "As the floodwaters receded, the old road came back into view.",
+          "zh": "洪水退去后，那条老路又露了出来。",
+          "scenarioZh": "描述洪水过后的地貌"
+        }
+      ],
+      "usageNotesZh": [
+        "常由水或冰作主语；说从某处退去用 recede from。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "sediment",
+      "term": "sediment",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "沉积物",
+      "explanationZh": "水或风搬运的泥沙等颗粒，在流速或风力减弱时可能沉积下来。",
+      "examples": [
+        {
+          "en": "Each flood left a thin layer of sediment on the plain.",
+          "zh": "每次洪水都会在平原上留下一层薄薄的沉积物。",
+          "scenarioZh": "分析河流沿岸的土层"
+        }
+      ],
+      "usageNotesZh": [
+        "泛指沉积物时常用单数形式；区分不同沉积物时也会用 sediments。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "erode",
+      "term": "erode",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "侵蚀；逐渐削弱",
+      "explanationZh": "水流或风一点点磨掉、带走表面的物质；也可以说信任等逐渐受损。",
+      "examples": [
+        {
+          "en": "Waves have eroded the base of the cliff, leaving a deep notch.",
+          "zh": "海浪不断侵蚀崖底，形成了一道很深的凹口。",
+          "scenarioZh": "说明海岸岩壁的变化"
+        }
+      ],
+      "usageNotesZh": [
+        "外力作主语可说 waves erode the coast；海岸作主语则说 the coast is eroding。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": "对应的名词是 erosion，如 soil erosion（土壤侵蚀）和 the erosion of trust（信任的逐渐丧失）。"
+      }
+    },
+    {
+      "id": "weathering",
+      "term": "weathering",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "风化作用",
+      "explanationZh": "岩石在原地受到温度变化、水等因素影响，逐渐破碎或发生成分变化。",
+      "examples": [
+        {
+          "en": "Repeated freezing and thawing can speed up the weathering of rock.",
+          "zh": "反复冻融会加快岩石的风化。",
+          "scenarioZh": "分析山地岩石开裂的原因"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 physical weathering（物理风化）和 chemical weathering（化学风化）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": "weathering 强调岩石在原地发生变化，erosion 则常涉及物质被带走。"
+      }
+    },
+    {
+      "id": "accumulate",
+      "term": "accumulate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "逐渐积聚；累积",
+      "explanationZh": "每次增加得不多，时间久了就能积成明显的一层。",
+      "examples": [
+        {
+          "en": "Sand accumulated behind the fence and formed a small dune.",
+          "zh": "沙子在围栏后逐渐堆积，形成了一个小沙丘。",
+          "scenarioZh": "解释海边围栏对沙丘的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "说某物积在某处，常用 accumulate in 或 accumulate behind，如 dust accumulates in corners（灰尘积在角落里）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 accumulation 既能指累积过程，也能指累积量，如 snow accumulation（积雪量）。"
+      }
+    },
+    {
+      "id": "remnant",
+      "term": "remnant",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "残存部分；遗迹",
+      "explanationZh": "原来范围更大的东西大多消失了，只剩下一小部分还能看见。",
+      "examples": [
+        {
+          "en": "These isolated hills are remnants of a much larger plateau.",
+          "zh": "这些孤立的山丘原本属于一片更辽阔的高原，是那片高原的残存部分。",
+          "scenarioZh": "根据山丘推测古代地貌"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 a remnant of 或 the last remnants of 说明原先属于什么。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "debris",
+      "term": "debris",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "散落的碎块；残骸",
+      "explanationZh": "山体崩塌后散落的石块、泥土和断枝等可以合在一起这样称呼。",
+      "examples": [
+        {
+          "en": "Debris from the landslide blocked the river for several days.",
+          "zh": "滑坡留下的碎石和泥土把河道堵了好几天。",
+          "scenarioZh": "解释山谷里临时湖泊的形成"
+        }
+      ],
+      "usageNotesZh": [
+        "要数具体几块时可以说 pieces of debris。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": "词尾的 s 不是复数标记。debris 通常不可数，作主语时谓语用单数。"
+      }
+    },
+    {
+      "id": "submerge",
+      "term": "submerge",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "淹没；没入水中",
+      "explanationZh": "水面升高或地面下沉，原本露在外面的东西到了水面以下。",
+      "examples": [
+        {
+          "en": "Rising lake levels submerged the narrow strip of land between the islands.",
+          "zh": "湖面上升，淹没了两座岛之间的狭长地带。",
+          "scenarioZh": "对照不同时期的湖区地图"
+        }
+      ],
+      "usageNotesZh": [
+        "说某物部分没入水中用 be partially submerged；完全没入用 be fully submerged。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "carve-out",
+      "term": "carve out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "切割形成；开辟出",
+      "explanationZh": "在地貌描述中，流水或冰川长期作用，在岩石或地表上刻出明显的形状。",
+      "examples": [
+        {
+          "en": "Over millions of years, the river carved out a deep canyon.",
+          "zh": "这条河历经数百万年切割出了一道深峡谷。",
+          "scenarioZh": "解说峡谷的形成过程"
+        }
+      ],
+      "usageNotesZh": [
+        "常以河流或冰川作主语，后接形成的地貌，如 carve out a valley。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "landforms"
+      ],
+      "wordAnalysis": {
+        "textZh": "引申到社会语境，carve out a niche 指靠努力为自己开辟一席之地。"
+      }
+    }
+  ]
+}
