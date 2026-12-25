@@ -42,6 +42,7 @@ age restriction
 agenda
 air filter
 air out
+airtight
 airtight container
 aisle
 aisle number
@@ -152,6 +153,7 @@ bar seating
 barbell
 barcode
 barrier arm
+barter
 base layer
 base lodge
 baseboard
@@ -220,6 +222,7 @@ body wash
 boil over
 boil water advisory
 bok choy
+boneless
 bonus
 book a table
 book an appointment
@@ -406,6 +409,7 @@ coat check
 cockroach
 coffee run
 coin laundry
+coincide with
 colander
 cold cuts
 cold snap
@@ -417,6 +421,7 @@ combo
 comforter
 commission
 committee
+commodity
 common area
 common cold
 community centre
@@ -518,6 +523,7 @@ crosswalk
 cruise control
 crutches
 cul-de-sac
+cultivate
 cumulative
 curb
 curbside pickup
@@ -529,6 +535,7 @@ curtain rod
 customer service desk
 customs declaration
 customs duties
+cut
 cut someone off
 cut to the chase
 cutlery
@@ -642,6 +649,7 @@ distort
 dive bar
 diverge
 doctor's note
+domesticate
 donate
 donation bin
 donation centre
@@ -851,6 +859,7 @@ flat white
 fleece
 flip
 floss
+flourish
 flu
 flu shot
 fluctuate
@@ -885,6 +894,7 @@ free shipping
 free weights
 free-range
 freeze a card
+freezer burn
 freezing rain
 frequency
 fresh powder
@@ -1115,6 +1125,7 @@ jumper cables
 junk drawer
 juxtapose
 keener
+keep
 keep someone in the loop
 key card
 key deposit
@@ -1149,6 +1160,7 @@ laundry room
 layer up
 leak
 leakproof
+lean
 lean ground beef
 learning management system
 lease
@@ -1213,6 +1225,7 @@ low-floor bus
 low-income discount
 loyalty card
 loyalty points
+lucrative
 luggage cart
 luggage storage
 lukewarm
@@ -1231,6 +1244,7 @@ make-up class
 make-up exam
 management office
 manuscript
+marbling
 marinate
 markdown
 marked down
@@ -1404,6 +1418,7 @@ original packaging
 original payment method
 ostensibly
 ottoman
+ounce
 out of office
 out of stock
 out-of-network ATM
@@ -1577,6 +1592,7 @@ postpaid plan
 pot lights
 pothole
 potluck
+pound
 pour-over
 powder
 power bar
@@ -1589,6 +1605,7 @@ pre-authorized payment
 pre-order
 pre-washed
 preclude
+predate
 preheat
 preliminary results
 premiere
@@ -1602,6 +1619,7 @@ prescription pickup
 prescription refill
 presentation
 preservative
+previously frozen
 price adjustment
 price check
 price drop
@@ -1763,6 +1781,7 @@ required course
 required reading
 requisition
 reschedule
+resealable
 research
 research assistant
 research ethics
@@ -1798,6 +1817,7 @@ reviewer
 revise
 rewards points
 rewards program
+ribeye
 rider
 rideshare
 right of way
@@ -1938,6 +1958,7 @@ shampoo
 shared accommodation
 shaving cream
 shelf
+shelf life
 shelf price
 shift
 shift schedule
@@ -2076,6 +2097,7 @@ stale
 stall
 stamp
 standing ovation
+staple
 stark
 start a tab
 start date
@@ -2156,6 +2178,7 @@ supply teacher
 support group
 supporting documents
 surcharge
+surplus
 susceptible to
 suspicious transaction
 swab
@@ -2288,6 +2311,7 @@ treadmill
 treatment plan
 triage
 trial class
+trim off
 trip planner
 trivet
 true to size
@@ -2399,6 +2423,7 @@ weekend service
 weekly special
 weigh
 weigh in
+weigh out
 weigh produce
 weight room
 well done
