@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "meat-counter-food-storage-and-trade-history",
+  "title": "超市买肉与食品保鲜｜TOEFL / SAT：农业与贸易史",
+  "publishedOn": "2026-12-25",
+  "entries": [
+    {
+      "id": "shelf-life",
+      "term": "shelf life",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "保鲜期；保质期",
+      "explanationZh": "说的是食品在指定储存条件下能保持应有品质的时间长度。",
+      "examples": [
+        {
+          "en": "What's the shelf life of this cheese once it's opened?",
+          "zh": "这款奶酪开封后能保鲜多久？",
+          "scenarioZh": "在熟食柜台询问开封后的保鲜期"
+        }
+      ],
+      "usageNotesZh": [
+        "说保鲜期有多长用 have a shelf life of 加时长，如 a shelf life of two weeks。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "shelf life 是一段时间，best before date 是包装上标出的具体日期。"
+      }
+    },
+    {
+      "id": "keep",
+      "term": "keep",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "保持新鲜；能存放",
+      "explanationZh": "食物作主语时，可以用这个词问它放多久还不会变质。",
+      "examples": [
+        {
+          "en": "How long will this steak keep in the fridge?",
+          "zh": "这块牛排冷藏能放多久？",
+          "scenarioZh": "买牛排时向店员询问保存时间"
+        }
+      ],
+      "usageNotesZh": [
+        "这种用法不用再接宾语。说某种食物不耐放可以用 It doesn't keep well."
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "keep 的过去式和过去分词都是 kept。"
+      }
+    },
+    {
+      "id": "weigh-out",
+      "term": "weigh out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "称出指定分量",
+      "explanationZh": "先说想买多少，再请店员用秤分出这么多。",
+      "examples": [
+        {
+          "en": "Could you weigh out 300 grams of ground beef for me?",
+          "zh": "能帮我称300克牛肉馅吗？",
+          "scenarioZh": "在肉柜按需买肉"
+        }
+      ],
+      "usageNotesZh": [
+        "在肉柜问“这块有多重？”可以说 How much does this piece weigh? 请店员按指定分量称取才用 weigh out。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "pound",
+      "term": "pound",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "磅（重量单位）",
+      "explanationZh": "加拿大超市的肉类广告常按磅标价，包装上也可能用千克标重。",
+      "examples": [
+        {
+          "en": "Could I get half a pound of sliced turkey?",
+          "zh": "我想要半磅火鸡肉片，可以吗？",
+          "scenarioZh": "在熟食柜台买切片肉"
+        }
+      ],
+      "usageNotesZh": [
+        "一磅约454克。标价里的 lb 表示磅，$8/lb 就是每磅8加元。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ounce",
+      "term": "ounce",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "盎司（重量单位）",
+      "explanationZh": "买小块牛排或看菜单时，常会碰到这个比磅小的重量单位。",
+      "examples": [
+        {
+          "en": "This steak weighs eight ounces. Is that enough for two?",
+          "zh": "这块牛排重八盎司，够两个人吃吗？",
+          "scenarioZh": "和朋友商量晚餐买多少肉"
+        }
+      ],
+      "usageNotesZh": [
+        "常缩写为 oz，16盎司等于1磅；8盎司约227克。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "fluid ounce（液体盎司）量的是体积，不能把饮料上的 fl oz 当成重量。"
+      }
+    },
+    {
+      "id": "cut",
+      "term": "cut",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "肉的部位；分割出来的一类肉",
+      "explanationZh": "在肉柜用这个词问部位，可以区分同一种动物身上不同位置切下来的肉。",
+      "examples": [
+        {
+          "en": "Which cut of beef would you recommend for a stew?",
+          "zh": "炖牛肉你推荐用哪个部位？",
+          "scenarioZh": "向肉柜店员咨询选材"
+        }
+      ],
+      "usageNotesZh": [
+        "问部位用 What cut is this?；问有几块则用 How many pieces?"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "marbling",
+      "term": "marbling",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "肉里的脂肪纹理；油花",
+      "explanationZh": "牛排瘦肉部分散布的白色脂肪细纹，和边缘整条的肥肉不同。",
+      "examples": [
+        {
+          "en": "This steak has more marbling than the one on the left.",
+          "zh": "这块牛排比左边那块油花更多。",
+          "scenarioZh": "对比两块牛排的外观"
+        }
+      ],
+      "usageNotesZh": [
+        "通常不可数；油花分布均匀可说 even marbling。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "可把肉里的白色细纹想成大理石（marble）上的花纹，由此记住 marbling。"
+      }
+    },
+    {
+      "id": "lean",
+      "term": "lean",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "脂肪少的；瘦的",
+      "explanationZh": "形容肉里肥肉较少，不是说肉片切得薄。",
+      "examples": [
+        {
+          "en": "I'd prefer a leaner cut with less fat around the edges.",
+          "zh": "我想要瘦一点、边上肥肉少一些的部位。",
+          "scenarioZh": "请店员推荐另一块肉"
+        }
+      ],
+      "usageNotesZh": [
+        "lean meat 指瘦肉，比较两块肉时常问 Which one is leaner?"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "boneless",
+      "term": "boneless",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "去骨的；无骨的",
+      "explanationZh": "标签上看到这个词，表示这份肉不带骨头。",
+      "examples": [
+        {
+          "en": "Do you have boneless chicken thighs with the skin on?",
+          "zh": "你们有带皮的去骨鸡腿肉吗？",
+          "scenarioZh": "确认鸡腿肉是否去骨去皮"
+        }
+      ],
+      "usageNotesZh": [
+        "带骨的写作 bone-in；是否去皮看有没有 skinless。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "bone 是骨头，-less 表示“没有”；同样的构词也见于 seedless（无籽的）。"
+      }
+    },
+    {
+      "id": "trim-off",
+      "term": "trim off",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "修掉；切去边上多余的部分",
+      "explanationZh": "只把边缘不想要的一点切掉，留下主体。",
+      "examples": [
+        {
+          "en": "Could you trim off some of the fat but leave a thin layer?",
+          "zh": "能帮我把肥肉切掉一点，留薄薄一层吗？",
+          "scenarioZh": "请店员处理牛排边上的肥肉"
+        }
+      ],
+      "usageNotesZh": [
+        "宾语是代词时放在中间，比如 Could you trim it off?"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ribeye",
+      "term": "ribeye",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "肋眼牛排",
+      "explanationZh": "取自牛肋部的牛排，通常能看到比较丰富的油花。",
+      "examples": [
+        {
+          "en": "Could you cut me a ribeye about an inch thick?",
+          "zh": "能给我切一块大约一英寸厚的肋眼牛排吗？",
+          "scenarioZh": "在肉铺指定牛排厚度"
+        }
+      ],
+      "usageNotesZh": [
+        "也常写作 rib eye 或 rib-eye；说厚度时把 thick 放在尺寸之后。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "previously-frozen",
+      "term": "previously frozen",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "曾经冷冻过的",
+      "explanationZh": "柜台里现在看着已经解冻的肉或鱼，之前可能经过冷冻，标签上会这样注明。",
+      "examples": [
+        {
+          "en": "The label says “previously frozen.” When was this salmon thawed?",
+          "zh": "标签上写着“曾经冷冻过”。这三文鱼是什么时候解冻的？",
+          "scenarioZh": "核对鱼柜标签"
+        }
+      ],
+      "usageNotesZh": [
+        "可以放在食品名前，如 previously frozen shrimp；不要和 still frozen（仍冻着）混淆。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "freeze 的过去式是 froze，过去分词是 frozen。"
+      }
+    },
+    {
+      "id": "airtight",
+      "term": "airtight",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "密封不透气的",
+      "explanationZh": "形容盖好后空气不容易进出的容器或包装。",
+      "examples": [
+        {
+          "en": "Is this container airtight, or does the lid just sit on top?",
+          "zh": "这个盒子能密封吗，还是盖子只是搁在上面？",
+          "scenarioZh": "挑选储存咖啡豆的罐子"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 an airtight container 或 an airtight seal。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "airtight 也能形容论证严密、没有漏洞，如 an airtight argument。"
+      }
+    },
+    {
+      "id": "resealable",
+      "term": "resealable",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "开封后可以重新封口的",
+      "explanationZh": "有些袋子撕开后还有密封条，取一部分出来后能再封上。",
+      "examples": [
+        {
+          "en": "Do these nuts come in a resealable bag?",
+          "zh": "这些坚果是用能反复封口的袋子装的吗？",
+          "scenarioZh": "比较两种坚果包装"
+        }
+      ],
+      "usageNotesZh": [
+        "问某样东西采用什么包装，可用 Does it come in 加包装名称。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": "seal 是封口，re- 表示再次，-able 表示可以做到。"
+      }
+    },
+    {
+      "id": "freezer-burn",
+      "term": "freezer burn",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "冷冻食品表面失水发干的现象；冻烧",
+      "explanationZh": "食物在冷冻室里表面脱水，出现发白、干硬的斑块，口感也可能变差。",
+      "examples": [
+        {
+          "en": "The ice cream had freezer burn around the edges.",
+          "zh": "这盒冰淇淋边缘有些冻得发干了。",
+          "scenarioZh": "描述冷冻甜品的口感变化"
+        }
+      ],
+      "usageNotesZh": [
+        "通常不可数，常说 signs of freezer burn，指表面出现的冻烧迹象。"
+      ],
+      "tags": [
+        "canadian-life",
+        "groceries"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "domesticate",
+      "term": "domesticate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "驯养；驯化",
+      "explanationZh": "人类经过多代培育，让动物或植物逐渐具备适合人类需要的特征。",
+      "examples": [
+        {
+          "en": "Researchers disagree about when people first domesticated horses.",
+          "zh": "对于人类最早在何时驯化了马，研究者意见不一。",
+          "scenarioZh": "比较考古学家对马匹驯化年代的看法"
+        }
+      ],
+      "usageNotesZh": [
+        "名词形式是 domestication，常见于 the domestication of crops。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": "tame 可以指驯服一只野生动物，domesticate 在农业史里通常涉及许多代的变化。"
+      }
+    },
+    {
+      "id": "cultivate",
+      "term": "cultivate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "耕种；栽培",
+      "explanationZh": "指有意识地照料土地或种植作物，和在野外直接采集不同。",
+      "examples": [
+        {
+          "en": "Farmers cultivated rice on terraces cut into the hillside.",
+          "zh": "农民在山坡上开出的梯田里种水稻。",
+          "scenarioZh": "描述山地农业"
+        }
+      ],
+      "usageNotesZh": [
+        "后面既可以接土地，如 cultivate the land，也可以接具体作物。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": "抽象用法也保留了“慢慢培育”的意思，如 cultivate a habit（培养习惯）。"
+      }
+    },
+    {
+      "id": "staple",
+      "term": "staple",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "主食；日常饮食中的主要食品",
+      "explanationZh": "某个地区的人经常吃、在饮食中占重要地位的食物，不一定只是谷物。",
+      "examples": [
+        {
+          "en": "Potatoes became a staple of the local diet.",
+          "zh": "土豆成了当地人的主食之一。",
+          "scenarioZh": "讲述新作物如何改变饮食"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 a staple of 加某种饮食；放在 food 前也可以说 a staple food。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "surplus",
+      "term": "surplus",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "盈余；剩余物资",
+      "explanationZh": "产出超过自身需要之后，多出来的部分就可以储存或拿去交换。",
+      "examples": [
+        {
+          "en": "The village traded its grain surplus for salt.",
+          "zh": "村民用多余的粮食换了盐。",
+          "scenarioZh": "解释农业村落之间的交换"
+        }
+      ],
+      "usageNotesZh": [
+        "a surplus of grain 和 a grain surplus 都可以表示粮食有富余。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "barter",
+      "term": "barter",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "以物易物；用物品或服务交换",
+      "explanationZh": "双方不用钱，直接拿各自能提供的东西来换。",
+      "examples": [
+        {
+          "en": "Coastal families bartered dried fish for grain from inland farms.",
+          "zh": "沿海人家用鱼干换取内陆农场的粮食。",
+          "scenarioZh": "描述沿海与内陆的交易"
+        }
+      ],
+      "usageNotesZh": [
+        "barter A for B 中，A 是拿出去的东西，B 是换回来的东西。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": "别和 bargain 混淆：bargain 作动词强调讨价还价，不一定涉及以物易物。"
+      }
+    },
+    {
+      "id": "commodity",
+      "term": "commodity",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "商品；大宗商品",
+      "explanationZh": "在贸易史里常指能大批买卖的原料或农产品，比如棉花和小麦。",
+      "examples": [
+        {
+          "en": "Cotton became the region's most valuable export commodity.",
+          "zh": "棉花成了该地区价值最高的出口商品。",
+          "scenarioZh": "分析港口的出口记录"
+        }
+      ],
+      "usageNotesZh": [
+        "commodity prices 指大宗商品价格；日常买的一件具体商品更常叫 an item。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "lucrative",
+      "term": "lucrative",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "利润丰厚的；很赚钱的",
+      "explanationZh": "用来说明一门生意能带来可观收益，不只是卖得多。",
+      "examples": [
+        {
+          "en": "The spice trade was lucrative enough to attract merchants from distant ports.",
+          "zh": "香料贸易利润丰厚，吸引了远方港口的商人。",
+          "scenarioZh": "解释商人远航的动力"
+        }
+      ],
+      "usageNotesZh": [
+        "常修饰 trade、business 或 contract；比较收益可说 more lucrative than。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "predate",
+      "term": "predate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "早于；先于……存在",
+      "explanationZh": "把两件事的时间先后说清楚，尤其适合用新证据修正原来的年代判断。",
+      "examples": [
+        {
+          "en": "The irrigation channels predate the city walls by two centuries.",
+          "zh": "这些灌溉渠比城墙早了两个世纪。",
+          "scenarioZh": "比较两处遗迹的年代"
+        }
+      ],
+      "usageNotesZh": [
+        "用 A predates B by 加时间差，较早出现的是 A。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": "pre- 表示在前；相反的 postdate 表示晚于。"
+      }
+    },
+    {
+      "id": "coincide-with",
+      "term": "coincide with",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "与……同时发生；与……时间重合",
+      "explanationZh": "把两种变化放到同一条时间线上看，它们出现的时间相近或重叠。",
+      "examples": [
+        {
+          "en": "The expansion of the rail network coincided with a decline in canal traffic.",
+          "zh": "铁路网扩张的同时，运河运输量有所下降。",
+          "scenarioZh": "对照两种运输方式的历史数据"
+        }
+      ],
+      "usageNotesZh": [
+        "只说明时间重合时用这个表达，不等于认定前者导致后者。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "flourish",
+      "term": "flourish",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "兴盛；蓬勃发展",
+      "explanationZh": "说城镇、行业或文化在有利条件下发展得很好。",
+      "examples": [
+        {
+          "en": "Market towns flourished along the new trade route.",
+          "zh": "新商路沿线的集镇兴旺起来。",
+          "scenarioZh": "描述商路对聚落发展的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "通常不直接接宾语；说某项政策让贸易繁荣可用 allow trade to flourish。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "trade-history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
