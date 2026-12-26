@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 3,
+  "batchId": "boxing-day-shopping-and-consumer-psychology",
+  "title": "节礼日购物｜TOEFL / SAT：消费心理与决策",
+  "publishedOn": "2026-12-26",
+  "entries": [
+    {
+      "id": "boxing-day",
+      "term": "Boxing Day",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "节礼日（12月26日）",
+      "explanationZh": "在加拿大，圣诞节后的这一天常有商家推出促销，听到这个词也可能是在聊假期安排。",
+      "examples": [
+        {
+          "en": "Are you working on Boxing Day, or do you have the day off?",
+          "zh": "你节礼日那天上班还是休息？",
+          "scenarioZh": "和同事聊节日排班"
+        }
+      ],
+      "usageNotesZh": [
+        "说当天用 on Boxing Day；说节礼日促销用 a Boxing Day sale。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "shop-around",
+      "term": "shop around",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "货比三家",
+      "explanationZh": "买之前多看几家店，比较价格、款式或附带的服务。",
+      "examples": [
+        {
+          "en": "I shopped around and found the same coat for $40 less.",
+          "zh": "我比较了几家店，找到一件同款外套，便宜了40加元。",
+          "scenarioZh": "和朋友分享比价结果"
+        }
+      ],
+      "usageNotesZh": [
+        "shop around for 后面可以接想买的东西，也可以接 a better deal。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "mark-down",
+      "term": "mark down",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "调低售价；给商品降价",
+      "explanationZh": "商家把原来的标价改低，常见于换季或节后清货。",
+      "examples": [
+        {
+          "en": "They marked the boots down from $180 to $120.",
+          "zh": "他们把这款靴子从180加元降到了120加元。",
+          "scenarioZh": "对比靴子降价前后的价格"
+        }
+      ],
+      "usageNotesZh": [
+        "降到某个价格用 to；降了多少用 by，如 marked down by $60。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 markdown 连写，指降价或降价的幅度。"
+      }
+    },
+    {
+      "id": "up-to",
+      "term": "up to",
+      "partsOfSpeech": [
+        "preposition"
+      ],
+      "definitionZh": "最高达；最多",
+      "explanationZh": "促销广告里的数字只是优惠上限，具体到每件商品，折扣可能小得多。",
+      "examples": [
+        {
+          "en": "The sign says up to 50% off, but this jacket is only 20% off.",
+          "zh": "牌子上写着最高减价50%，但这件夹克只减价20%。",
+          "scenarioZh": "核对广告与吊牌上的折扣"
+        }
+      ],
+      "usageNotesZh": [
+        "和 at least 对比：up to $50 是最多50加元，at least $50 是至少50加元。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "half-off",
+      "term": "half off",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "半价；打五折",
+      "explanationZh": "原价减掉一半，付的钱也是原价的一半。",
+      "examples": [
+        {
+          "en": "Are both pairs half off, or just the second pair?",
+          "zh": "两双都打五折，还是只有第二双打五折？",
+          "scenarioZh": "确认鞋店多件优惠"
+        }
+      ],
+      "usageNotesZh": [
+        "第二件半价常写成 Buy one, get one half off."
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "storewide",
+      "term": "storewide",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "全店范围的",
+      "explanationZh": "促销覆盖整家店，而不是只限某个货架或品类；具体例外要看活动说明。",
+      "examples": [
+        {
+          "en": "Does the storewide sale include items that are already marked down?",
+          "zh": "这次全店促销也包括已经降价的商品吗？",
+          "scenarioZh": "确认已降价商品能否再打折"
+        }
+      ],
+      "usageNotesZh": [
+        "常放在 sale 或 discount 前面；广告里的 20% off storewide 表示全店打八折。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "这里的 -wide 表示覆盖整个范围，citywide 则是全市范围的。"
+      }
+    },
+    {
+      "id": "fine-print",
+      "term": "fine print",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "条款细则；小字说明",
+      "explanationZh": "大字写优惠，小字里才写限制条件，比如哪些款式不参加。",
+      "examples": [
+        {
+          "en": "The fine print says the discount only applies to full-price items.",
+          "zh": "小字说明里写着，折扣只适用于正价商品。",
+          "scenarioZh": "查看优惠券限制"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 read the fine print；说某条限制藏在细则里用 in the fine print。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "one-per-customer",
+      "term": "one per customer",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "每人限购一件",
+      "explanationZh": "促销时，商家限制每位顾客可以买多少件指定商品。",
+      "examples": [
+        {
+          "en": "The headphones are limited to one per customer.",
+          "zh": "这款耳机每人限购一副。",
+          "scenarioZh": "询问能否给家人也买一副"
+        }
+      ],
+      "usageNotesZh": [
+        "one per order 是每单限一件，和按顾客限购不同。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "floor-model",
+      "term": "floor model",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "店内展示样机；陈列样品",
+      "explanationZh": "一直摆在卖场里供人查看或试用的那一件，不一定还有全新库存。",
+      "examples": [
+        {
+          "en": "Do you have another desk in stock, or is the floor model the last one?",
+          "zh": "这款书桌还有库存吗，还是只剩这张展示品了？",
+          "scenarioZh": "在家具店确认库存"
+        }
+      ],
+      "usageNotesZh": [
+        "常问 Is the floor model for sale? 确认展示品是否出售。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "floor 在这里指 sales floor（卖场），不是说样品一定放在地上。"
+      }
+    },
+    {
+      "id": "refurbished",
+      "term": "refurbished",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "翻新的；经整修的",
+      "explanationZh": "商品经过检查和必要的维修或整理后重新出售，不等于全新。",
+      "examples": [
+        {
+          "en": "Does this refurbished laptop come with a warranty?",
+          "zh": "这台翻新笔记本电脑有保修吗？",
+          "scenarioZh": "比较不同版本的笔记本电脑"
+        }
+      ],
+      "usageNotesZh": [
+        "manufacturer-refurbished 指由原厂翻新；仅标明开过箱并不表示翻新过。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "bundle",
+      "term": "bundle",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "组合套装",
+      "explanationZh": "几样商品打包成一套出售，比较价格时要先看里面包含什么。",
+      "examples": [
+        {
+          "en": "Does the bundle come with a second controller?",
+          "zh": "这套组合里有第二个手柄吗？",
+          "scenarioZh": "核对游戏机套装内容"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 a bundle of 加商品名称；也可以说 buy them as a bundle，表示成套买。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "sold-separately",
+      "term": "sold separately",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "另售；需另购",
+      "explanationZh": "图片里展示的配件不一定包含在标价内，看到这句就要另外算钱。",
+      "examples": [
+        {
+          "en": "The lamp is $35, but the bulb is sold separately.",
+          "zh": "灯卖35加元，但灯泡要另买。",
+          "scenarioZh": "核算买台灯的总价"
+        }
+      ],
+      "usageNotesZh": [
+        "标签上常省略主语和 be，写成 Batteries sold separately（电池另售）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "sell 的过去式和过去分词都是 sold。"
+      }
+    },
+    {
+      "id": "ring-up",
+      "term": "ring up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "用收银机为商品结账",
+      "explanationZh": "收银员把商品价格录入收银系统，准备收款。",
+      "examples": [
+        {
+          "en": "Could you ring these up separately? One is a gift.",
+          "zh": "能把这两件分开结账吗？其中一件是礼物。",
+          "scenarioZh": "希望两件商品各有一张收据"
+        }
+      ],
+      "usageNotesZh": [
+        "说商品扫出来是多少钱，可以说 It rang up at $30.（扫出来是30加元。）"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "ring 的过去式是 rang，过去分词是 rung。"
+      }
+    },
+    {
+      "id": "redeem",
+      "term": "redeem",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "兑换；使用积分或礼券",
+      "explanationZh": "把积攒的积分或手里的券用掉，换商品或抵一部分钱。",
+      "examples": [
+        {
+          "en": "Can I redeem my points for a gift card?",
+          "zh": "我的积分能换礼品卡吗？",
+          "scenarioZh": "向店员咨询会员积分用途"
+        }
+      ],
+      "usageNotesZh": [
+        "redeem A for B 中，用掉的是 A，换来的是 B。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "对应的名词是 redemption，会员页面的 redemption options 指兑换方式。"
+      }
+    },
+    {
+      "id": "come-to",
+      "term": "come to",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "合计为；总共是",
+      "explanationZh": "把各项费用加在一起，算出最后要付的金额。",
+      "examples": [
+        {
+          "en": "How much does it come to after tax?",
+          "zh": "算上税一共多少钱？",
+          "scenarioZh": "付款前确认含税总价"
+        }
+      ],
+      "usageNotesZh": [
+        "回答可以说 It comes to $56.50. 这里的 to 后直接接金额。"
+      ],
+      "tags": [
+        "canadian-life",
+        "boxing-day"
+      ],
+      "wordAnalysis": {
+        "textZh": "come 的过去式是 came，过去分词仍是 come。"
+      }
+    },
+    {
+      "id": "scarcity",
+      "term": "scarcity",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "稀缺；供给不足",
+      "explanationZh": "相对于想要它的人或实际需要，可用的东西不够多。",
+      "examples": [
+        {
+          "en": "A countdown timer can create a sense of scarcity even when stock is plentiful.",
+          "zh": "即使库存充足，倒计时也能制造稀缺感。",
+          "scenarioZh": "分析购物网站如何营造紧迫感"
+        }
+      ],
+      "usageNotesZh": [
+        "a sense of scarcity 强调主观感受，a scarcity of 后面接具体缺少的东西。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容词 scarce 表示稀缺的；副词 scarcely 通常表示“几乎不”。"
+      }
+    },
+    {
+      "id": "perceived",
+      "term": "perceived",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "人们感受到的；主观认定的",
+      "explanationZh": "强调某件事在人们眼里是什么样，并不保证这种看法符合实际。",
+      "examples": [
+        {
+          "en": "The samples were identical, but a higher price increased perceived quality.",
+          "zh": "样品完全相同，但标价更高时，人们觉得品质更好。",
+          "scenarioZh": "解释价格标签对评价的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 perceived value（感知价值）和 perceived risk（感知风险）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "动词 perceive 表示察觉或看待，名词 perception 可以指人们形成的看法。"
+      }
+    },
+    {
+      "id": "salient",
+      "term": "salient",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "突出的；引人注意的",
+      "explanationZh": "在众多信息中，某个特征特别容易被注意到，因而可能影响判断。",
+      "examples": [
+        {
+          "en": "The red label made the discount more salient than the total price.",
+          "zh": "红色标签让折扣比总价更引人注意。",
+          "scenarioZh": "分析商品标签的视觉设计"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a salient feature；make something more salient 表示让某事物更显眼。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "frame",
+      "term": "frame",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "以特定方式呈现或表述",
+      "explanationZh": "事实不变，换个说法就能让人把注意力放在不同的方面。",
+      "examples": [
+        {
+          "en": "The ad framed the fee as a dollar a day rather than $365 a year.",
+          "zh": "广告把这笔费用说成每天一加元，而不是每年365加元。",
+          "scenarioZh": "比较订阅费的两种表述"
+        }
+      ],
+      "usageNotesZh": [
+        "用 frame A as B 表示把 A 描述成 B。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "可以联想画框（frame）：选哪一部分放进框里，会影响别人看到什么。"
+      }
+    },
+    {
+      "id": "aversion",
+      "term": "aversion",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "反感；强烈的回避倾向",
+      "explanationZh": "某种结果让人很不愿意接受，以至于做决定时会刻意避开它。",
+      "examples": [
+        {
+          "en": "An aversion to waste led some diners to order smaller portions.",
+          "zh": "一些顾客不愿浪费食物，所以点了小份。",
+          "scenarioZh": "解释餐厅顾客选择小份的原因"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 an aversion to 加名词或动名词；loss aversion 指损失厌恶。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容词 averse 表示不情愿的；adverse 则表示不利的，如 adverse effects。"
+      }
+    },
+    {
+      "id": "sway",
+      "term": "sway",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "左右；影响某人的判断",
+      "explanationZh": "一个细节或一句话使人改变原来的想法，或在几个选项中偏向一方。",
+      "examples": [
+        {
+          "en": "A single negative review swayed several shoppers who had been ready to buy.",
+          "zh": "一条差评就让几位原本准备购买的顾客改变了主意。",
+          "scenarioZh": "分析评论对购买决定的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 sway someone's decision 或 be swayed by something。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "propensity",
+      "term": "propensity",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "倾向；做某事的习性",
+      "explanationZh": "描述一个人或群体比较容易表现出的某种行为，语气偏正式。",
+      "examples": [
+        {
+          "en": "The survey found a greater propensity to switch brands among younger shoppers.",
+          "zh": "调查发现，年轻顾客更倾向于换品牌。",
+          "scenarioZh": "比较不同年龄群体的品牌忠诚度"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 a propensity to do something，也可说 a propensity for 加名词。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "rationalize",
+      "term": "rationalize",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "为自己的行为找看似合理的理由",
+      "explanationZh": "已经想做或做了某件事，再给自己一个听起来有道理的解释。",
+      "examples": [
+        {
+          "en": "He rationalized the purchase by telling himself he would use the camera every day.",
+          "zh": "他告诉自己每天都会用这台相机，以此为这次购买找理由。",
+          "scenarioZh": "讨论冲动购物后的自我解释"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 rationalize a decision by doing something，语气往往带有质疑。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "rational 是“理性的”，但 rationalize 在这里不等于理性分析。"
+      }
+    },
+    {
+      "id": "counterintuitive",
+      "term": "counterintuitive",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "有悖直觉的",
+      "explanationZh": "结果和人第一反应猜的正好不同，但不一定是错的。",
+      "examples": [
+        {
+          "en": "The experiment yielded a counterintuitive result: fewer options led to more sales.",
+          "zh": "实验得出了一个有悖直觉的结果：减少选项后，销量反而上升了。",
+          "scenarioZh": "介绍商品选择实验"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 It may seem counterintuitive, but...，先承认听起来反常，再解释原因。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "counter- 表示“与……相反”，intuitive 表示凭直觉的。"
+      }
+    },
+    {
+      "id": "conform-to",
+      "term": "conform to",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "遵从；顺应",
+      "explanationZh": "为了和周围的人保持一致，按群体的习惯或期待行事。",
+      "examples": [
+        {
+          "en": "Some students bought expensive shoes to conform to their peers' expectations.",
+          "zh": "一些学生为了迎合同龄人的期待，买了昂贵的鞋。",
+          "scenarioZh": "讨论同伴压力对消费的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "to 后可接 social norms（社会规范）或 expectations（期待）。"
+      ],
+      "tags": [
+        "toefl-sat",
+        "consumer-psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "conformity 指遵从或从众，和表示“确认”的 confirmation 不同。"
+      }
+    }
+  ]
+}
