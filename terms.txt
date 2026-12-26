@@ -116,6 +116,7 @@ availability
 available balance
 available credit
 available to start
+aversion
 bachelor apartment
 back in
 back in stock
@@ -245,6 +246,7 @@ bowling
 box office
 box spring
 box up
+Boxing Day
 braking distance
 branch number
 brand-name medication
@@ -272,6 +274,7 @@ bulk section
 bulky item
 bumper-to-bumper
 bunch
+bundle
 bundle deal
 bundle up
 bungee cord
@@ -418,6 +421,7 @@ collateral
 collect points
 collection day
 combo
+come to
 comforter
 commission
 committee
@@ -446,6 +450,7 @@ confirmation email
 confirmation number
 conflate
 conflict of interest
+conform to
 connect service
 connecting bus
 connecting flight
@@ -479,6 +484,7 @@ cough drop
 cough syrup
 counter service
 counterclockwise
+counterintuitive
 coupon
 course
 course credit
@@ -836,6 +842,7 @@ final grade
 final sale
 final stop
 findings
+fine print
 fire alarm
 fire drill
 first come, first served
@@ -858,6 +865,7 @@ flat tire
 flat white
 fleece
 flip
+floor model
 floss
 flourish
 flu
@@ -888,6 +896,7 @@ formatting requirements
 fortified
 forwarding address
 four-wheel drive
+frame
 fraud alert
 free sample
 free shipping
@@ -983,6 +992,7 @@ guidance counsellor
 guided tour
 gym membership
 hail a cab
+half off
 half-and-half
 half-caf
 hamper
@@ -1246,6 +1256,7 @@ management office
 manuscript
 marbling
 marinate
+mark down
 markdown
 marked down
 marking scheme
@@ -1396,6 +1407,7 @@ on time
 on-peak hours
 on-ramp
 onboarding
+one per customer
 one-on-one meeting
 one-time passcode
 one-way street
@@ -1517,6 +1529,7 @@ pending transaction
 pension plan
 per customer
 per diem
+perceived
 percent daily value
 performance review
 permanent position
@@ -1654,6 +1667,7 @@ proof of payment
 proof of purchase
 proof of residency
 proofread
+propensity
 property manager
 property tax
 proposal
@@ -1688,6 +1702,7 @@ rain date
 ramp
 random screening
 rash
+rationalize
 raw meat
 razor
 reading list
@@ -1710,6 +1725,7 @@ recruiter
 recycling bin
 recycling pickup
 red tape
+redeem
 redeem points
 reduce
 reduced fare
@@ -1724,6 +1740,7 @@ refrigerate
 refund
 refund method
 refund policy
+refurbished
 regional transit
 register
 registered mail
@@ -1821,6 +1838,7 @@ ribeye
 rider
 rideshare
 right of way
+ring up
 rink
 rinse
 rinse aid
@@ -1871,6 +1889,7 @@ salary expectations
 salary range
 sale price
 sales tax
+salient
 salt
 salt truck
 sanitize
@@ -1879,6 +1898,7 @@ saucepan
 sauté
 savings account
 scale
+scarcity
 scarf
 scenic route
 schedule change
@@ -1968,6 +1988,7 @@ shipping fee
 shipping label
 shoe size
 shoot someone a text
+shop around
 shopping basket
 shopping cart
 short turn
@@ -2060,6 +2081,7 @@ soft inquiry
 soggy
 sold loose
 sold out
+sold separately
 sore throat
 southbound
 souvenir
@@ -2135,6 +2157,7 @@ store associate
 store brand
 store credit
 store flyer
+storewide
 storm drain
 straight leg
 strap in
@@ -2183,6 +2206,7 @@ susceptible to
 suspicious transaction
 swab
 swamped
+sway
 Swiffer
 swim lesson
 swim test
@@ -2346,6 +2370,7 @@ unpaid leave
 unreliable narrator
 unsweetened
 up in the air
+up to
 urgent care
 urine test
 usage charge
