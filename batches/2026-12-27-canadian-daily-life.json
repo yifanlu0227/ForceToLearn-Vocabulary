@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-27-canadian-daily-life",
+  "title": "雪场租装备与滑行交流｜地形、作用力与变化趋势",
+  "publishedOn": "2026-12-27",
+  "entries": [
+    {
+      "id": "rental-counter",
+      "term": "rental counter",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "租赁柜台",
+      "explanationZh": "到了雪场，要领预订的装备或换尺码，可以找这个柜台。",
+      "examples": [
+        {
+          "en": "Do I need to show my booking confirmation at the rental counter?",
+          "zh": "我在租赁柜台需要出示预订确认单吗？",
+          "scenarioZh": "到雪场领装备"
+        }
+      ],
+      "usageNotesZh": [
+        "在柜台办理业务用 at the rental counter。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": "rental 是 rent（租用）的名词形式，也可指租来的物品。"
+      }
+    },
+    {
+      "id": "ski-boots",
+      "term": "ski boots",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "滑雪靴",
+      "explanationZh": "穿在脚上、能扣进滑雪板固定器的硬靴子，和走雪地穿的保暖靴不同。",
+      "examples": [
+        {
+          "en": "Could I try these ski boots in a smaller size?",
+          "zh": "这双滑雪靴我能试试小一码的吗？",
+          "scenarioZh": "试穿双板滑雪靴"
+        }
+      ],
+      "usageNotesZh": [
+        "一双说 a pair of ski boots，单指左脚那只说 my left ski boot。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "heel",
+      "term": "heel",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "脚后跟",
+      "explanationZh": "试鞋时说脚后面往上滑，指的就是这个部位。",
+      "examples": [
+        {
+          "en": "My heel lifts up when I bend my knees.",
+          "zh": "我一屈膝，脚后跟就会抬起来。",
+          "scenarioZh": "向店员描述靴内松动"
+        }
+      ],
+      "usageNotesZh": [
+        "鞋子磨脚后跟可以说 The boot rubs against my heel."
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "shin",
+      "term": "shin",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "小腿前侧",
+      "explanationZh": "从膝盖下方到脚踝上方，迎面能摸到硬骨头的那一面。",
+      "examples": [
+        {
+          "en": "The top of the boot digs into my shin.",
+          "zh": "靴口硌得我小腿前面疼。",
+          "scenarioZh": "试穿时指出压痛位置"
+        }
+      ],
+      "usageNotesZh": [
+        "说护胫用 shin guards。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": "小腿前面是 shin，后面肌肉鼓起的部分是 calf。"
+      }
+    },
+    {
+      "id": "pinch",
+      "term": "pinch",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "夹得疼；挤脚",
+      "explanationZh": "鞋子某个地方太紧，把脚趾或脚侧挤得不舒服。",
+      "examples": [
+        {
+          "en": "These boots pinch my little toes.",
+          "zh": "这双靴子挤得我小脚趾疼。",
+          "scenarioZh": "请店员换靴子"
+        }
+      ],
+      "usageNotesZh": [
+        "可以让鞋作主语，直接说 These shoes pinch."
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "buckle",
+      "term": "buckle",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "搭扣；扣具",
+      "explanationZh": "雪靴上扳下来就能扣紧的部件。说哪一个坏了，可以指明它的位置。",
+      "examples": [
+        {
+          "en": "The bottom buckle on my right boot won't close.",
+          "zh": "我右脚靴子最下面的搭扣扣不上。",
+          "scenarioZh": "检查租来的雪靴"
+        }
+      ],
+      "usageNotesZh": [
+        "扣上搭扣说 fasten the buckle，解开说 undo the buckle。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": "buckle 也能作动词，反义词 unbuckle 表示解开扣子。"
+      }
+    },
+    {
+      "id": "loosen",
+      "term": "loosen",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "把……调松",
+      "explanationZh": "东西勒得慌时，把它放松一点，不一定要完全解开。",
+      "examples": [
+        {
+          "en": "Could you loosen this strap a little?",
+          "zh": "能帮我把这根带子调松一点吗？",
+          "scenarioZh": "调整头盔系带"
+        }
+      ],
+      "usageNotesZh": [
+        "表示调松多少可说 loosen it a notch（调松一格）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": "loose 表示“松的”，loosen 表示“使变松”；别和 lose（丢失）混淆。"
+      }
+    },
+    {
+      "id": "tighten",
+      "term": "tighten",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "收紧；拧紧",
+      "explanationZh": "带子太松就把它拉紧，螺丝松了也可以用这个词。",
+      "examples": [
+        {
+          "en": "How do I tighten the strap on these goggles?",
+          "zh": "这副雪镜的带子怎么收紧？",
+          "scenarioZh": "请教雪镜调节方式"
+        }
+      ],
+      "usageNotesZh": [
+        "说收紧某物用 tighten 加物品名，也可以说 tighten it up。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": "tight 是“紧的”，加上 -en 变成表示状态变化的动词 tighten。"
+      }
+    },
+    {
+      "id": "fog-up",
+      "term": "fog up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "起雾；蒙上水汽",
+      "explanationZh": "镜片上凝了一层细小水珠，隔着它看东西就模糊了。",
+      "examples": [
+        {
+          "en": "My goggles fogged up as soon as I went inside.",
+          "zh": "我一进屋，雪镜就起雾了。",
+          "scenarioZh": "进休息大厅取暖"
+        }
+      ],
+      "usageNotesZh": [
+        "镜片或车窗可以直接作主语；防雾涂层叫 anti-fog coating。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "equipment"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ski-rack",
+      "term": "ski rack",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "滑雪板架",
+      "explanationZh": "雪场休息大厅外常见的架子，进去吃饭前可以把雪板放在那里。",
+      "examples": [
+        {
+          "en": "I left my skis on the ski rack by the side door.",
+          "zh": "我把雪板放在侧门旁的滑雪板架上了。",
+          "scenarioZh": "在大厅外找雪板"
+        }
+      ],
+      "usageNotesZh": [
+        "说雪板放在架子上用 on the ski rack。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "ski-hill"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "green-circle",
+      "term": "green circle",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "标示较容易雪道的绿色圆圈",
+      "explanationZh": "在北美雪道图上，这个标志通常代表该雪场相对容易的路线。",
+      "examples": [
+        {
+          "en": "Is there a run marked with a green circle from the top of this lift?",
+          "zh": "从这条缆车的上站出发，有标着绿色圆圈的雪道吗？",
+          "scenarioZh": "坐缆车前看雪道图"
+        }
+      ],
+      "usageNotesZh": [
+        "口语中也会用 a green run 指这类雪道。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "ski-hill"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "icy-patch",
+      "term": "icy patch",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "一小片结冰的地方",
+      "explanationZh": "周围还是雪，只有一块地面冻得又硬又滑。",
+      "examples": [
+        {
+          "en": "There's an icy patch just past the bend.",
+          "zh": "刚过弯就有一块结冰的地方。",
+          "scenarioZh": "跟同伴描述雪况"
+        }
+      ],
+      "usageNotesZh": [
+        "路面有好几处结冰可说 icy patches on the road。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "ski-hill"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "pick-up-speed",
+      "term": "pick up speed",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "逐渐加速",
+      "explanationZh": "刚开始还慢，往下滑了一段就越来越快，未必是主动加速。",
+      "examples": [
+        {
+          "en": "I picked up speed on the way down and went right past my friend.",
+          "zh": "我往下滑时速度越来越快，一下就超过了朋友。",
+          "scenarioZh": "回顾第一次滑长坡"
+        }
+      ],
+      "usageNotesZh": [
+        "speed 前不加冠词；也可以说 The train is picking up speed."
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "ski-hill"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "catch-an-edge",
+      "term": "catch an edge",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "卡刃；板刃意外挂住雪面",
+      "explanationZh": "滑行中板刃突然咬住雪面，身体却还在往前走，人就容易失去平衡。",
+      "examples": [
+        {
+          "en": "I caught an edge halfway through the turn and fell over.",
+          "zh": "我转弯转到一半卡了刃，摔倒了。",
+          "scenarioZh": "跟同伴解释摔倒原因"
+        }
+      ],
+      "usageNotesZh": [
+        "描述在哪儿卡刃，可以说 catch an edge on a turn（转弯时卡刃）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "ski-hill"
+      ],
+      "wordAnalysis": {
+        "textZh": "catch 的过去式和过去分词都是 caught。"
+      }
+    },
+    {
+      "id": "wipe-out",
+      "term": "wipe out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "摔个大跟头",
+      "explanationZh": "滑雪、滑板或骑车时失控摔倒，朋友间讲起来很口语化。",
+      "examples": [
+        {
+          "en": "I wiped out right in front of the instructor.",
+          "zh": "我就在教练面前摔了个大跟头。",
+          "scenarioZh": "课后和朋友聊滑雪"
+        }
+      ],
+      "usageNotesZh": [
+        "这个意思下不用接宾语；说 wipe out a village 则是摧毁村庄。"
+      ],
+      "tags": [
+        "canadian-life",
+        "skiing",
+        "ski-hill"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "gradient",
+      "term": "gradient",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "坡度；变化率",
+      "explanationZh": "描述山路时说的是坡有多陡；描述气温时说的是温度随距离变化得有多快。",
+      "examples": [
+        {
+          "en": "The gradient increases sharply over the last hundred metres of the climb.",
+          "zh": "最后一百米上坡路的坡度陡然增大。",
+          "scenarioZh": "阅读地形调查报告"
+        }
+      ],
+      "usageNotesZh": [
+        "陡坡可说 a steep gradient，温度梯度是 a temperature gradient。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "geography"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "friction",
+      "term": "friction",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "摩擦力；摩擦",
+      "explanationZh": "两个表面接触时，阻碍它们相对滑动的力。引申到人际关系中，也可以指彼此间的不和。",
+      "examples": [
+        {
+          "en": "The researchers measured the friction between the ski and the snow.",
+          "zh": "研究人员测量了滑雪板和雪面之间的摩擦力。",
+          "scenarioZh": "阅读运动科学实验"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 friction between A and B；表示引发矛盾可说 cause friction。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "physics"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "exert",
+      "term": "exert",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "施加；发挥",
+      "explanationZh": "强调某种力量或影响实际作用到了对象身上，不只是说它存在。",
+      "examples": [
+        {
+          "en": "The ice exerted enough pressure on the rock to widen the crack.",
+          "zh": "冰对岩石施加的压力足以使裂缝变宽。",
+          "scenarioZh": "分析岩石风化过程"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 exert pressure on 或 exert influence over，别漏掉表示压力或影响的名词。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "geology"
+      ],
+      "wordAnalysis": {
+        "textZh": "exert oneself 表示努力使劲，相关名词 exertion 常指费力的活动。"
+      }
+    },
+    {
+      "id": "dissipate",
+      "term": "dissipate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "逐渐消散；使消散",
+      "explanationZh": "原本聚在一起的雾、热量或紧张情绪慢慢散开，效果越来越弱。",
+      "examples": [
+        {
+          "en": "The fog began to dissipate as the valley warmed up.",
+          "zh": "随着山谷变暖，雾开始消散。",
+          "scenarioZh": "阅读山区天气记录"
+        }
+      ],
+      "usageNotesZh": [
+        "可以说 heat dissipates（热量散去），也可以说 fins dissipate heat（散热片散热）。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "weather"
+      ],
+      "wordAnalysis": {
+        "textZh": "技术文章中的 heat dissipation 就是“散热”，dissipation 是 dissipate 的名词形式。"
+      }
+    },
+    {
+      "id": "counteract",
+      "term": "counteract",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "抵消；减弱……的作用",
+      "explanationZh": "一种作用把结果往一个方向推，另一种作用往反方向拉，两者可能只抵消一部分。",
+      "examples": [
+        {
+          "en": "New bus routes helped counteract the effects of the rail closure.",
+          "zh": "新开通的公交线路帮助减轻了铁路停运的影响。",
+          "scenarioZh": "分析交通政策成效"
+        }
+      ],
+      "usageNotesZh": [
+        "直接接宾语，常见 counteract the effects of，不用再加 against。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "public-policy"
+      ],
+      "wordAnalysis": {
+        "textZh": "counter- 在这里表示反向作用；对比 interact（相互作用）。"
+      }
+    },
+    {
+      "id": "momentum",
+      "term": "momentum",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "发展势头；动量",
+      "explanationZh": "写社会运动时，指事情已经推进起来、能带着更多人继续走下去的势头。物理文章里则指动量。",
+      "examples": [
+        {
+          "en": "The campaign gained momentum after several towns joined in.",
+          "zh": "几个城镇加入后，这场运动声势渐大。",
+          "scenarioZh": "阅读社会运动史"
+        }
+      ],
+      "usageNotesZh": [
+        "势头减弱说 lose momentum，保持势头说 maintain momentum。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "abrupt",
+      "term": "abrupt",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "突然的；出乎意料的",
+      "explanationZh": "强调变化来得快，几乎没有铺垫或过渡，读者可能还没反应过来。",
+      "examples": [
+        {
+          "en": "The abrupt ending leaves the reader unsure whether the brothers ever meet again.",
+          "zh": "结尾戛然而止，读者无从判断兄弟俩后来是否重逢。",
+          "scenarioZh": "评论短篇小说结局"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 an abrupt shift in tone，表示语气突然转变。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容人说话时，abrupt 常指简短生硬，容易让人觉得不客气。"
+      }
+    },
+    {
+      "id": "undulating",
+      "term": "undulating",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "起伏和缓的；波浪般起伏的",
+      "explanationZh": "描写一眼望过去高低相间、像波浪一样连绵的地形或线条。",
+      "examples": [
+        {
+          "en": "The railway winds through undulating farmland before reaching the coast.",
+          "zh": "铁路蜿蜒穿过起伏的农田，最后抵达海岸。",
+          "scenarioZh": "阅读旅行文学"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 undulating hills 和 gently undulating terrain。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "landscape"
+      ],
+      "wordAnalysis": {
+        "textZh": "动词 undulate 表示像波浪一样起伏，名词 undulation 可指一道起伏。"
+      }
+    },
+    {
+      "id": "traverse",
+      "term": "traverse",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "横穿；穿越",
+      "explanationZh": "从一侧到另一侧穿过一片区域，常用来写路线、远征或动物迁徙。",
+      "examples": [
+        {
+          "en": "The herd traverses a frozen lake each winter to reach its feeding grounds.",
+          "zh": "每年冬天，兽群都会穿过一座冰封的湖泊，到达觅食地。",
+          "scenarioZh": "阅读动物迁徙研究"
+        }
+      ],
+      "usageNotesZh": [
+        "比 cross 更偏书面，直接说 traverse the lake，不必再加 across。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "proportional-to",
+      "term": "proportional to",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "与……成正比",
+      "explanationZh": "严格来说，一项变成两倍，另一项也变成两倍，两者的比值保持不变。",
+      "examples": [
+        {
+          "en": "At a constant speed, the distance travelled is proportional to the time spent moving.",
+          "zh": "速度不变时，走过的距离与运动时间成正比。",
+          "scenarioZh": "解释距离和时间的关系"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 be directly proportional to 强调正比；成反比则说 be inversely proportional to。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "mathematics"
+      ],
+      "wordAnalysis": {
+        "textZh": "正相关只表示两者有同向变化的趋势，不一定满足正比关系。"
+      }
+    }
+  ]
+}
