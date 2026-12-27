@@ -4,6 +4,7 @@ a dollop of
 a pinch of
 a splash of
 ablation study
+abrupt
 absence
 abstract
 academic advisor
@@ -263,6 +264,7 @@ bruised
 brush off the car
 brutal
 buck
+buckle
 bug spray
 building management
 building manager
@@ -343,6 +345,7 @@ cashier
 cast
 casters
 catch a break
+catch an edge
 catch the bus
 catch up
 catchment area
@@ -483,6 +486,7 @@ cough
 cough drop
 cough syrup
 counter service
+counteract
 counterclockwise
 counterintuitive
 coupon
@@ -651,6 +655,7 @@ displace
 disproportionately
 dispute a charge
 dissertation
+dissipate
 distort
 dive bar
 diverge
@@ -788,6 +793,7 @@ exchange policy
 exchange rate
 exclusion
 exercise mat
+exert
 exhibit
 exit number
 expedite
@@ -874,6 +880,7 @@ fluctuate
 flurries
 flyer
 fob access
+fog up
 fold in
 follow up
 follow-up appointment
@@ -907,6 +914,7 @@ freezer burn
 freezing rain
 frequency
 fresh powder
+friction
 front desk
 front row
 frostbite
@@ -967,6 +975,7 @@ grab a bite
 grace period
 grade
 grade appeal
+gradient
 grading rubric
 graduate student
 graffiti
@@ -976,6 +985,7 @@ gratuity
 grease
 greasy spoon
 green bin
+green circle
 green onion
 green run
 gridlock
@@ -1022,6 +1032,7 @@ heartburn
 heat up
 heating
 heating outage
+heel
 height restriction
 helpline
 hem
@@ -1067,6 +1078,7 @@ ice scraper
 Iced Capp
 icy
 icy conditions
+icy patch
 identity verification
 idle
 impede
@@ -1225,6 +1237,7 @@ long shot
 long story short
 long-distance call
 loonie
+loosen
 lose your balance
 lost and found
 low balance alert
@@ -1317,6 +1330,7 @@ mobile wallet
 mobility device
 mocktail
 moguls
+momentum
 money order
 month-to-month
 monthly fee
@@ -1551,6 +1565,7 @@ phone screening
 photocopy
 physical
 pick up
+pick up speed
 pick up where we left off
 pickup location
 pickup notice
@@ -1563,6 +1578,7 @@ pillow sham
 pilot light
 PIN
 PIN change
+pinch
 pint
 piping hot
 pit
@@ -1670,6 +1686,7 @@ proofread
 propensity
 property manager
 property tax
+proportional to
 proposal
 protein
 provincial health card
@@ -1772,6 +1789,7 @@ rent increase
 rent receipt
 rent-geared-to-income
 rental application
+rental counter
 rental history
 rental listing
 rental package
@@ -1983,6 +2001,7 @@ shelf price
 shift
 shift schedule
 shift swap
+shin
 shipping address
 shipping fee
 shipping label
@@ -2032,12 +2051,14 @@ skate sharpening
 skating session
 sketchy
 skew
+ski boots
 ski goggles
 ski helmet
 ski hill
 ski lesson
 ski patrol
 ski poles
+ski rack
 ski resort
 ski run
 skid
@@ -2270,6 +2291,7 @@ ticket machine
 ticket transfer
 tied up
 tight squeeze
+tighten
 time-of-use rate
 timeline
 timesheet
@@ -2331,6 +2353,7 @@ transit number
 transit operator
 transit pass
 travel advance
+traverse
 treadmill
 treatment plan
 triage
@@ -2358,6 +2381,7 @@ underground parking
 underscore
 understated
 understudy
+undulating
 unfurnished
 union dues
 unit number
@@ -2476,6 +2500,7 @@ winter storm warning
 winter tires
 wipe
 wipe down
+wipe out
 wiper blade
 wiper blades
 wire transfer
