@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-28-canadian-daily-life",
+  "title": "手表维修与柜台沟通｜测量、时间顺序与叙事节奏",
+  "publishedOn": "2026-12-28",
+  "entries": [
+    {
+      "id": "jeweller",
+      "term": "jeweller",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "珠宝商；珠宝匠",
+      "explanationZh": "在商场里找人修表带，可以先问卖首饰或做首饰维修的店家是否接这类活。",
+      "examples": [
+        {
+          "en": "Is there a jeweller in this mall who replaces watch batteries?",
+          "zh": "这家商场里有帮人换手表电池的珠宝商吗？",
+          "scenarioZh": "向服务台问路"
+        }
+      ],
+      "usageNotesZh": [
+        "在珠宝店可以说 at the jeweller’s。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": "加拿大常见拼法是 jeweller，美国更常写 jeweler。"
+      }
+    },
+    {
+      "id": "battery-replacement",
+      "term": "battery replacement",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "更换电池",
+      "explanationZh": "维修价目表上看到这一项，说的是换电池这项服务。",
+      "examples": [
+        {
+          "en": "How much do you charge for a watch battery replacement?",
+          "zh": "你们给手表换电池收多少钱？",
+          "scenarioZh": "打电话问价"
+        }
+      ],
+      "usageNotesZh": [
+        "口头也可以直接问 Can you replace the battery in my watch?"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": "replacement 是 replace 的名词形式，既可指更换这个动作，也可指替换品。"
+      }
+    },
+    {
+      "id": "quartz",
+      "term": "quartz",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "石英",
+      "explanationZh": "手表上标着这个词，表示它靠石英晶体的振动来计时。",
+      "examples": [
+        {
+          "en": "Do you service both quartz and mechanical watches?",
+          "zh": "你们石英表和机械表都修吗？",
+          "scenarioZh": "确认修表业务"
+        }
+      ],
+      "usageNotesZh": [
+        "在 quartz watch 里，quartz 是修饰 watch 的名词。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "dial",
+      "term": "dial",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "表盘",
+      "explanationZh": "指针下面标有数字或刻度的那一面，不是最外面那层透明盖。",
+      "examples": [
+        {
+          "en": "Do you have this model with a blue dial?",
+          "zh": "这款有蓝色表盘的吗？",
+          "scenarioZh": "柜台挑选表款"
+        }
+      ],
+      "usageNotesZh": [
+        "描述表款常用 with a black dial 或 with a white dial。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "second-hand",
+      "term": "second hand",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "秒针",
+      "explanationZh": "表上用来指示秒数的那根针，跟分针很容易看混。",
+      "examples": [
+        {
+          "en": "The second hand moves, but the minute hand is stuck.",
+          "zh": "秒针在走，但分针卡住了。",
+          "scenarioZh": "描述手表故障"
+        }
+      ],
+      "usageNotesZh": [
+        "时针叫 hour hand，分针叫 minute hand。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": "注意 second-hand watch 是二手表，the second hand on a watch 才是表上的秒针。"
+      }
+    },
+    {
+      "id": "keep-time",
+      "term": "keep time",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "走时；计时",
+      "explanationZh": "用来评价钟表走得准不准，不只是看指针还动不动。",
+      "examples": [
+        {
+          "en": "Does it still keep good time after all these years?",
+          "zh": "这么多年过去了，它走时还准吗？",
+          "scenarioZh": "聊一块老表的状况"
+        }
+      ],
+      "usageNotesZh": [
+        "走得准常说 keep good time，走得不准说 keep poor time。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": "keep 的过去式和过去分词都是 kept。"
+      }
+    },
+    {
+      "id": "run-slow",
+      "term": "run slow",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "钟表走得慢",
+      "explanationZh": "表越走越落后，每天都比准确时间多慢一点。",
+      "examples": [
+        {
+          "en": "My watch has been running slow since I dropped it.",
+          "zh": "我的表自从摔过一次就一直走得慢。",
+          "scenarioZh": "告诉师傅故障起因"
+        }
+      ],
+      "usageNotesZh": [
+        "说现在慢了五分钟用 It’s five minutes slow，不一定表示一直走得慢。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "timekeeping"
+      ],
+      "wordAnalysis": {
+        "textZh": "run 的过去式是 ran，过去分词是 run。"
+      }
+    },
+    {
+      "id": "watch-strap",
+      "term": "watch strap",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "表带",
+      "explanationZh": "把表固定在手腕上的带子，尤其常用来指皮质、织物或橡胶表带。",
+      "examples": [
+        {
+          "en": "Can I get a leather watch strap instead of a metal bracelet?",
+          "zh": "我能换成皮表带，不用金属链带吗？",
+          "scenarioZh": "选购替换表带"
+        }
+      ],
+      "usageNotesZh": [
+        "在加拿大店里也常听到 watch band，泛指各种表带。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "wrist",
+      "term": "wrist",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "手腕",
+      "explanationZh": "手掌和小臂连接的地方，买表时量的腕围就是绕这里一圈的长度。",
+      "examples": [
+        {
+          "en": "Could you measure my wrist before you shorten the band?",
+          "zh": "能先量一下我的手腕再把表带改短吗？",
+          "scenarioZh": "调整表带长度"
+        }
+      ],
+      "usageNotesZh": [
+        "说手表戴在哪只手上，用 on my left wrist 或 on my right wrist。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "clasp",
+      "term": "clasp",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "搭扣；扣环",
+      "explanationZh": "表链或项链两端用来扣在一起的部件。",
+      "examples": [
+        {
+          "en": "The clasp keeps coming undone when I bend my wrist.",
+          "zh": "我一弯手腕，表扣就老是自己松开。",
+          "scenarioZh": "请店员检查表扣"
+        }
+      ],
+      "usageNotesZh": [
+        "扣好说 fasten the clasp，松开说 undo the clasp。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "link",
+      "term": "link",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "链节",
+      "explanationZh": "金属表链通常由一小节一小节连起来，调短时拆下来的每一节就叫这个。",
+      "examples": [
+        {
+          "en": "Could you take two links out of the bracelet?",
+          "zh": "能帮我从这条表链上拆掉两节吗？",
+          "scenarioZh": "试戴后调整松紧"
+        }
+      ],
+      "usageNotesZh": [
+        "加回一节可以说 put a link back in。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "scratch",
+      "term": "scratch",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "划痕",
+      "explanationZh": "硬物蹭过表面留下的一道印子，表面不一定裂开了。",
+      "examples": [
+        {
+          "en": "I noticed a scratch on the glass when I got home.",
+          "zh": "我到家后发现表玻璃上有一道划痕。",
+          "scenarioZh": "回店说明外观问题"
+        }
+      ],
+      "usageNotesZh": [
+        "浅划痕叫 a light scratch，深划痕叫 a deep scratch。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "wear-out",
+      "term": "wear out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "磨损到不能用；用坏",
+      "explanationZh": "用久了逐渐损坏，而不是突然摔坏。",
+      "examples": [
+        {
+          "en": "The strap wore out long before the watch stopped working.",
+          "zh": "表还没坏，表带就早已磨坏了。",
+          "scenarioZh": "解释为什么只换表带"
+        }
+      ],
+      "usageNotesZh": [
+        "物品作主语可以说 The strap wore out，也可以说 I wore out the strap。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": "wear 的过去式是 wore，过去分词是 worn；worn-out 表示已经磨坏的。"
+      }
+    },
+    {
+      "id": "in-house",
+      "term": "in-house",
+      "partsOfSpeech": [
+        "adverb"
+      ],
+      "definitionZh": "由店内人员完成；在内部处理",
+      "explanationZh": "店家自己有师傅做这项维修，不用转交给外面的维修点。",
+      "examples": [
+        {
+          "en": "Do you do the repairs in-house or send the watch out?",
+          "zh": "你们在店里自己修，还是把表送出去修？",
+          "scenarioZh": "确认维修地点"
+        }
+      ],
+      "usageNotesZh": [
+        "放在名词前也能作形容词，如 an in-house technician（店里的技术员）。"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "while-you-wait",
+      "term": "while you wait",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "当场等一会儿就能办好",
+      "explanationZh": "店铺用这句话表示顾客可以留下来等，不必改天再来取件。",
+      "examples": [
+        {
+          "en": "We can replace the battery while you wait.",
+          "zh": "您在这儿等一会儿，我们就能把电池换好。",
+          "scenarioZh": "店员说明服务时间"
+        }
+      ],
+      "usageNotesZh": [
+        "自己问店员时把 you 换成 I：Can you do it while I wait?"
+      ],
+      "tags": [
+        "canadian-life",
+        "watch-repair",
+        "service"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "calibrate",
+      "term": "calibrate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "校准",
+      "explanationZh": "拿标准值作参照，检查仪器读数和标准值之间的关系，必要时再作调整。",
+      "examples": [
+        {
+          "en": "The team calibrated the sensor against a reference thermometer.",
+          "zh": "团队用一支标准温度计作参照，校准了传感器。",
+          "scenarioZh": "说明实验准备步骤"
+        }
+      ],
+      "usageNotesZh": [
+        "calibrate A against B 中，A 是待校准的仪器，B 是参照标准。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "measurement"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 calibration 常见于 calibration curve（校准曲线）。"
+      }
+    },
+    {
+      "id": "precision",
+      "term": "precision",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "精密度；精确性",
+      "explanationZh": "在重复测量中，几次读数彼此很接近，说明精密度高，即便它们都偏离了真值。",
+      "examples": [
+        {
+          "en": "Taking readings indoors improved the precision of the measurements.",
+          "zh": "改在室内读数后，测量的精密度提高了。",
+          "scenarioZh": "比较实验条件"
+        }
+      ],
+      "usageNotesZh": [
+        "一般写作中 with precision 表示精准地，如 describe a scene with precision。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "measurement"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容词是 precise，副词是 precisely；注意名词结尾写作 -sion。"
+      }
+    },
+    {
+      "id": "accuracy",
+      "term": "accuracy",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "准确度；准确性",
+      "explanationZh": "测量时看结果离真实值有多近，核对报道时看描述是否符合事实。",
+      "examples": [
+        {
+          "en": "We checked the accuracy of the clock by comparing it with a radio time signal.",
+          "zh": "我们对照广播报时信号检查了这座钟走得准不准。",
+          "scenarioZh": "核对观测站时钟"
+        }
+      ],
+      "usageNotesZh": [
+        "质疑数据的准确性可以说 question the accuracy of the data。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "measurement"
+      ],
+      "wordAnalysis": {
+        "textZh": "accurate 表示准确的，inaccurate 表示不准确的；一处事实错误可以说 a factual inaccuracy。"
+      }
+    },
+    {
+      "id": "oscillate",
+      "term": "oscillate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "来回摆动；在两者之间摇摆",
+      "explanationZh": "既能写物体有规律地往复运动，也能写人的态度在两种立场之间反复变化。",
+      "examples": [
+        {
+          "en": "The narrator oscillates between admiration and resentment for her sister.",
+          "zh": "叙述者对姐姐的感情在钦佩和怨恨之间来回摇摆。",
+          "scenarioZh": "分析小说人物情感"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 oscillate between A and B；写钟摆运动则可以直接说 The pendulum oscillates."
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 oscillation 在物理学中可指一次完整的往复运动。"
+      }
+    },
+    {
+      "id": "intermittent",
+      "term": "intermittent",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "间歇性的；时断时续的",
+      "explanationZh": "一阵有、一阵没有，中间有停顿，不一定按固定间隔出现。",
+      "examples": [
+        {
+          "en": "Intermittent rain interrupted the excavation several times.",
+          "zh": "断断续续的雨让发掘工作中断了好几次。",
+          "scenarioZh": "考古队记录现场条件"
+        }
+      ],
+      "usageNotesZh": [
+        "也可形容信号时有时无，如 an intermittent signal。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "archaeology"
+      ],
+      "wordAnalysis": {
+        "textZh": "periodic 强调按一定周期出现，intermittent 只强调不连续。"
+      }
+    },
+    {
+      "id": "elapse",
+      "term": "elapse",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "时间流逝；过去",
+      "explanationZh": "正式叙述中用一段时间作主语，交代两件事之间隔了多久。",
+      "examples": [
+        {
+          "en": "Nearly a decade elapsed before the letters were published.",
+          "zh": "将近十年过去后，这批信件才得以出版。",
+          "scenarioZh": "介绍书信集的出版历程"
+        }
+      ],
+      "usageNotesZh": [
+        "常见结构是时间段加 elapsed before 从句。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "别和 lapse 混淆：a lapse in judgment 指一时判断失误。"
+      }
+    },
+    {
+      "id": "chronology",
+      "term": "chronology",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "事件发生的先后顺序；大事年表",
+      "explanationZh": "面对多份零散记录，先理清哪件事发生在前、哪件事发生在后。",
+      "examples": [
+        {
+          "en": "The dates on the envelopes helped establish the chronology of the dispute.",
+          "zh": "信封上的日期帮助研究者厘清了这场争端的时间顺序。",
+          "scenarioZh": "利用档案还原历史事件"
+        }
+      ],
+      "usageNotesZh": [
+        "按时间顺序排列常说 arrange in chronological order。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "precede",
+      "term": "precede",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "发生在……之前；先于",
+      "explanationZh": "把较早发生的事放在主语位置，只说明先后，不代表前者导致了后者。",
+      "examples": [
+        {
+          "en": "A fall in exports preceded the decline in factory employment.",
+          "zh": "出口额先出现下滑，随后工厂就业人数才开始减少。",
+          "scenarioZh": "比较两项经济指标"
+        }
+      ],
+      "usageNotesZh": [
+        "看到 A was preceded by B 时，先发生的是 B。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "economics"
+      ],
+      "wordAnalysis": {
+        "textZh": "precede 表示先于，proceed 则表示继续进行，如 proceed with the study。"
+      }
+    },
+    {
+      "id": "anachronism",
+      "term": "anachronism",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "时代错置；与时代不符的事物",
+      "explanationZh": "故事明明设定在一个年代，却出现了那个年代还没有的物件或说法。",
+      "examples": [
+        {
+          "en": "The wristwatch in the medieval banquet scene is an obvious anachronism.",
+          "zh": "中世纪宴会场景里出现手表，显然弄错了年代。",
+          "scenarioZh": "评论历史电影的道具"
+        }
+      ],
+      "usageNotesZh": [
+        "也可以形容今天已显得过时的制度，如 a bureaucratic anachronism。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "film"
+      ],
+      "wordAnalysis": {
+        "textZh": "与 chronology（年代顺序）中的 chron 一样，这里的 chron 也与时间有关。"
+      }
+    },
+    {
+      "id": "punctuate",
+      "term": "punctuate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "不时打断；穿插于……之间",
+      "explanationZh": "描述一段持续的声音、活动或文字中，间或出现特别显眼的停顿或事件。",
+      "examples": [
+        {
+          "en": "Long silences punctuate the sisters’ conversation.",
+          "zh": "姐妹俩谈话时，不时陷入长时间的沉默。",
+          "scenarioZh": "分析剧本中的对话节奏"
+        }
+      ],
+      "usageNotesZh": [
+        "常用被动结构 be punctuated by，如 a speech punctuated by applause。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": "可以把掌声想成给演讲加上的标点（punctuation），由此记住 punctuate 的穿插之意。"
+      }
+    }
+  ]
+}
