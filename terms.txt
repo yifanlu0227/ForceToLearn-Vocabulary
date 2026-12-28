@@ -24,6 +24,7 @@ account holder
 account number
 account statement
 accumulate
+accuracy
 acknowledgement
 action item
 activate a card
@@ -64,6 +65,7 @@ ambiguity
 ambivalent
 amenity
 amortization period
+anachronism
 ankle
 annual checkup
 annual fee
@@ -166,6 +168,7 @@ baste
 batter
 battery booster
 battery charger
+battery replacement
 beat
 bedbug inspection
 bedbugs
@@ -303,6 +306,7 @@ bylaw
 BYOB
 cage-free
 calendar invite
+calibrate
 call in sick
 call it a day
 call number
@@ -377,6 +381,7 @@ chip and PIN
 chip in
 chipped tooth
 cholesterol
+chronology
 cilantro
 circle back
 circuit breaker
@@ -389,6 +394,7 @@ claim
 claim form
 claim number
 clamshell
+clasp
 class participation
 class schedule
 clean up a spill
@@ -630,6 +636,7 @@ destination sign
 deter
 detour
 device financing
+dial
 dice
 dietary fibre
 dietary restriction
@@ -732,6 +739,7 @@ eavestrough
 eggplant
 eh
 EI premium
+elapse
 elective
 elective course
 electrical outlet
@@ -1089,6 +1097,7 @@ in person
 in season
 in stock
 in the same boat
+in-house
 in-network
 in-person class
 in-room safe
@@ -1121,6 +1130,7 @@ interest charge
 interlibrary loan
 intermediate class
 intermission
+intermittent
 internal temperature
 international roaming
 interview
@@ -1129,6 +1139,7 @@ introductory rate
 it's on me
 itemized receipt
 jaywalk
+jeweller
 job application
 job interview
 job offer
@@ -1149,6 +1160,7 @@ juxtapose
 keener
 keep
 keep someone in the loop
+keep time
 key card
 key deposit
 key fob
@@ -1217,6 +1229,7 @@ line of credit
 line up
 linen closet
 lineup
+link
 lint roller
 lint trap
 literature review
@@ -1442,6 +1455,7 @@ orientation
 original document
 original packaging
 original payment method
+oscillate
 ostensibly
 ottoman
 ounce
@@ -1633,6 +1647,8 @@ pre-authorized debit
 pre-authorized payment
 pre-order
 pre-washed
+precede
+precision
 preclude
 predate
 preheat
@@ -1703,6 +1719,7 @@ pull over
 pull the cord
 pullover
 pumped
+punctuate
 purchase interest
 push off
 put your name down
@@ -1710,6 +1727,7 @@ putty knife
 qualifications
 qualify
 quantity limit
+quartz
 queasy
 quiet floor
 quiet hours
@@ -1891,6 +1909,7 @@ rubberneck
 rubric
 run late
 run over
+run slow
 run something by someone
 runners
 running late
@@ -1932,6 +1951,7 @@ scope
 scramble
 scrape
 scrape the windshield
+scratch
 screen door
 screen share
 screening
@@ -1950,6 +1970,7 @@ seat number
 seat selection
 seat yourself
 seating
+second hand
 second interview
 secondary school
 secondary source
@@ -2450,6 +2471,7 @@ warranty
 washer fluid
 washroom
 waste collection
+watch strap
 water bill
 water damage
 water fountain
@@ -2463,6 +2485,7 @@ watered down
 waterproof
 weak signal
 wear and tear
+wear out
 weather advisory
 weather forecast
 weather stripping
@@ -2479,6 +2502,7 @@ well done
 westbound
 wet wipes
 while supplies last
+while you wait
 whip
 whisk
 whiteout
@@ -2524,6 +2548,7 @@ workplace policy
 wound care
 wrap
 wrap up
+wrist
 yard waste
 year-to-date earnings
 yield
