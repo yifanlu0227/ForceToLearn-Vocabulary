@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-29-canadian-daily-life",
+  "title": "试鞋与描述脚部不适｜材料特性、社会制约与文学表达",
+  "publishedOn": "2026-12-29",
+  "entries": [
+    {
+      "id": "big-toe",
+      "term": "big toe",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "大脚趾",
+      "explanationZh": "说哪根脚趾不舒服时，指脚内侧最粗的那一根。",
+      "examples": [
+        {
+          "en": "My right big toe hurts when I bend it.",
+          "zh": "我的右脚大脚趾一弯就疼。",
+          "scenarioZh": "在诊所说明疼痛部位"
+        }
+      ],
+      "usageNotesZh": [
+        "也可以说 the big toe on my right foot。"
+      ],
+      "tags": [
+        "canadian-life",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "toenail",
+      "term": "toenail",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "脚趾甲",
+      "explanationZh": "指脚趾上硬的那片指甲，和它下面的皮肉是不同部位。",
+      "examples": [
+        {
+          "en": "One corner of my toenail is lifting slightly.",
+          "zh": "我的脚趾甲有一个角微微翘起来了。",
+          "scenarioZh": "向护士描述看到的变化"
+        }
+      ],
+      "usageNotesZh": [
+        "说指甲下面用 under the toenail，指甲边缘用 the edge of the toenail。"
+      ],
+      "tags": [
+        "canadian-life",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": "手指甲是 fingernail，脚趾甲是 toenail；单说 nail 要靠上下文判断。"
+      }
+    },
+    {
+      "id": "sole",
+      "term": "sole",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "脚底；鞋底",
+      "explanationZh": "既能指脚朝地的那一面，也能指鞋子底下接触地面的部分。",
+      "examples": [
+        {
+          "en": "The sole of my left foot aches after a long walk.",
+          "zh": "走久了我左脚脚底就酸痛。",
+          "scenarioZh": "描述步行后的感受"
+        }
+      ],
+      "usageNotesZh": [
+        "the sole of my foot 是脚底，the sole of my shoe 是鞋底。"
+      ],
+      "tags": [
+        "canadian-life",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "arch",
+      "term": "arch",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "足弓",
+      "explanationZh": "脚底中间向上拱起的部分，试鞋时可以说这里有没有托住的感觉。",
+      "examples": [
+        {
+          "en": "I need more support under the arch of my foot.",
+          "zh": "我的足弓下面还需要多一点支撑。",
+          "scenarioZh": "挑选步行鞋"
+        }
+      ],
+      "usageNotesZh": [
+        "问鞋子有没有足弓支撑，可以说 Do these shoes have arch support?"
+      ],
+      "tags": [
+        "canadian-life",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": "arch 也指建筑的拱门。可把脚底中间想成一座小拱门，记住 arch 指足弓。"
+      }
+    },
+    {
+      "id": "instep",
+      "term": "instep",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "脚背隆起的部分",
+      "explanationZh": "系鞋带时，鞋舌下面那段脚背要是被压得难受，可以用这个词说清位置。",
+      "examples": [
+        {
+          "en": "The boot feels tight across the instep.",
+          "zh": "这只靴子勒脚背。",
+          "scenarioZh": "试穿冬靴"
+        }
+      ],
+      "usageNotesZh": [
+        "脚背高可以说 I have a high instep."
+      ],
+      "tags": [
+        "canadian-life",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "toe-box",
+      "term": "toe box",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "鞋头内供脚趾活动的空间",
+      "explanationZh": "鞋长合适，脚趾却挤在一起时，可能是鞋子前面的空间不够宽。",
+      "examples": [
+        {
+          "en": "Does this model come with a wider toe box?",
+          "zh": "这款有鞋头空间更宽的吗？",
+          "scenarioZh": "向鞋店店员询问宽度"
+        }
+      ],
+      "usageNotesZh": [
+        "宽度用 wide 或 narrow，想强调里面宽敞可以说 a roomy toe box。"
+      ],
+      "tags": [
+        "canadian-life",
+        "footwear"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "insole",
+      "term": "insole",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "鞋垫",
+      "explanationZh": "鞋里直接托着脚底的那一层，有的能拆下来换。",
+      "examples": [
+        {
+          "en": "Can I take the insoles out of these boots?",
+          "zh": "这双靴子的鞋垫能取出来吗？",
+          "scenarioZh": "购买靴子前确认结构"
+        }
+      ],
+      "usageNotesZh": [
+        "商品说明里的 removable insoles 指可拆卸鞋垫。"
+      ],
+      "tags": [
+        "canadian-life",
+        "footwear"
+      ],
+      "wordAnalysis": {
+        "textZh": "insole 在鞋内，outsole 是鞋底直接接触地面的外层。"
+      }
+    },
+    {
+      "id": "wiggle",
+      "term": "wiggle",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "小幅来回动；扭动",
+      "explanationZh": "不用挪动整只脚，只把脚趾轻轻来回动几下。",
+      "examples": [
+        {
+          "en": "I can barely wiggle my toes in these skates.",
+          "zh": "我穿这双冰鞋时，脚趾几乎动不了。",
+          "scenarioZh": "试穿冰鞋"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 wiggle your toes 或 wiggle your fingers，强调幅度小、动作反复。"
+      ],
+      "tags": [
+        "canadian-life",
+        "footwear"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "chafe",
+      "term": "chafe",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "反复摩擦使皮肤疼痛",
+      "explanationZh": "鞋边或衣物来回蹭同一处皮肤，蹭久了又红又疼。",
+      "examples": [
+        {
+          "en": "The backs of these shoes chafe my heels.",
+          "zh": "这双鞋的后帮磨脚后跟。",
+          "scenarioZh": "向店员解释退鞋原因"
+        }
+      ],
+      "usageNotesZh": [
+        "说衣物磨某处可用 chafe against the skin。"
+      ],
+      "tags": [
+        "canadian-life",
+        "footwear"
+      ],
+      "wordAnalysis": {
+        "textZh": "pinch 强调挤压，chafe 强调反复摩擦。"
+      }
+    },
+    {
+      "id": "break-in",
+      "term": "break in",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "把新鞋穿软、穿合脚",
+      "explanationZh": "新鞋刚上脚时有点硬，穿过几次后逐渐贴脚，这个过程就可以这样说。",
+      "examples": [
+        {
+          "en": "It took me a week to break in these boots.",
+          "zh": "这双靴子我穿了一周才穿顺脚。",
+          "scenarioZh": "聊新靴子的脚感"
+        }
+      ],
+      "usageNotesZh": [
+        "代词放在中间：break them in。"
+      ],
+      "tags": [
+        "canadian-life",
+        "footwear"
+      ],
+      "wordAnalysis": {
+        "textZh": "break 的过去式是 broke，过去分词是 broken。"
+      }
+    },
+    {
+      "id": "tender",
+      "term": "tender",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "一碰就疼的",
+      "explanationZh": "平时未必疼，但碰到或轻轻按到那个位置就觉得痛。",
+      "examples": [
+        {
+          "en": "The skin around the nail is tender to the touch.",
+          "zh": "指甲周围的皮肤一碰就疼。",
+          "scenarioZh": "描述触碰时的感觉"
+        }
+      ],
+      "usageNotesZh": [
+        "可以指出具体位置说 It’s tender right here."
+      ],
+      "tags": [
+        "canadian-life",
+        "clinic"
+      ],
+      "wordAnalysis": {
+        "textZh": "sore 泛指酸痛或疼痛，tender 更突出触碰时的痛感。"
+      }
+    },
+    {
+      "id": "throb",
+      "term": "throb",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "一跳一跳地疼",
+      "explanationZh": "疼痛像脉搏一样有节奏地一下下传来。",
+      "examples": [
+        {
+          "en": "My toe started throbbing on the bus home.",
+          "zh": "回家坐公交时，我的脚趾开始一跳一跳地疼。",
+          "scenarioZh": "说明疼痛出现的时间"
+        }
+      ],
+      "usageNotesZh": [
+        "常让疼痛部位作主语，也可说 a throbbing pain。"
+      ],
+      "tags": [
+        "canadian-life",
+        "clinic"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "sting",
+      "term": "sting",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "刺痛；火辣辣地疼",
+      "explanationZh": "形容皮肤表面突然有针扎般或火辣辣的痛感。",
+      "examples": [
+        {
+          "en": "The scrape on my knee stings when water touches it.",
+          "zh": "膝盖擦破的地方一碰水就刺痛。",
+          "scenarioZh": "描述擦伤处的感觉"
+        }
+      ],
+      "usageNotesZh": [
+        "别人问疼不疼，可以回答 It stings a bit."
+      ],
+      "tags": [
+        "canadian-life",
+        "clinic"
+      ],
+      "wordAnalysis": {
+        "textZh": "sting 的过去式和过去分词都是 stung。"
+      }
+    },
+    {
+      "id": "limp",
+      "term": "limp",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "一瘸一拐地走",
+      "explanationZh": "走路时一条腿不太敢使劲，两边的步子看起来不一样。",
+      "examples": [
+        {
+          "en": "I noticed I was limping on the way to the subway.",
+          "zh": "去地铁站的路上，我发现自己走路有点瘸。",
+          "scenarioZh": "描述走路姿势的变化"
+        }
+      ],
+      "usageNotesZh": [
+        "也可用名词说 walk with a limp。"
+      ],
+      "tags": [
+        "canadian-life",
+        "clinic"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "put-weight-on",
+      "term": "put weight on",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "让身体某部位承重",
+      "explanationZh": "站立或走路时把身体的重量压到某条腿或某只脚上。",
+      "examples": [
+        {
+          "en": "Can you put any weight on your left foot?",
+          "zh": "你的左脚能稍微承点重吗？",
+          "scenarioZh": "听懂诊所问诊问题"
+        }
+      ],
+      "usageNotesZh": [
+        "说完全不能承重可以用 I can’t put any weight on it."
+      ],
+      "tags": [
+        "canadian-life",
+        "clinic"
+      ],
+      "wordAnalysis": {
+        "textZh": "put weight on 后接脚或腿表示承重；put on weight 则是体重增加。"
+      }
+    },
+    {
+      "id": "compress",
+      "term": "compress",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "压缩；压紧",
+      "explanationZh": "施加压力让物体占的空间变小，常用于描述材料受力后的变化。",
+      "examples": [
+        {
+          "en": "The weight of the upper layers compresses the snow beneath them.",
+          "zh": "上层积雪的重量把下方的雪压实了。",
+          "scenarioZh": "解释积雪层的形成"
+        }
+      ],
+      "usageNotesZh": [
+        "compress A into B 可以表示把某物压成另一种形状，如 compress powder into tablets。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "physics"
+      ],
+      "wordAnalysis": {
+        "textZh": "compression 是压缩，compression ratio 指压缩比。"
+      }
+    },
+    {
+      "id": "elasticity",
+      "term": "elasticity",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "弹性",
+      "explanationZh": "材料被拉长或压扁后，撤去外力还能恢复原状的特性。",
+      "examples": [
+        {
+          "en": "The rubber lost much of its elasticity after years in the sun.",
+          "zh": "经过多年日晒，这块橡胶失去了大部分弹性。",
+          "scenarioZh": "分析材料老化"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 retain elasticity 表示保持弹性，regain elasticity 表示恢复弹性。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "materials"
+      ],
+      "wordAnalysis": {
+        "textZh": "elastic 是有弹性的；flexible 只强调容易弯曲，不保证能回弹。"
+      }
+    },
+    {
+      "id": "rigid",
+      "term": "rigid",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "僵硬的；缺乏变通的",
+      "explanationZh": "既能说材料不容易弯，也能说制度或观念很难随情况调整。",
+      "examples": [
+        {
+          "en": "The rigid class structure left little room for social mobility.",
+          "zh": "僵化的阶级结构让社会流动的空间很小。",
+          "scenarioZh": "分析历史上的社会分层"
+        }
+      ],
+      "usageNotesZh": [
+        "rigid rules 强调难以变通，strict rules 更强调要求严格。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 rigidity 可表示材料的刚性或思想的僵化。"
+      }
+    },
+    {
+      "id": "constrain",
+      "term": "constrain",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "限制；制约",
+      "explanationZh": "某个条件缩小了可选范围，但未必让一件事完全做不成。",
+      "examples": [
+        {
+          "en": "Limited access to credit constrained the expansion of small farms.",
+          "zh": "难以获得贷款制约了小型农场的扩张。",
+          "scenarioZh": "讨论农村经济发展"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 be constrained by time or money，表示受时间或资金限制。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "economics"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 constraint 指限制条件，如 budget constraints（预算限制）。"
+      }
+    },
+    {
+      "id": "disproportionate",
+      "term": "disproportionate",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "不成比例的；相对过大的",
+      "explanationZh": "把某个群体所占的份额和它承担的负担放在一起看，两者明显不相称。",
+      "examples": [
+        {
+          "en": "Rent takes up a disproportionate share of household income in the poorest districts.",
+          "zh": "在最贫困的街区，房租占家庭收入的比重过高。",
+          "scenarioZh": "解读住房负担调查"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 disproportionate to 表示与某事物不成比例，如 a penalty disproportionate to the offence。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "housing"
+      ],
+      "wordAnalysis": {
+        "textZh": "前缀 dis- 在这里表示否定；proportionate 是相称的。"
+      }
+    },
+    {
+      "id": "transient",
+      "term": "transient",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "短暂的；转瞬即逝的",
+      "explanationZh": "强调某种状态出现后很快消失，没有持续下去。",
+      "examples": [
+        {
+          "en": "The eruption caused a transient rise in lake temperature.",
+          "zh": "这次喷发使湖水温度短暂上升。",
+          "scenarioZh": "解读火山湖观测结果"
+        }
+      ],
+      "usageNotesZh": [
+        "a transient effect 指很快消失的影响；temporary 只说明不是永久的。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "geology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "subside",
+      "term": "subside",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "逐渐减弱；消退",
+      "explanationZh": "风浪、喧闹或紧张情绪从强烈慢慢归于平静。",
+      "examples": [
+        {
+          "en": "The debate resumed once the laughter subsided.",
+          "zh": "笑声渐渐平息后，辩论继续进行。",
+          "scenarioZh": "描述议会辩论现场"
+        }
+      ],
+      "usageNotesZh": [
+        "这个意思下用不及物动词，常让风暴、噪声或情绪作主语。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "debate"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "manifest",
+      "term": "manifest",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "显现；表现出",
+      "explanationZh": "原本看不见的倾向或问题，通过某种能观察到的现象显露出来。",
+      "examples": [
+        {
+          "en": "The shortage first manifested itself in longer queues at bakeries.",
+          "zh": "短缺最初表现为面包店门口的队伍变长了。",
+          "scenarioZh": "分析战时供应状况"
+        }
+      ],
+      "usageNotesZh": [
+        "manifest itself in 后接具体表现，manifest itself as 则引出呈现出的形式。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 manifestation 指具体表现，如 a manifestation of anxiety。"
+      }
+    },
+    {
+      "id": "betray",
+      "term": "betray",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "无意中流露；暴露",
+      "explanationZh": "人想藏住某种情绪，但一个表情或动作却让旁人看出了端倪。",
+      "examples": [
+        {
+          "en": "Only a slight tremor in her voice betrayed her fear.",
+          "zh": "只有声音里的一丝颤抖泄露了她的恐惧。",
+          "scenarioZh": "分析小说人物的潜台词"
+        }
+      ],
+      "usageNotesZh": [
+        "可让神情、语气或动作作主语，后接情感名词，如 His smile betrayed his relief."
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": "可想成表情“背叛”（betray）了努力掩饰的主人，于是泄露了真实感受。"
+      }
+    },
+    {
+      "id": "underlying",
+      "term": "underlying",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "深层的；潜在的",
+      "explanationZh": "表面现象背后还有更根本的因素，它不一定能直接看出来。",
+      "examples": [
+        {
+          "en": "The two poems share an underlying concern with the loss of language.",
+          "zh": "这两首诗背后有着共同的关切：语言的消亡。",
+          "scenarioZh": "比较两首诗的主题"
+        }
+      ],
+      "usageNotesZh": [
+        "an underlying cause 指深层原因，和直接触发事件的 immediate cause 有区别。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": "对应动词 underlie 意为构成……的基础，过去式是 underlay，过去分词是 underlain。"
+      }
+    }
+  ]
+}
