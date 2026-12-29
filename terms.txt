@@ -87,6 +87,7 @@ apply for a job
 appointment
 aquafit
 aquatic centre
+arch
 arch support
 area code
 area rug
@@ -183,7 +184,9 @@ benefits enrollment
 bereavement leave
 best before date
 best-before date
+betray
 bibliography
+big toe
 bike rack
 bike storage
 bill
@@ -254,6 +257,7 @@ Boxing Day
 braking distance
 branch number
 brand-name medication
+break in
 break room
 break time
 breakdown
@@ -360,6 +364,7 @@ ceiling fan
 ceiling stain
 certified cheque
 certified copy
+chafe
 chairlift
 change room
 chargeback
@@ -448,6 +453,7 @@ comp
 complimentary
 complimentary breakfast
 compost bin
+compress
 compromised card
 concede
 concession stand
@@ -466,6 +472,7 @@ connecting flight
 connecting room
 connection issue
 consent form
+constrain
 construction notice
 contactless payment
 contaminated
@@ -659,6 +666,7 @@ disinfect
 disinfectant
 disparity
 displace
+disproportionate
 disproportionately
 dispute a charge
 dissertation
@@ -740,6 +748,7 @@ eggplant
 eh
 EI premium
 elapse
+elasticity
 elective
 elective course
 electrical outlet
@@ -1113,6 +1122,8 @@ ingredient list
 inhaler
 inseam
 insofar as
+insole
+instep
 institution number
 instructor
 insufficient funds
@@ -1225,6 +1236,7 @@ lightheaded
 limescale
 limited stock
 limited-time offer
+limp
 line of credit
 line up
 linen closet
@@ -1279,6 +1291,7 @@ major revision
 make-up class
 make-up exam
 management office
+manifest
 manuscript
 marbling
 marinate
@@ -1722,6 +1735,7 @@ pumped
 punctuate
 purchase interest
 push off
+put weight on
 put your name down
 putty knife
 qualifications
@@ -1874,6 +1888,7 @@ ribeye
 rider
 rideshare
 right of way
+rigid
 ring up
 rink
 rinse
@@ -2124,6 +2139,7 @@ soggy
 sold loose
 sold out
 sold separately
+sole
 sore throat
 southbound
 souvenir
@@ -2184,6 +2200,7 @@ stepladder
 stick shift
 still or sparkling
 still water
+sting
 stir in
 stir-fry
 stitches
@@ -2224,6 +2241,7 @@ submerge
 submission deadline
 submission portal
 submit
+subside
 subsidize
 subsidized housing
 subsidized program
@@ -2288,6 +2306,7 @@ tenancy
 tenant
 tenant insurance
 tenant rights
+tender
 tenderize
 tenuous
 terminal
@@ -2306,6 +2325,7 @@ thermostat
 thesis
 threshold
 throat lozenge
+throb
 throw blanket
 ticket kiosk
 ticket machine
@@ -2324,6 +2344,8 @@ tire tread
 tissue
 to-go box
 toaster oven
+toe box
+toenail
 toilet brush
 toilet cleaner
 toilet paper
@@ -2368,6 +2390,7 @@ transfer point
 transfer recipient
 transfer window
 transferable skills
+transient
 transit delay
 transit map
 transit number
@@ -2399,6 +2422,7 @@ under the weather
 undercut
 undergraduate
 underground parking
+underlying
 underscore
 understated
 understudy
@@ -2509,6 +2533,7 @@ whiteout
 whole grain
 wide fit
 wide leg
+wiggle
 will call
 wilted
 wind chill
