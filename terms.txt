@@ -105,6 +105,7 @@ ATM fee
 attach
 attendance
 attendance policy
+attenuate
 audio description
 audit a course
 author contribution
@@ -310,6 +311,7 @@ bylaw
 BYOB
 cage-free
 calendar invite
+calf
 calibrate
 call in sick
 call it a day
@@ -480,6 +482,7 @@ contingent on
 contract position
 contract term
 converge
+convey
 conveyor belt
 cool down
 cooling centre
@@ -596,6 +599,7 @@ decongestant
 deductible
 deep clean
 deep end
+deep tissue massage
 defective
 defective item
 deferred exam
@@ -742,6 +746,7 @@ early check-in
 early dismissal
 earmark
 earmuffs
+ease up
 eastbound
 eavestrough
 eggplant
@@ -830,6 +835,7 @@ extrapolate
 extreme cold warning
 eye drops
 fabric softener
+face down
 facility closure
 faculty
 fair enough
@@ -848,6 +854,7 @@ fare inspector
 fare validator
 fare zone
 farebox
+fatigue
 faucet
 fed up
 fee waiver
@@ -913,6 +920,7 @@ food thermometer
 food-safe
 for here or to go
 for sure
+forearm
 foreign currency
 foreign transaction fee
 foreshadow
@@ -1023,6 +1031,7 @@ half off
 half-and-half
 half-caf
 hamper
+hamstring
 hand basket
 hand in
 hand sanitizer
@@ -1147,6 +1156,7 @@ international roaming
 interview
 interview panel
 introductory rate
+involuntary
 it's on me
 itemized receipt
 jaywalk
@@ -1178,6 +1188,7 @@ key fob
 keyword
 kindergarten
 knead
+knot
 lab
 lab meeting
 lab requisition
@@ -1271,6 +1282,7 @@ low stock
 low water pressure
 low-floor bus
 low-income discount
+lower back
 loyalty card
 loyalty points
 lucrative
@@ -1355,6 +1367,7 @@ mobile plan
 mobile wallet
 mobility device
 mocktail
+modulate
 moguls
 momentum
 money order
@@ -1459,6 +1472,7 @@ online portal
 online registration
 open enrollment
 open gym
+opening
 opening act
 order confirmation
 order number
@@ -1511,6 +1525,7 @@ page proof
 paid time off
 pain reliever
 painter's tape
+palpable
 pantry staples
 paper towel
 paperless billing
@@ -1572,6 +1587,7 @@ per customer
 per diem
 perceived
 percent daily value
+perception
 performance review
 permanent position
 permission form
@@ -1677,6 +1693,7 @@ prescription pickup
 prescription refill
 presentation
 preservative
+pressure
 previously frozen
 price adjustment
 price check
@@ -1793,9 +1810,11 @@ refurbished
 regional transit
 register
 registered mail
+registered massage therapist
 registrar
 registration deadline
 registration fee
+registration number
 registration opens
 regular
 regular fit
@@ -1901,6 +1920,7 @@ road conditions
 road rage
 road salt
 roadside assistance
+roll over
 rolling pin
 room for cream
 room number
@@ -2051,6 +2071,7 @@ short-staffed
 shortlist
 shotgun
 shoulder
+shoulder blade
 shovel
 shovel snow
 shower caddy
@@ -2200,6 +2221,7 @@ stepladder
 stick shift
 still or sparkling
 still water
+stimulus
 sting
 stir in
 stir-fry
@@ -2236,6 +2258,7 @@ study group
 study room
 stuffy nose
 sub
+subjective
 sublet
 submerge
 submission deadline
@@ -2264,6 +2287,7 @@ surcharge
 surplus
 susceptible to
 suspicious transaction
+sustained
 swab
 swamped
 sway
@@ -2323,6 +2347,7 @@ thermal underwear
 thermometer
 thermostat
 thesis
+thigh
 threshold
 throat lozenge
 throb
