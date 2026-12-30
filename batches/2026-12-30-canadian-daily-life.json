@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-30-canadian-daily-life",
+  "title": "按摩预约、身体部位与力度沟通｜感知、实验与艺术评论",
+  "publishedOn": "2026-12-30",
+  "entries": [
+    {
+      "id": "registered-massage-therapist",
+      "term": "registered massage therapist",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "注册按摩治疗师",
+      "explanationZh": "预约时想确认给自己做按摩的人是不是注册治疗师，可以直接问前台这个职称。",
+      "examples": [
+        {
+          "en": "Could you confirm that my appointment is with a registered massage therapist?",
+          "zh": "能帮我确认一下，给我安排的是注册按摩治疗师吗？",
+          "scenarioZh": "电话确认预约"
+        }
+      ],
+      "usageNotesZh": [
+        "在安省预约页面常见缩写 RMT，口头可以问 Am I booked with an RMT?"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "booking"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "opening",
+      "term": "opening",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "可预约的空档",
+      "explanationZh": "本来排得很满的日程里还有一个时间段可以约，或者有人取消后空出了位置。",
+      "examples": [
+        {
+          "en": "Do you have any openings after five today?",
+          "zh": "今天五点以后还有空档吗？",
+          "scenarioZh": "询问当天能否预约"
+        }
+      ],
+      "usageNotesZh": [
+        "有具体时间时可以说 an opening at six。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "booking"
+      ],
+      "wordAnalysis": {
+        "textZh": "opening hours 指营业时间，和能不能约到具体时段是两回事。"
+      }
+    },
+    {
+      "id": "deep-tissue-massage",
+      "term": "deep tissue massage",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "深层组织按摩",
+      "explanationZh": "预约菜单上的一种按摩项目，侧重较深层的肌肉等组织。",
+      "examples": [
+        {
+          "en": "Is there an extra charge for a deep tissue massage?",
+          "zh": "深层组织按摩需要另外收费吗？",
+          "scenarioZh": "向前台确认项目价格"
+        }
+      ],
+      "usageNotesZh": [
+        "问一小时的价格可以说 How much is a 60-minute deep tissue massage?"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "booking"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "shoulder-blade",
+      "term": "shoulder blade",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "肩胛骨",
+      "explanationZh": "上背部左右各一块的扁骨。想说背上两块肩胛骨中间那片地方时特别有用。",
+      "examples": [
+        {
+          "en": "I feel tight between my shoulder blades.",
+          "zh": "我两块肩胛骨之间感觉很紧。",
+          "scenarioZh": "指出上背部紧绷的位置"
+        }
+      ],
+      "usageNotesZh": [
+        "单指一侧用 my left shoulder blade，沿着内侧边缘可说 along the inner edge of my shoulder blade。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "lower-back",
+      "term": "lower back",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "下背部；腰背部",
+      "explanationZh": "指背部靠近腰带的那一片，不是腰围那一整圈。",
+      "examples": [
+        {
+          "en": "Could you spend a bit more time on my lower back?",
+          "zh": "能在我腰背这块多按一会儿吗？",
+          "scenarioZh": "说明想重点按摩的位置"
+        }
+      ],
+      "usageNotesZh": [
+        "说腰背疼常用 lower back pain，描述具体位置可以说 on the right side of my lower back。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "forearm",
+      "term": "forearm",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "前臂；小臂",
+      "explanationZh": "从手肘到手腕这一段，打字或抓握后说小臂发紧时就用它。",
+      "examples": [
+        {
+          "en": "My forearms feel tight after climbing.",
+          "zh": "攀岩后我的小臂感觉发紧。",
+          "scenarioZh": "介绍运动后的感受"
+        }
+      ],
+      "usageNotesZh": [
+        "说前臂内侧可以用 the inside of my forearm。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": "forearm 是肘到腕这一段，upper arm 则是肩到肘这一段。"
+      }
+    },
+    {
+      "id": "thigh",
+      "term": "thigh",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "大腿",
+      "explanationZh": "髋部和膝盖之间的那一段腿，能进一步分前侧、后侧和内侧。",
+      "examples": [
+        {
+          "en": "It's mostly the front of my right thigh that feels sore.",
+          "zh": "主要是我右大腿前侧酸。",
+          "scenarioZh": "说明哪一侧肌肉酸痛"
+        }
+      ],
+      "usageNotesZh": [
+        "大腿内侧和外侧分别说 inner thigh 和 outer thigh。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "calf",
+      "term": "calf",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "小腿肚",
+      "explanationZh": "小腿后面肌肉鼓起的部位，不是前面摸得到硬骨头的位置。",
+      "examples": [
+        {
+          "en": "Both of my calves feel sore after yesterday's hike.",
+          "zh": "昨天徒步后，我两边小腿肚都酸。",
+          "scenarioZh": "描述徒步后的感受"
+        }
+      ],
+      "usageNotesZh": [
+        "小腿肚抽筋可以说 a cramp in my calf。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": "calf 的复数是 calves，词尾的 f 变成 ves。"
+      }
+    },
+    {
+      "id": "hamstring",
+      "term": "hamstring",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "大腿后侧的肌肉或肌腱；腘绳肌",
+      "explanationZh": "日常运动和按摩中常用复数，指大腿后侧那组肌肉。",
+      "examples": [
+        {
+          "en": "Could we focus on my hamstrings today?",
+          "zh": "今天能重点按按我的大腿后侧吗？",
+          "scenarioZh": "向治疗师说明需求"
+        }
+      ],
+      "usageNotesZh": [
+        "说左侧大腿后侧肌肉紧，可以用 My left hamstring feels tight."
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "knot",
+      "term": "knot",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "肌肉里紧绷的硬结",
+      "explanationZh": "口语里形容某一小块肌肉摸起来特别紧，像打了个结。",
+      "examples": [
+        {
+          "en": "I can feel a knot just below my left shoulder blade.",
+          "zh": "我能摸到左肩胛骨下方有个硬结。",
+          "scenarioZh": "指出局部紧绷的位置"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a knot in my shoulder 或 a knot in my back。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "anatomy"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "pressure",
+      "term": "pressure",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "按压的力度",
+      "explanationZh": "按摩时对方问这个词，通常是在确认手上的劲儿对你来说合不合适。",
+      "examples": [
+        {
+          "en": "How's the pressure? Is it too much?",
+          "zh": "这个力度怎么样？会不会太重？",
+          "scenarioZh": "听懂治疗师中途的询问"
+        }
+      ],
+      "usageNotesZh": [
+        "想加点力可说 A bit more pressure, please. 想轻点用 less pressure。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "communication"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ease-up",
+      "term": "ease up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "减轻力度；放轻些",
+      "explanationZh": "按到某个部位时觉得太重，想让对方轻一点，但不一定要停下来。",
+      "examples": [
+        {
+          "en": "Could you ease up a little on my shoulders?",
+          "zh": "按我肩膀时能轻一点吗？",
+          "scenarioZh": "按摩中调整力度"
+        }
+      ],
+      "usageNotesZh": [
+        "不必说明部位时直接说 Could you ease up a bit? 就很自然。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "communication"
+      ],
+      "wordAnalysis": {
+        "textZh": "ease up 也能形容雨势或交通拥堵缓和，如 The rain eased up."
+      }
+    },
+    {
+      "id": "face-down",
+      "term": "face down",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "脸朝下；俯卧",
+      "explanationZh": "躺到按摩床上时，脸朝着床面的方向，也就是趴着。",
+      "examples": [
+        {
+          "en": "Please lie face down with your head in the cradle.",
+          "zh": "请趴下，把头放在头托里。",
+          "scenarioZh": "听懂开始按摩前的指引"
+        }
+      ],
+      "usageNotesZh": [
+        "反过来仰躺用 lie face up；说物品正面朝下也可以用 face down。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "communication"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "roll-over",
+      "term": "roll over",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "翻身",
+      "explanationZh": "躺着时把身体从一面翻到另一面，不用先坐起来。",
+      "examples": [
+        {
+          "en": "Could you roll over onto your back now?",
+          "zh": "现在能翻个身，改成仰躺吗？",
+          "scenarioZh": "按摩中换姿势"
+        }
+      ],
+      "usageNotesZh": [
+        "翻到侧卧说 roll over onto your side，onto 后面接翻身后朝下的部位。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "communication"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "registration-number",
+      "term": "registration number",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "注册编号",
+      "explanationZh": "核对服务收据时，可以用它询问治疗师的职业注册编号。",
+      "examples": [
+        {
+          "en": "Could you include the therapist's registration number on the receipt?",
+          "zh": "能把治疗师的注册编号写在收据上吗？",
+          "scenarioZh": "结账时确认收据信息"
+        }
+      ],
+      "usageNotesZh": [
+        "说清是谁的编号，用 the therapist’s registration number，区别于预约编号 booking number。"
+      ],
+      "tags": [
+        "canadian-life",
+        "massage",
+        "booking"
+      ],
+      "wordAnalysis": {
+        "textZh": "registration 是 register（注册、登记）的名词形式。"
+      }
+    },
+    {
+      "id": "stimulus",
+      "term": "stimulus",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "刺激；引起反应的事物",
+      "explanationZh": "实验中让人看到的图片、听到的声音，都可以是用来观察反应的刺激。",
+      "examples": [
+        {
+          "en": "Each participant saw the same visual stimulus for half a second.",
+          "zh": "同一份视觉刺激材料在每位参与者眼前呈现了半秒钟。",
+          "scenarioZh": "说明心理学实验设计"
+        }
+      ],
+      "usageNotesZh": [
+        "对刺激的反应常写作 a response to a stimulus。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "psychology"
+      ],
+      "wordAnalysis": {
+        "textZh": "单数是 stimulus，复数是 stimuli；动词 stimulate 表示刺激或促使。"
+      }
+    },
+    {
+      "id": "perception",
+      "term": "perception",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "感知；看法",
+      "explanationZh": "既可以指人怎么感受到声音、距离等信息，也可以指人们怎么看待某个问题。",
+      "examples": [
+        {
+          "en": "The lighting altered viewers' perception of depth in the painting.",
+          "zh": "灯光改变了观众对画面纵深的感知。",
+          "scenarioZh": "分析画廊照明实验"
+        }
+      ],
+      "usageNotesZh": [
+        "depth perception 指纵深感；public perception of risk 指公众对风险的看法。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "perception"
+      ],
+      "wordAnalysis": {
+        "textZh": "对应动词是 perceive，如 perceive a difference（察觉到差异）。"
+      }
+    },
+    {
+      "id": "subjective",
+      "term": "subjective",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "主观的",
+      "explanationZh": "判断会随个人感受或立场变化，即使面对的是同一件东西，不同的人也可能给出不同评价。",
+      "examples": [
+        {
+          "en": "The judges agreed on the timing, but their assessments of style were subjective.",
+          "zh": "评委对节奏把握的看法一致，但对风格的评价带有主观色彩。",
+          "scenarioZh": "讨论舞蹈比赛评分"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 subjective judgement 或 subjective experience。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "criticism"
+      ],
+      "wordAnalysis": {
+        "textZh": "objective 强调不受个人立场左右；subjective 不等于错误或不可信。"
+      }
+    },
+    {
+      "id": "involuntary",
+      "term": "involuntary",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "不由自主的；非自愿的",
+      "explanationZh": "有些反应在来得及决定之前就发生了，比如听到突如其来的响声时身体一抖。",
+      "examples": [
+        {
+          "en": "A sudden clap of thunder drew an involuntary gasp from the audience.",
+          "zh": "一声惊雷让观众不由自主地倒吸了一口气。",
+          "scenarioZh": "分析剧场音效"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 an involuntary movement 和 an involuntary reaction。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "voluntary 指自愿的或自主控制的，in- 在这里表示否定。"
+      }
+    },
+    {
+      "id": "modulate",
+      "term": "modulate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "调节；调整强弱",
+      "explanationZh": "强调根据情况细致改变强度或特性，不仅仅是打开或关闭。",
+      "examples": [
+        {
+          "en": "The actor modulated her voice to suggest growing unease.",
+          "zh": "演员调整了声调，表现出渐渐加深的不安。",
+          "scenarioZh": "评论舞台表演"
+        }
+      ],
+      "usageNotesZh": [
+        "学术语境中也常接 response，表示调节反应的强弱或方式。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "theatre"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 modulation 可指声音的调节或变化，如 vocal modulation。"
+      }
+    },
+    {
+      "id": "attenuate",
+      "term": "attenuate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "使减弱；使衰减",
+      "explanationZh": "在科学文章里常指声波、光线或信号经过某种介质后强度降低，但没有完全消失。",
+      "examples": [
+        {
+          "en": "The thick curtains attenuated the sound of traffic from the street.",
+          "zh": "厚窗帘减弱了街上传来的车流声。",
+          "scenarioZh": "分析室内声学实验"
+        }
+      ],
+      "usageNotesZh": [
+        "比 reduce 更偏技术语体，常说 attenuate a signal。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "physics"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 attenuation 表示衰减，如 signal attenuation（信号衰减）。"
+      }
+    },
+    {
+      "id": "sustained",
+      "term": "sustained",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "持续的；保持一段时间的",
+      "explanationZh": "强调某种活动、力度或趋势维持了相当一段时间，不是偶尔出现一下。",
+      "examples": [
+        {
+          "en": "The archives show a sustained rise in rents over three decades.",
+          "zh": "档案显示，租金在三十年间持续上涨。",
+          "scenarioZh": "分析历史租赁记录"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 sustained effort 表示持续投入的努力，sustained attention 表示长时间保持的注意力。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "sustain 在这里是维持，如 sustain growth；sustainable 则强调能否长期维持下去。"
+      }
+    },
+    {
+      "id": "fatigue",
+      "term": "fatigue",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "疲劳；疲乏",
+      "explanationZh": "长时间做同一件事后，人的精力或注意力慢慢跟不上了。",
+      "examples": [
+        {
+          "en": "The researchers shortened the survey to reduce respondent fatigue.",
+          "zh": "研究人员缩短了问卷，减少了答题者的疲劳感。",
+          "scenarioZh": "讨论调查设计"
+        }
+      ],
+      "usageNotesZh": [
+        "这个意思通常不可数，常见搭配是 mental fatigue 或 physical fatigue。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "research"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "palpable",
+      "term": "palpable",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "明显得几乎能感受到的",
+      "explanationZh": "紧张、失望等情绪虽然看不见，但在场的人几乎都能感受到。",
+      "examples": [
+        {
+          "en": "The relief in the room was palpable when the vote was over.",
+          "zh": "表决结束时，屋里的人明显都松了一口气。",
+          "scenarioZh": "描述议会表决后的气氛"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 palpable tension，也可说 a palpable sense of relief。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "politics"
+      ],
+      "wordAnalysis": {
+        "textZh": "palpable 也有“摸得到的”这一具体含义，写气氛时强调感受强烈得仿佛能摸到。"
+      }
+    },
+    {
+      "id": "convey",
+      "term": "convey",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "传达；表达",
+      "explanationZh": "通过措辞、动作或画面把某种意思或感觉传给别人，不一定直接说出来。",
+      "examples": [
+        {
+          "en": "The empty chairs convey a sense of loss without showing a single person.",
+          "zh": "画面里一个人也没有，几把空椅子却传达出一种失落感。",
+          "scenarioZh": "评论摄影作品"
+        }
+      ],
+      "usageNotesZh": [
+        "向某人传达某事用 convey something to someone，接收者前用 to。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "photography"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
