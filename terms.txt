@@ -98,6 +98,7 @@ assigned parking
 assigned seating
 assignment
 assignment deadline
+at capacity
 at odds with
 at the expense of
 ATM
@@ -172,6 +173,7 @@ battery booster
 battery charger
 battery replacement
 beat
+beat the crowds
 bedbug inspection
 bedbugs
 beginner class
@@ -439,6 +441,7 @@ collection day
 combo
 come to
 comforter
+commemorate
 commission
 committee
 commodity
@@ -501,6 +504,7 @@ cotton swab
 cough
 cough drop
 cough syrup
+countdown
 counter service
 counteract
 counterclockwise
@@ -549,6 +553,7 @@ crosswalk
 cruise control
 crutches
 cul-de-sac
+culminate in
 cultivate
 cumulative
 curb
@@ -652,6 +657,7 @@ dice
 dietary fibre
 dietary restriction
 dietary restrictions
+diffuse
 dig out
 dimmer switch
 dine-in
@@ -669,6 +675,7 @@ dishwasher-safe
 disinfect
 disinfectant
 disparity
+disperse
 displace
 disproportionate
 disproportionately
@@ -875,6 +882,7 @@ findings
 fine print
 fire alarm
 fire drill
+fireworks
 first come, first served
 first month's rent
 first train
@@ -894,6 +902,7 @@ flat rate
 flat tire
 flat white
 fleece
+fleeting
 flip
 floor model
 floss
@@ -971,6 +980,7 @@ generic
 generic medication
 get off
 get on
+get separated
 get some rest
 get the hang of it
 get towed
@@ -990,6 +1000,7 @@ glove compartment
 gloves
 gluten-free
 go Dutch
+go off
 go with the flow
 goggles
 gondola
@@ -1062,6 +1073,7 @@ heel
 height restriction
 helpline
 hem
+herald
 high beams
 high-top table
 hinge
@@ -1107,6 +1119,7 @@ icy conditions
 icy patch
 identity verification
 idle
+illuminate
 impede
 impulse buy
 in bulk
@@ -1126,6 +1139,7 @@ incident report
 incidental charge
 incidentals
 income tax deduction
+influx
 information desk
 ingredient list
 inhaler
@@ -1327,6 +1341,7 @@ medical history
 medical leave
 medication label
 medium rare
+meet up
 meeting invite
 meeting room
 member price
@@ -1340,6 +1355,7 @@ methodology
 microfiber cloth
 microwave-safe
 mid-peak hours
+midnight
 midterm
 mildew
 mileage
@@ -1401,6 +1417,7 @@ neighbourhood association
 net pay
 net weight
 network coverage
+New Year's Eve
 newcomer service
 newcomer services
 next departure
@@ -1437,6 +1454,7 @@ nurse practitioner
 nut-free
 Nutrition Facts table
 oat milk
+obscure
 obstructed view
 occupant
 off the top of my head
@@ -1908,6 +1926,7 @@ rider
 rideshare
 right of way
 rigid
+ring in the new year
 ring up
 rink
 rinse
@@ -1915,6 +1934,7 @@ rinse aid
 rip-off
 ripe
 rise
+ritual
 road closure
 road conditions
 road rage
@@ -1968,6 +1988,7 @@ sanitize
 saturated fat
 saucepan
 sauté
+save a spot
 savings account
 scale
 scarcity
@@ -2121,6 +2142,7 @@ ski run
 skid
 skill level
 skillet
+skyline
 sleet
 slim fit
 sling
@@ -2348,6 +2370,7 @@ thermometer
 thermostat
 thesis
 thigh
+thin out
 threshold
 throat lozenge
 throb
@@ -2458,6 +2481,7 @@ unit number
 unit price
 unlimited data
 unmute
+unobstructed
 unofficial transcript
 unopened
 unpaid leave
@@ -2531,6 +2555,7 @@ water pressure
 water shutoff
 water-resistant
 watered down
+waterfront
 waterproof
 weak signal
 wear and tear
