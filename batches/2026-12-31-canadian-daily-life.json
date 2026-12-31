@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2026-12-31-canadian-daily-life",
+  "title": "跨年看烟花与散场出行｜人群、节庆文化与光影",
+  "publishedOn": "2026-12-31",
+  "entries": [
+    {
+      "id": "new-years-eve",
+      "term": "New Year's Eve",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "跨年夜；12月31日",
+      "explanationZh": "和朋友聊年底最后一天怎么过，尤其是当晚的安排时，就用这个说法。",
+      "examples": [
+        {
+          "en": "What are you doing on New Year's Eve?",
+          "zh": "你跨年夜有什么安排？",
+          "scenarioZh": "打听朋友的跨年计划"
+        }
+      ],
+      "usageNotesZh": [
+        "具体到这一天用 on，注意 Year's 里的撇号。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "plans"
+      ],
+      "wordAnalysis": {
+        "textZh": "eve 指节日前夕。New Year's Day 则是元旦当天。"
+      }
+    },
+    {
+      "id": "ring-in-the-new-year",
+      "term": "ring in the new year",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "庆祝新年到来；跨年",
+      "explanationZh": "说的是用某种方式迎接新年，不一定真的敲钟。",
+      "examples": [
+        {
+          "en": "We're ringing in the new year with a few friends at home.",
+          "zh": "我们打算约几个朋友在家跨年。",
+          "scenarioZh": "介绍跨年安排"
+        }
+      ],
+      "usageNotesZh": [
+        "和谁一起跨年用 with，在哪里跨年可以接 at home 或 in Toronto。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "plans"
+      ],
+      "wordAnalysis": {
+        "textZh": "ring 的过去式是 rang，过去分词是 rung。"
+      }
+    },
+    {
+      "id": "meet-up",
+      "term": "meet up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "碰头；见面",
+      "explanationZh": "朋友各自出发，约好到某个地方会合，语气比较随意。",
+      "examples": [
+        {
+          "en": "Let's meet up outside the station at nine.",
+          "zh": "咱们九点在车站外面碰头吧。",
+          "scenarioZh": "约定集合时间"
+        }
+      ],
+      "usageNotesZh": [
+        "说和某人碰头用 meet up with someone。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "plans"
+      ],
+      "wordAnalysis": {
+        "textZh": "meet 的过去式和过去分词都是 met。"
+      }
+    },
+    {
+      "id": "waterfront",
+      "term": "waterfront",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "滨水区；湖滨一带",
+      "explanationZh": "在多伦多说去这里，通常指去安大略湖边那一带，不是某个特定的码头。",
+      "examples": [
+        {
+          "en": "Is it far to walk from here to the waterfront?",
+          "zh": "从这里走到湖边远吗？",
+          "scenarioZh": "出站后问路"
+        }
+      ],
+      "usageNotesZh": [
+        "沿着滨水区散步可以说 walk along the waterfront。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "skyline",
+      "term": "skyline",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "城市天际线",
+      "explanationZh": "从远处望去，楼群在天空映衬下勾出的轮廓。",
+      "examples": [
+        {
+          "en": "You can see the Toronto skyline from across the bay.",
+          "zh": "从湖湾对岸能看到多伦多的城市天际线。",
+          "scenarioZh": "推荐夜景拍摄地点"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a view of the skyline，强调能看到整片楼群的轮廓。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": "horizon 指天地相接的地平线，skyline 则常由建筑物或山峰勾勒出来。"
+      }
+    },
+    {
+      "id": "unobstructed",
+      "term": "unobstructed",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "无遮挡的；畅通的",
+      "explanationZh": "站在这个位置往外看，没有建筑、树木等挡住视线。",
+      "examples": [
+        {
+          "en": "Do we get an unobstructed view of the lake from here?",
+          "zh": "从这里看湖面，视线有没有遮挡？",
+          "scenarioZh": "确认观景位置"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 an unobstructed view of 加想看的景物。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": "obstruct 表示阻挡，unobstructed 中的 un- 表示没有受到阻挡。"
+      }
+    },
+    {
+      "id": "save-a-spot",
+      "term": "save a spot",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "留个位置",
+      "explanationZh": "朋友先到了，想请对方在旁边给自己留点地方，站着或坐着都可以。",
+      "examples": [
+        {
+          "en": "Could you save a spot for me by the railing?",
+          "zh": "能在栏杆旁给我留个位置吗？",
+          "scenarioZh": "给先到的朋友发消息"
+        }
+      ],
+      "usageNotesZh": [
+        "也可以把人放在前面说 save me a spot。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "at-capacity",
+      "term": "at capacity",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "已满员；达到容量上限",
+      "explanationZh": "入口工作人员这么说，意思是场地已经达到允许容纳的人数上限。",
+      "examples": [
+        {
+          "en": "The viewing area is at capacity, but there's still room on the west side.",
+          "zh": "观景区已经满员了，不过西边还有地方。",
+          "scenarioZh": "听工作人员介绍场地情况"
+        }
+      ],
+      "usageNotesZh": [
+        "说场地已经达到上限也可用 has reached capacity。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": "crowded 只说明拥挤，不一定已经满员。"
+      }
+    },
+    {
+      "id": "get-separated",
+      "term": "get separated",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "走散；被分开",
+      "explanationZh": "人多的时候，本来同行的几个人被人流冲散，互相看不到了。",
+      "examples": [
+        {
+          "en": "If we get separated, let's meet by the clock tower.",
+          "zh": "如果咱们走散了，就在钟楼旁碰头。",
+          "scenarioZh": "提前约好走散后的集合点"
+        }
+      ],
+      "usageNotesZh": [
+        "和某人走散用 get separated from someone。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": "get 的过去式是 got；北美英语中常用 gotten 作过去分词，如 we've gotten separated。"
+      }
+    },
+    {
+      "id": "countdown",
+      "term": "countdown",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "倒计时",
+      "explanationZh": "大家一起从十数到一迎接新年，或者屏幕上显示还剩多少秒，都可以用这个词。",
+      "examples": [
+        {
+          "en": "We got there just in time for the countdown.",
+          "zh": "我们赶到时正好赶上倒计时。",
+          "scenarioZh": "回顾跨年夜"
+        }
+      ],
+      "usageNotesZh": [
+        "到午夜的倒计时可以说 the countdown to midnight。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "viewing"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 countdown 连写，动词分开写，如 count down from ten。"
+      }
+    },
+    {
+      "id": "midnight",
+      "term": "midnight",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "午夜；零点",
+      "explanationZh": "一天结束、下一天刚开始的那个时间点。",
+      "examples": [
+        {
+          "en": "The last bus leaves ten minutes after midnight.",
+          "zh": "末班车凌晨零点十分发车。",
+          "scenarioZh": "和朋友核对返程时间"
+        }
+      ],
+      "usageNotesZh": [
+        "正好零点说 at midnight，快到零点说 just before midnight。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "events"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "fireworks",
+      "term": "fireworks",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "烟花；烟花表演",
+      "explanationZh": "和朋友说去看烟花，通常直接用这个复数形式。",
+      "examples": [
+        {
+          "en": "Can we see the fireworks from your balcony?",
+          "zh": "从你家阳台能看到烟花吗？",
+          "scenarioZh": "商量在哪里看烟花"
+        }
+      ],
+      "usageNotesZh": [
+        "看烟花说 watch the fireworks，放烟花说 set off fireworks。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "events"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "go-off",
+      "term": "go off",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "爆响；突然响起",
+      "explanationZh": "描述烟花炸响或闹钟响起时，用发出声音的东西作主语。",
+      "examples": [
+        {
+          "en": "The first fireworks went off just as we reached the bridge.",
+          "zh": "我们刚走到桥边，第一批烟花就炸响了。",
+          "scenarioZh": "描述抵达现场的时刻"
+        }
+      ],
+      "usageNotesZh": [
+        "闹钟响了是 My alarm went off，别把这里的 off 理解成关掉。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "events"
+      ],
+      "wordAnalysis": {
+        "textZh": "go 的过去式是 went，过去分词是 gone。"
+      }
+    },
+    {
+      "id": "beat-the-crowds",
+      "term": "beat the crowds",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "赶在人多之前行动；避开人潮",
+      "explanationZh": "趁大批人还没到就先去，或者趁大家还没散场就先走。",
+      "examples": [
+        {
+          "en": "We left a few minutes early to beat the crowds.",
+          "zh": "我们为了避开人潮，提前几分钟走了。",
+          "scenarioZh": "解释为什么提前离场"
+        }
+      ],
+      "usageNotesZh": [
+        "常放在目的短语里，如 get there early to beat the crowds。"
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "events"
+      ],
+      "wordAnalysis": {
+        "textZh": "beat 的过去式仍是 beat，过去分词是 beaten。"
+      }
+    },
+    {
+      "id": "thin-out",
+      "term": "thin out",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "逐渐稀疏；慢慢散去",
+      "explanationZh": "原来挤在一起的人逐渐变少，空隙越来越大，但不一定全都走了。",
+      "examples": [
+        {
+          "en": "We waited for the crowd to thin out before heading to the subway.",
+          "zh": "我们等人群散了些才往地铁站走。",
+          "scenarioZh": "散场后安排返程"
+        }
+      ],
+      "usageNotesZh": [
+        "也可用来描述车流减少，如 Traffic usually thins out after nine."
+      ],
+      "tags": [
+        "canadian-life",
+        "new-year",
+        "events"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "influx",
+      "term": "influx",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "大量涌入；涌入的人或事物",
+      "explanationZh": "短时间内有很多人、资金或信息进入某个地方或领域，重点在进入的规模。",
+      "examples": [
+        {
+          "en": "The sudden influx of visitors strained the town's bus network.",
+          "zh": "游客突然大量涌入，给镇上的公交系统带来了压力。",
+          "scenarioZh": "分析节庆旅游的影响"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 an influx of 加涌入的对象，再用 into 引出目的地。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "tourism"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "disperse",
+      "term": "disperse",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "散开；使分散",
+      "explanationZh": "原本集中在一处的人或物向不同方向散去。",
+      "examples": [
+        {
+          "en": "The crowd dispersed through several exits after the concert.",
+          "zh": "音乐会结束后，人群从几个出口分散离场。",
+          "scenarioZh": "描述场馆人流"
+        }
+      ],
+      "usageNotesZh": [
+        "可以让人群作主语，也可以说 disperse a crowd，表示把人群疏散开。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "crowds"
+      ],
+      "wordAnalysis": {
+        "textZh": "thin out 着眼于密度变小，disperse 着眼于从一处散开。"
+      }
+    },
+    {
+      "id": "obscure",
+      "term": "obscure",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "遮住；使难以看清或理解",
+      "explanationZh": "既可以说烟雾挡住景物，也可以说某种说法掩盖了重要事实。",
+      "examples": [
+        {
+          "en": "The national average obscures sharp differences between regions.",
+          "zh": "全国平均值掩盖了地区间的显著差异。",
+          "scenarioZh": "解读区域收入统计"
+        }
+      ],
+      "usageNotesZh": [
+        "常见搭配有 obscure the fact that 和 obscure the distinction between A and B。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "statistics"
+      ],
+      "wordAnalysis": {
+        "textZh": "作形容词时，obscure 还可指鲜为人知的，如 an obscure poet。"
+      }
+    },
+    {
+      "id": "illuminate",
+      "term": "illuminate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "照亮；阐明",
+      "explanationZh": "除了真的把东西照亮，也能写某份材料让过去不容易看懂的问题变得清楚。",
+      "examples": [
+        {
+          "en": "The letters illuminate the role of women in the early labour movement.",
+          "zh": "这些信件让人更清楚地了解女性在早期劳工运动中的作用。",
+          "scenarioZh": "分析历史书信的价值"
+        }
+      ],
+      "usageNotesZh": [
+        "可用研究或史料作主语，后面直接接要说明的问题，如 illuminate the causes of the conflict。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "形容词 illuminating 常用于评价解释或对比很有启发性。"
+      }
+    },
+    {
+      "id": "fleeting",
+      "term": "fleeting",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "转瞬即逝的",
+      "explanationZh": "某个画面或感受只停了一瞬，几乎来不及细看或体会。",
+      "examples": [
+        {
+          "en": "The narrator catches a fleeting glimpse of her father in the crowd.",
+          "zh": "叙述者在人群中瞥见父亲的身影，一晃就不见了。",
+          "scenarioZh": "分析小说中的重逢场景"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 a fleeting smile 或 a fleeting thought，突出一闪而过。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "ritual",
+      "term": "ritual",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "仪式；惯常而有特殊意义的活动",
+      "explanationZh": "不一定是宗教典礼，也可以是一家人每年都按同样方式做、特别看重的事。",
+      "examples": [
+        {
+          "en": "Sharing a meal at midnight every New Year’s Eve became a family ritual.",
+          "zh": "跨年夜零点一起吃顿饭成了这个家庭每年都很看重的仪式。",
+          "scenarioZh": "描述家庭跨年传统"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 a daily ritual 或 a ritual of remembrance（纪念仪式）。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "culture"
+      ],
+      "wordAnalysis": {
+        "textZh": "routine 侧重固定流程，ritual 更容易让人联想到象征意义或仪式感。"
+      }
+    },
+    {
+      "id": "commemorate",
+      "term": "commemorate",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "纪念；缅怀",
+      "explanationZh": "通过活动、纪念物等让人记住某个人或历史事件，不一定带有喜庆意味。",
+      "examples": [
+        {
+          "en": "The mural commemorates the workers who built the railway.",
+          "zh": "这幅壁画纪念了当年修建铁路的工人。",
+          "scenarioZh": "介绍社区公共艺术"
+        }
+      ],
+      "usageNotesZh": [
+        "直接接纪念对象，也常用 to commemorate the centenary of 表示为纪念某事一百周年。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "art"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 commemoration 常见于 in commemoration of，意思是为了纪念。"
+      }
+    },
+    {
+      "id": "culminate-in",
+      "term": "culminate in",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "以……达到高潮；最终发展为",
+      "explanationZh": "一连串事件逐步发展，最后出现了一个突出的结果，可以是好事也可以是坏事。",
+      "examples": [
+        {
+          "en": "Months of negotiations culminated in a new agreement.",
+          "zh": "经过数月谈判，双方最终达成了一项新协议。",
+          "scenarioZh": "概述谈判进程"
+        }
+      ],
+      "usageNotesZh": [
+        "通常由整个过程作主语，in 后面接最终的事件或结果。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "negotiation"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 culmination 常用来倒过来写：The agreement was the culmination of months of work."
+      }
+    },
+    {
+      "id": "herald",
+      "term": "herald",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "预示……的到来；标志着……的开端",
+      "explanationZh": "某个变化像早期信号一样，让人看出新的阶段即将到来或已经开始。",
+      "examples": [
+        {
+          "en": "The first thaw does not always herald the arrival of spring.",
+          "zh": "初次解冻并不总是预示着春天的到来。",
+          "scenarioZh": "讨论季节变化的迹象"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 herald a new era 表示标志着新时代的开始。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "climate"
+      ],
+      "wordAnalysis": {
+        "textZh": "herald 作名词可以指传令官。可想成传令官先到，宣布后面的大事即将发生。"
+      }
+    },
+    {
+      "id": "diffuse",
+      "term": "diffuse",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "分散的；漫射的",
+      "explanationZh": "形容光线从多个方向照过来，不集中成一束，照出的阴影边缘通常比较柔和。",
+      "examples": [
+        {
+          "en": "Under diffuse light, the shadows of the branches had soft edges.",
+          "zh": "在漫射光下，树枝投下的影子边缘很柔和。",
+          "scenarioZh": "比较不同光照下的照片"
+        }
+      ],
+      "usageNotesZh": [
+        "描述光线时常把 diffuse light 和 direct sunlight（直射阳光）作对比。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "optics"
+      ],
+      "wordAnalysis": {
+        "textZh": "别与 defuse 混淆：defuse tension 是缓和紧张气氛。"
+      }
+    }
+  ]
+}
