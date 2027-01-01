@@ -20,6 +20,7 @@ accessibility services
 accessible entrance
 accessible room
 account balance
+account for
 account holder
 account number
 account statement
@@ -34,6 +35,7 @@ actual reading
 add a course
 add a payee
 add-on coverage
+adjustment
 admission
 Advil
 advisor
@@ -42,6 +44,7 @@ after-hours clinic
 age group
 age restriction
 agenda
+aggregate
 air filter
 air out
 airtight
@@ -87,6 +90,7 @@ apply for a job
 appointment
 aquafit
 aquatic centre
+arbitrary
 arch
 arch support
 area code
@@ -340,6 +344,7 @@ card reader
 cardholder
 cardio
 carpool lane
+carry a balance
 carry-on bag
 carsick
 cart corral
@@ -371,6 +376,7 @@ certified copy
 chafe
 chairlift
 change room
+charge
 chargeback
 check out
 check-in counter
@@ -460,6 +466,7 @@ complimentary breakfast
 compost bin
 compress
 compromised card
+conceal
 concede
 concession stand
 concierge
@@ -521,6 +528,7 @@ course registration
 course reserve
 course section
 course syllabus
+courtesy
 cover a shift
 cover charge
 cover letter
@@ -1001,6 +1009,8 @@ gloves
 gluten-free
 go Dutch
 go off
+go over
+go through
 go with the flow
 goggles
 gondola
@@ -1139,6 +1149,7 @@ incident report
 incidental charge
 incidentals
 income tax deduction
+incur
 influx
 information desk
 ingredient list
@@ -1286,6 +1297,7 @@ locker room
 long shot
 long story short
 long-distance call
+look into
 loonie
 loosen
 lose your balance
@@ -1320,6 +1332,7 @@ management office
 manifest
 manuscript
 marbling
+marginal
 marinate
 mark down
 markdown
@@ -1436,6 +1449,7 @@ no-brainer
 no-show
 no-show fee
 noise complaint
+nominal
 non-perishables
 non-resident rate
 non-smoking room
@@ -1480,6 +1494,7 @@ on-ramp
 onboarding
 one per customer
 one-on-one meeting
+one-time exception
 one-time passcode
 one-way street
 online banking
@@ -1514,6 +1529,7 @@ outlet
 outlier
 outreach program
 outstanding balance
+outweigh
 oven mitt
 over easy
 over-the-counter
@@ -1526,6 +1542,7 @@ overdue
 overdue fine
 overdue rent
 overhead bin
+overlimit fee
 overnight parking
 overshadow
 overtime
@@ -1548,6 +1565,7 @@ pantry staples
 paper towel
 paperless billing
 paperless statement
+paradoxical
 parallel park
 paraphrase
 parcel locker
@@ -1580,6 +1598,7 @@ pat dry
 patio
 patio seating
 pay date
+pay off
 pay period
 pay raise
 pay rent
@@ -1672,6 +1691,7 @@ port a number
 portfolio
 portion out
 portray
+post
 post-credit scene
 postage
 postal code
@@ -1803,6 +1823,7 @@ receipt number
 recess
 recipient
 recommended reading
+reconcile
 recreation centre
 recreation program
 recruiter
@@ -1916,6 +1937,7 @@ return the keys
 return to sender
 return window
 reusable bag
+reverse
 review comments
 reviewer
 revise
@@ -2095,6 +2117,7 @@ shoulder
 shoulder blade
 shovel
 shovel snow
+show up
 shower caddy
 shower curtain
 shower curtain liner
@@ -2485,6 +2508,7 @@ unobstructed
 unofficial transcript
 unopened
 unpaid leave
+unrecognized charge
 unreliable narrator
 unsweetened
 up in the air
@@ -2533,6 +2557,7 @@ waitlisted
 waive
 waiver form
 wake-up call
+walk me through
 walk-in
 walk-in clinic
 wall anchor
