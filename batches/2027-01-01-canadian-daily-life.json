@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 3,
+  "batchId": "life-2027-01-01-canadian-daily-life",
+  "title": "信用卡对账与费用沟通｜数据解读、权衡与论证",
+  "publishedOn": "2027-01-01",
+  "entries": [
+    {
+      "id": "charge",
+      "term": "charge",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "一笔扣款；收费",
+      "explanationZh": "账单上一行具体的消费或费用，可以用这个词指给柜员看。",
+      "examples": [
+        {
+          "en": "What’s this charge for on my December statement?",
+          "zh": "我十二月账单上的这笔扣款是什么费用？",
+          "scenarioZh": "请柜员辨认账单项目"
+        }
+      ],
+      "usageNotesZh": [
+        "指出金额可以说 a charge of $35，也可以说 a $35 charge。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "unrecognized-charge",
+      "term": "unrecognized charge",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "认不出来的扣款",
+      "explanationZh": "账单上有一笔钱，自己暂时想不起是在哪儿花的，还不确定是不是别人刷的。",
+      "examples": [
+        {
+          "en": "I’m calling about an unrecognized charge on my card.",
+          "zh": "我打电话是想问一下卡上一笔我认不出来的扣款。",
+          "scenarioZh": "致电信用卡客服"
+        }
+      ],
+      "usageNotesZh": [
+        "口头也常说 I don’t recognize this charge."
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "unrecognized 说的是没认出来，unauthorized 才表示未经授权。"
+      }
+    },
+    {
+      "id": "go-through",
+      "term": "go through",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "交易成功；付款通过",
+      "explanationZh": "在收银台刷卡后，想知道系统有没有接受这笔付款，就可以这么问。",
+      "examples": [
+        {
+          "en": "Did my payment go through, or should I tap again?",
+          "zh": "付款成功了吗，还是需要我再碰一下卡？",
+          "scenarioZh": "刷卡机没有显示明确结果"
+        }
+      ],
+      "usageNotesZh": [
+        "用付款或交易作主语，如 The transaction didn’t go through."
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "go 的过去式是 went，过去分词是 gone。"
+      }
+    },
+    {
+      "id": "post",
+      "term": "post",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "入账；记到账上",
+      "explanationZh": "银行把交易或还款正式记到账户里。只看到待处理记录时，还不能说它已经入账。",
+      "examples": [
+        {
+          "en": "When will my payment post to my account?",
+          "zh": "我这笔还款什么时候会入账？",
+          "scenarioZh": "核对还款状态"
+        }
+      ],
+      "usageNotesZh": [
+        "可说 The payment has posted，也可说 The payment has been posted to my account."
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "show-up",
+      "term": "show up",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "出现；显示出来",
+      "explanationZh": "查账时，说某个项目能不能在页面上看到，不特指银行处理到了哪一步。",
+      "examples": [
+        {
+          "en": "The refund still hasn’t shown up on my statement.",
+          "zh": "退款还是没出现在我的账单上。",
+          "scenarioZh": "跟进一笔退款"
+        }
+      ],
+      "usageNotesZh": [
+        "显示在账单上用 on my statement，显示在应用里用 in the app。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "show 的过去式是 showed，过去分词通常用 shown。"
+      }
+    },
+    {
+      "id": "go-over",
+      "term": "go over",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "超过；超出",
+      "explanationZh": "谈到金额或额度时，指越过原本设定的上限。",
+      "examples": [
+        {
+          "en": "Did I go over my credit limit at any point last month?",
+          "zh": "上个月我有没有在哪个时候超过信用额度？",
+          "scenarioZh": "请柜员回查上月记录"
+        }
+      ],
+      "usageNotesZh": [
+        "超出多少用 by，如 go over the limit by $20。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "go 的过去式是 went，过去分词是 gone。另一个常见意思是仔细查看，如 go over a bill。"
+      }
+    },
+    {
+      "id": "overlimit-fee",
+      "term": "overlimit fee",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "信用卡超限费",
+      "explanationZh": "因信用卡欠款超过额度上限而可能产生的费用。看到这项收费时，可以请银行说明具体原因。",
+      "examples": [
+        {
+          "en": "Which transaction triggered this overlimit fee?",
+          "zh": "是哪笔交易触发了这笔超限费？",
+          "scenarioZh": "核对收费原因"
+        }
+      ],
+      "usageNotesZh": [
+        "也常写作 over-limit fee。问是否会收这笔费可说 Would I be charged an overlimit fee?"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "别和 overdraft fee 混淆，后者通常指存款账户透支产生的费用。"
+      }
+    },
+    {
+      "id": "walk-me-through",
+      "term": "walk me through",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "给我一步步讲解",
+      "explanationZh": "想知道对方怎么算出一个数字，或系统怎么操作，可以请对方带着自己过一遍。",
+      "examples": [
+        {
+          "en": "Could you walk me through how you calculated my available credit?",
+          "zh": "能一步步给我讲讲我的可用额度是怎么算出来的吗？",
+          "scenarioZh": "请柜员解释额度变化"
+        }
+      ],
+      "usageNotesZh": [
+        "后面可以直接接名词，如 walk me through the process，也能接 how 引导的从句。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "look-into",
+      "term": "look into",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "调查；查明情况",
+      "explanationZh": "遇到一时解释不了的问题，请对方调记录、找原因，而不是只看一眼。",
+      "examples": [
+        {
+          "en": "Could you look into why I was charged twice?",
+          "zh": "能帮我查查为什么扣了两次钱吗？",
+          "scenarioZh": "反馈重复扣款"
+        }
+      ],
+      "usageNotesZh": [
+        "可以说 look into it，不能把 it 放在 look 和 into 之间。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "reverse",
+      "term": "reverse",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "撤销；冲销",
+      "explanationZh": "收费已经记到账上时，请对方把这笔账冲回去，可以用这个动词。",
+      "examples": [
+        {
+          "en": "Could you reverse the fee that was added yesterday?",
+          "zh": "能把昨天收的那笔费用撤销吗？",
+          "scenarioZh": "申请退回已收费用"
+        }
+      ],
+      "usageNotesZh": [
+        "常搭配 reverse a charge 或 reverse a transaction。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 reversal 常见于账单上的 fee reversal，表示费用冲回。"
+      }
+    },
+    {
+      "id": "one-time-exception",
+      "term": "one-time exception",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "仅此一次的破例",
+      "explanationZh": "知道有一般规定，但想问对方能否只为这一次特殊情况通融。",
+      "examples": [
+        {
+          "en": "Could you make a one-time exception and waive the fee?",
+          "zh": "这次能不能破例免掉这笔费用？",
+          "scenarioZh": "向银行申请通融"
+        }
+      ],
+      "usageNotesZh": [
+        "搭配动词 make；one-time 放在名词前时用连字符。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "courtesy",
+      "term": "courtesy",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "出于善意的通融；礼遇",
+      "explanationZh": "客服说某件事是出于好意帮忙处理，往往是在说明这不是每次都能享受的待遇。",
+      "examples": [
+        {
+          "en": "We’ve waived the charge as a courtesy.",
+          "zh": "出于善意，我们已为您免去了这笔费用。",
+          "scenarioZh": "听懂客服回复"
+        }
+      ],
+      "usageNotesZh": [
+        "as a one-time courtesy 强调这次是一次性的通融。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "courtesy 也表示礼貌，对应的形容词是 courteous（有礼貌的）。"
+      }
+    },
+    {
+      "id": "adjustment",
+      "term": "adjustment",
+      "partsOfSpeech": [
+        "noun"
+      ],
+      "definitionZh": "账务调整；更正金额",
+      "explanationZh": "账单上用来修正原有金额的一项记录，可能调高也可能调低。",
+      "examples": [
+        {
+          "en": "Does this adjustment increase or reduce what I owe?",
+          "zh": "这项调整会让我多还钱还是少还钱？",
+          "scenarioZh": "核对账单更正项目"
+        }
+      ],
+      "usageNotesZh": [
+        "对账户作调整常说 make an adjustment to the account。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "adjustment 是动词 adjust（调整）的名词形式。"
+      }
+    },
+    {
+      "id": "pay-off",
+      "term": "pay off",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "还清",
+      "explanationZh": "强调把一笔欠款全部还完，而不是只付其中一部分。",
+      "examples": [
+        {
+          "en": "I paid off the balance on my old card last week.",
+          "zh": "上周我把旧卡上的欠款还清了。",
+          "scenarioZh": "核实旧卡余额"
+        }
+      ],
+      "usageNotesZh": [
+        "如果用代词指欠款，要说 pay it off。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": "pay 的过去式和过去分词都是 paid。pay down 是减少欠款，不一定还清。"
+      }
+    },
+    {
+      "id": "carry-a-balance",
+      "term": "carry a balance",
+      "partsOfSpeech": [
+        "phrase"
+      ],
+      "definitionZh": "有欠款结转到下一期",
+      "explanationZh": "一期账单的欠款没全还完，剩下的部分留到了下一个账期。",
+      "examples": [
+        {
+          "en": "How can I tell if I carried a balance from last month?",
+          "zh": "怎么看我有没有上个月结转过来的欠款？",
+          "scenarioZh": "请客服解释跨月账单"
+        }
+      ],
+      "usageNotesZh": [
+        "常说 carry a balance from month to month，表示连续多个月都有欠款结转。"
+      ],
+      "tags": [
+        "canadian-life",
+        "banking",
+        "credit-cards"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "incur",
+      "term": "incur",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "招致；产生需承担的费用或损失",
+      "explanationZh": "强调因为做了某件事而要承担相应代价，即使钱还没付出去。",
+      "examples": [
+        {
+          "en": "The team incurred additional costs when the survey had to be repeated.",
+          "zh": "由于不得不重新开展调查，团队产生了额外费用。",
+          "scenarioZh": "解释研究预算超支"
+        }
+      ],
+      "usageNotesZh": [
+        "主语通常是承担代价的一方，常搭配 incur costs、incur debt 或 incur losses。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "research"
+      ],
+      "wordAnalysis": {
+        "textZh": "注意拼写：incurred 和 incurring 都要双写 r。"
+      }
+    },
+    {
+      "id": "reconcile",
+      "term": "reconcile",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "调和；使看似矛盾的事物相符",
+      "explanationZh": "两份证据乍看对不上，需要找到一种解释，让两者都说得通。",
+      "examples": [
+        {
+          "en": "How can we reconcile the diary with the official account of the voyage?",
+          "zh": "我们该如何解释日记与此次航行的官方记录之间的出入？",
+          "scenarioZh": "比较两份航海史料"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 reconcile A with B；核对账目时也可说 reconcile the accounts。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "history"
+      ],
+      "wordAnalysis": {
+        "textZh": "irreconcilable 表示无法调和的，如 irreconcilable differences。"
+      }
+    },
+    {
+      "id": "arbitrary",
+      "term": "arbitrary",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "武断的；缺乏明确依据的",
+      "explanationZh": "不是说决定一定错了，而是看不出为什么非得这样定。",
+      "examples": [
+        {
+          "en": "The authors give no reason for choosing such an arbitrary cutoff.",
+          "zh": "作者没有解释为何选取这样一个缺乏依据的分界值。",
+          "scenarioZh": "评论研究分组方法"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 an arbitrary distinction 批评某种划分缺少理由。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "methods"
+      ],
+      "wordAnalysis": {
+        "textZh": "random 强调由随机过程决定，arbitrary 强调选择缺乏充分依据。"
+      }
+    },
+    {
+      "id": "aggregate",
+      "term": "aggregate",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "合计的；总体的",
+      "explanationZh": "把各个群体的数据合在一起看，描述的是整体结果。",
+      "examples": [
+        {
+          "en": "Aggregate income rose even as wages fell in several industries.",
+          "zh": "尽管好几个行业的工资下降了，总收入却上升了。",
+          "scenarioZh": "解读经济统计报告"
+        }
+      ],
+      "usageNotesZh": [
+        "aggregate demand 指总需求，aggregate data 指汇总数据。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "statistics"
+      ],
+      "wordAnalysis": {
+        "textZh": "aggregate 还可以作动词，aggregate the results 表示汇总结果。"
+      }
+    },
+    {
+      "id": "nominal",
+      "term": "nominal",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "名义上的；未扣除物价变化的",
+      "explanationZh": "比较不同时期的工资时，先看当时标出的金额，暂时不管这些钱能买多少东西。",
+      "examples": [
+        {
+          "en": "Nominal wages rose, but prices rose even faster.",
+          "zh": "名义工资涨了，但物价涨得更快。",
+          "scenarioZh": "比较不同年份的购买力"
+        }
+      ],
+      "usageNotesZh": [
+        "经济学中常把 nominal wages 和 real wages（实际工资）放在一起比较。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "economics"
+      ],
+      "wordAnalysis": {
+        "textZh": "a nominal fee 通常指象征性的小额费用，不是指未经物价调整的费用。"
+      }
+    },
+    {
+      "id": "outweigh",
+      "term": "outweigh",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "在重要性或影响上超过",
+      "explanationZh": "权衡两个因素时，说其中一个分量更重，足以左右最后的判断。",
+      "examples": [
+        {
+          "en": "The ecological benefits of restoring the marsh outweigh the short-term costs.",
+          "zh": "恢复湿地带来的生态效益超过了短期成本。",
+          "scenarioZh": "评价湿地修复方案"
+        }
+      ],
+      "usageNotesZh": [
+        "直接说 A outweighs B，不再加 than。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": "可想成用天平称重（weigh），一边比另一边重（outweigh），所以更有分量。"
+      }
+    },
+    {
+      "id": "marginal",
+      "term": "marginal",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "微小的；幅度有限的",
+      "explanationZh": "说变化时强调幅度很小，即便方向是好的，改善也很有限。",
+      "examples": [
+        {
+          "en": "Doubling the sample size produced only a marginal improvement in accuracy.",
+          "zh": "样本量翻倍，准确度却只略有提高。",
+          "scenarioZh": "比较两次实验的结果"
+        }
+      ],
+      "usageNotesZh": [
+        "说差别微小可以用 a marginal difference；副词 marginally 可修饰 better。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "research"
+      ],
+      "wordAnalysis": {
+        "textZh": "经济学里的 marginal cost 是多生产一单位带来的额外成本，不一定很小。"
+      }
+    },
+    {
+      "id": "paradoxical",
+      "term": "paradoxical",
+      "partsOfSpeech": [
+        "adjective"
+      ],
+      "definitionZh": "看似矛盾却可能成立的；反常的",
+      "explanationZh": "两个说法摆在一起好像互相冲突，仔细想想却可能同时成立。",
+      "examples": [
+        {
+          "en": "The novel ends on a paradoxical note: the more freedom he gains, the more trapped he feels.",
+          "zh": "小说以一种看似矛盾的情形收尾：他越是获得自由，越觉得受困。",
+          "scenarioZh": "分析小说结尾"
+        }
+      ],
+      "usageNotesZh": [
+        "常用 It may seem paradoxical that… 引出乍看矛盾的现象。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": "名词 paradox 指悖论或看似矛盾的现象。"
+      }
+    },
+    {
+      "id": "account-for",
+      "term": "account for",
+      "partsOfSpeech": [
+        "phrasal_verb"
+      ],
+      "definitionZh": "占……比例；解释……的原因",
+      "explanationZh": "读图表时常用它说明一部分占总体多少；讨论结果时也能用它说明为什么会这样。",
+      "examples": [
+        {
+          "en": "Natural variation alone cannot account for the sharp drop in the fish population.",
+          "zh": "单靠自然波动无法解释鱼类种群数量的急剧下降。",
+          "scenarioZh": "讨论生态调查结果"
+        }
+      ],
+      "usageNotesZh": [
+        "表示占比时，部分作主语，如 Buses account for half of all trips（公交出行占全部出行的一半）。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "ecology"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    },
+    {
+      "id": "conceal",
+      "term": "conceal",
+      "partsOfSpeech": [
+        "verb"
+      ],
+      "definitionZh": "隐藏；掩盖",
+      "explanationZh": "让人看不到某样东西，或不容易察觉真实的情况、感情或意图。",
+      "examples": [
+        {
+          "en": "The narrator uses humour to conceal his fear of rejection.",
+          "zh": "叙述者用幽默掩饰自己对遭到拒绝的恐惧。",
+          "scenarioZh": "分析叙述者的语气"
+        }
+      ],
+      "usageNotesZh": [
+        "向某人隐瞒某事用 conceal something from someone，比 hide 更正式。"
+      ],
+      "tags": [
+        "toefl",
+        "sat",
+        "literature"
+      ],
+      "wordAnalysis": {
+        "textZh": ""
+      }
+    }
+  ]
+}
